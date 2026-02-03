@@ -21,16 +21,18 @@ bpy.ops.object.select_all(action='SELECT')
 bpy.ops.object.delete()
 
 # --- SETTINGS ---
-torso_radius = 0.15 
-leg_y_offset = 0.12 
-arm_y_offset = 0.20 
+torso_radius = 0.16 
+leg_y_offset = 0.14 
+arm_y_offset = 0.2 
 foot_length = 0.25 # Length of the foot from heel/ankle to toe
+shoulder_w = -0.2
+shoulder_h = 0.5
 
 # --- COORDINATES ---
 hips_l = (0, leg_y_offset, 0)
 hips_r = (0, -leg_y_offset, 0)
 neck = (-0.3, 0, 0.6)
-head_center = (-0.37, 0, 0.74)
+head_center = (-0.27, 0, 0.7)
 
 # Legs (Parallel)
 knee_l = (0.45, leg_y_offset, 0.2)
@@ -43,16 +45,19 @@ ankle_r = (0.8, -leg_y_offset, -0.1)
 toe_r = (1, -leg_y_offset, -0.1 + foot_length)
 
 # Arms
-shoulder_l = (-0.2, arm_y_offset, 0.5)
-elbow_l = (0.05, arm_y_offset, 0.3)
-hand_l = (0.25, arm_y_offset, 0.35)
+shoulder_l = (shoulder_w, arm_y_offset, shoulder_h)
+elbow_l = (0.05, arm_y_offset*.9, 0.28)
+hand_l = (0.35, arm_y_offset*0.9, 0.35)
 
-shoulder_r = (-0.2, -arm_y_offset, 0.5)
-elbow_r = (0.05, -arm_y_offset, 0.3)
-hand_r = (0.25, -arm_y_offset, 0.35)
+shoulder_r = (shoulder_w, -arm_y_offset, shoulder_h)
+elbow_r = (0.05, -arm_y_offset*0.9, 0.28)
+hand_r = (0.35, -arm_y_offset*0.9, 0.35)
 
 # --- GENERATE ---
-create_part("Torso", (0,0,0), neck, torso_radius)
+create_part("Torso", (0,0,0), (shoulder_w,0,shoulder_h), torso_radius)
+create_part("Neck", head_center, (shoulder_w,0,shoulder_h), 0.5*torso_radius)
+create_part("Shoulders",(shoulder_w,arm_y_offset,shoulder_h),(shoulder_w,-arm_y_offset,shoulder_h),.05)
+
 bpy.ops.mesh.primitive_uv_sphere_add(radius=0.16, location=head_center)
 
 # Left Side
