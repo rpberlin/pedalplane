@@ -1,10 +1,17 @@
-*.pyc
-src/__pycache__
-__pycache__/
-.env
 # macOS
 .DS_Store
 
 # Python
 __pycache__/
 *.pyc
+.venv/
+.env
+
+# Excel temporary lock files
+~$*.xlsx
+
+# XFOIL scratch output (curated analysis results stay in results/)
+:00.bl
+
+# Local solver execution logs
+/results/wing_solver_comparison/*.log

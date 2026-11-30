@@ -1,0 +1,13 @@
+{
+  "airfoil": "dae11.dat",
+  "Re": 100000,
+  "Mach": 0,
+  "Ncrit": 9,
+  "max_iter": 200,
+  "alpha_step_deg": 1,
+  "initialization": "independent cold starts",
+  "xfoil_version": "6.99",
+  "flexfoil_version": "1.1.4",
+  "original_nodes": 140,
+  "default_nodes": 160
+}

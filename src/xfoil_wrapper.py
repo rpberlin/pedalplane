@@ -496,6 +496,7 @@ def run_xfoil(
 
     # --- Construct XFOIL command script line-by-line (no stray whitespace) ---
     xfoil_cmds = [
+        "PLOP", "G", "",  # Disable graphics for unattended/headless runs.
         f"LOAD {airfoil_path}",
         #"PANE",
         "OPER",
@@ -522,6 +523,7 @@ def run_xfoil(
     try:
         proc = subprocess.run(
             [xfoil_path],
+            cwd=tmpdir,  # Keep solver scratch files outside the workspace.
             input=xfoil_input.encode("ascii", errors="ignore"),
             stdout=subprocess.PIPE,
             stderr=subprocess.PIPE,

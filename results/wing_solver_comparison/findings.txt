@@ -1,0 +1,46 @@
+DAE11 solver comparison
+=======================
+Baseline: simple_wing.py's run_xfoil path, XFOIL 6.99, independent cold starts.
+FlexFoil: installed 1.1.4, independent Airfoil.solve calls, store=False.
+Conditions: Re=100000, Mach=0, Ncrit=9, 200 iterations, alpha=-6..12 by 1 degree.
+Same input file bytes as original external Xfoil airfoil database (verified).
+Original geometry has 140 nodes. FlexFoil normally repanels to 160 nodes;
+we compare both identical original nodes and FlexFoil's default repaneling.
+
+Reproduce: MPLBACKEND=Agg python3 src/compare_wing_solvers.py
+
+Converged points:
+XFOIL: 13/19. Failed: -2, 1, 3, 9, 10, 11 degrees.
+FlexFoil identical nodes: 16/19. Failed: -2, 1, 11 degrees.
+FlexFoil default 160: 17/19. Failed: 8, 11 degrees.
+Only mutually converged points enter discrepancy statistics.
+Failed FlexFoil iterates remain in CSV for inspection; do not treat them as valid.
+
+Identical-node comparison: 10 of the 13 mutually converged points agree within
+0.00006 CL, 0.000005 CD, and 0.00005 CM (approximately XFOIL output rounding).
+Exceptions are -4, -1, and 0 degrees.
+At -4 degrees, FlexFoil minus XFOIL:
+CL=-0.1012573, CD=+0.00755153, CM=+0.01793667.
+At -1 degrees: CL=-0.0119803, CD=+0.00092789, CM=+0.00035515.
+At 0 degrees: CL=+0.0054321, CD=-0.00054761, CM=-0.00011998.
+
+Default repaneling produces additional differences. Largest mutually converged
+CL difference is 0.132507 at -3 degrees; maximum CD difference is 0.00757641
+at the same angle. Do not attribute these entirely to solver differences.
+
+Additional independent checks at 800 iterations at -4,-2,0,1,3,8,9,10,11:
+No failed points recovered in either XFOIL or either FlexFoil configuration.
+The -4 and 0 degree discrepancies persist. See iteration_800_checks.csv.
+These checks suggest increasing the iteration limit alone does not solve the
+problem. Different nonlinear solution paths/transition/separation behavior are
+possible explanations, but their cause is not established by these coefficients.
+A continuation sweep and boundary-layer/transition diagnostics would be needed.
+
+Implementation notes:
+The existing wrapper required graphics disabled (PLOP/G) for unattended operation.
+A short /tmp airfoil path avoids legacy XFOIL filename-buffer failures.
+Solver scratch files are now directed to /tmp rather than the repository.
+The original simple_wing.py remains unchanged; the comparison reuses its solver
+function and DAE11 selection, overrides Reynolds number as requested, and retains
+missing results instead of replacing them with zero.
+No experimental validation is implied by either solver's convergence flag.
