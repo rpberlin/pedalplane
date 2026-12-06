@@ -1,0 +1,83 @@
+{
+  "dual_alternating": {
+    "tip_up_m": {
+      "coarse": 0.3054629875055672,
+      "refined": 0.3140146346529468,
+      "relative_change": 0.027233275789298798
+    },
+    "tip_twist_deg": {
+      "coarse": -25.59697517108477,
+      "refined": -25.267267481930766,
+      "relative_change": 0.013048806697827051
+    },
+    "tip_local_dihedral_deg": {
+      "coarse": 6.344601414900439,
+      "refined": 6.706176290889452,
+      "relative_change": 0.05391669713189968
+    },
+    "tangent_tip_vertical_compliance_m_N": {
+      "coarse": 0.016889481999906968,
+      "refined": 0.01696810213221623,
+      "relative_change": 0.004633407537074598
+    },
+    "frozen_state_buckling_multiplier": {
+      "coarse": 2.4802631894646483,
+      "refined": 2.4738680691740313,
+      "relative_change": 0.0025850692566447724
+    }
+  },
+  "dual_crossed": {
+    "tip_up_m": {
+      "coarse": 0.30743297344013604,
+      "refined": 0.315855906377258,
+      "relative_change": 0.026667011023253247
+    },
+    "tip_twist_deg": {
+      "coarse": -25.06013390219986,
+      "refined": -24.759381916221038,
+      "relative_change": 0.012146990865785044
+    },
+    "tip_local_dihedral_deg": {
+      "coarse": 6.4158575986531385,
+      "refined": 6.773872840540647,
+      "relative_change": 0.05285237120851146
+    },
+    "tangent_tip_vertical_compliance_m_N": {
+      "coarse": 0.016697571190503226,
+      "refined": 0.016758341098466453,
+      "relative_change": 0.003626248421974693
+    },
+    "frozen_state_buckling_multiplier": {
+      "coarse": 2.4909514494341263,
+      "refined": 2.484467034399465,
+      "relative_change": 0.0026099823201029613
+    }
+  },
+  "single80": {
+    "tip_up_m": {
+      "coarse": 0.14698445980261127,
+      "refined": 0.14980991881916317,
+      "relative_change": 0.018860293355892788
+    },
+    "tip_twist_deg": {
+      "coarse": -11.96452791448817,
+      "refined": -11.833152883722788,
+      "relative_change": 0.011102284577603795
+    },
+    "tip_local_dihedral_deg": {
+      "coarse": 5.013764600733476,
+      "refined": 5.176923252547587,
+      "relative_change": 0.03151652899892215
+    },
+    "tangent_tip_vertical_compliance_m_N": {
+      "coarse": 0.012815979637415357,
+      "refined": 0.01281693767490342,
+      "relative_change": 7.474776833310738e-05
+    },
+    "frozen_state_buckling_multiplier": {
+      "coarse": 4.903066468869777,
+      "refined": 4.891956471455723,
+      "relative_change": 0.002271074462514131
+    }
+  }
+}

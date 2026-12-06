@@ -1,0 +1,89 @@
+Authorized overnight study: maximum eight hours, seven hours of numerical search
+and up to one hour for independent recomputation, refinement and reporting. Wing
+warping is excluded. No git push/commit, workbook edit, purchase or external
+message is part of this job. Original aerodynamic and structural designs remain
+unchanged. Source and required input snapshots are frozen before execution.
+
+Wing
+20 m span, previous 3-degree geometric washout and 250 W rigid-wing aerodynamic
+loads: lift 1124.085 N at 11.7217 m/s. Forward spine 50/46.5 central, 38/34.5
+intermediate and 15/14 outer; rear 20/19 at 0.7c. Prior forward-axis placement,
+hybrid 1 mm/sandwich ribs and alternating 1.5 mm internal diagonals are retained.
+Guy anchor remains 1.5 m below the forward-spine root. Attachment points range
+from 3 to 9 m in 0.25 m increments, diameters from 1 to 3 mm in 0.25 mm increments.
+Both one-guy-per-spine and two-guys-per-spine layouts on each half-wing are
+explored. Guys are initially taut at unloaded geometry with zero pretension.
+Their unloaded lengths are set by geometry, not optimized for wing warping.
+Wire mass counts both half-wings. Guy fittings and drag are excluded.
+
+Wire steel E=200 GPa and density=7850 kg/m3. Tube E=52 GPa, density=1500 kg/m3,
+independent provisional G=3.5 GPa. Rib and sandwich properties are the same
+unverified assumptions as the earlier 3D benchmark (0.5 mm faces/4 mm core,
+core G=10 MPa). Both spines are fixed at the centre, joints are ideal, and short
+tip closures remain ideal rigid load collectors of unspecified mass.
+
+Ranking retains tradeoffs in mass, maximum section twist, displacement and wire
+stress. Provisional candidate screens: maximum resultant spine displacement
+0.5 m, maximum twist 2 degrees (strict) or 5 degrees (relaxed), maximum wire
+stress 200 MPa, positive tangent and ideal global multiplier at least 2. These
+are study targets, NOT verified material allowables or aircraft safety factors.
+Coarse search has 1.5 beam subdivisions/m and two rib segments; selected cases
+are recomputed at 3/m and three rib segments; one finalist at 6/m and four rib
+segments. Large rotations are diagnostic only. Aerodynamic loads are frozen;
+no coupled aeroelastic, flutter, gust, reversed/asymmetric-load, joint, local
+shell, rib bond, anchor-frame or fatigue qualification is claimed.
+
+Propeller
+Continue prior 3 m diameter, two blades and 1 m aerodynamic hub cutout, 250 W
+shaft power, at 40 km/h = 11.111111 m/s. Five, seven and nine uniformly spaced
+design profiles are explored. Chord range 0.10-0.50 m; pitch range 0-80 degrees;
+RPM is solved from shaft power on 60-800 RPM with positive dP/dRPM and 0.2%
+power tolerance, with local Mach <=0.3. Only DAE11/21/31/41/51 quality-approved
+FlexFoil/QPROP fits are allowed, inside their supported Reynolds/CL envelopes.
+Raw converged FlexFoil CM(CL,log Re) is interpolated separately, with no moment
+extrapolation. This is a bounded mixed local/multi-start study, not proof of a
+global optimum. Rigid-model thrust is the objective; weight/thrust tradeoffs are
+retained for designs meeting the provisional structural screens.
+
+Propeller construction is one continuous 3 m Industrial Performance tube across
+the two blades, fixed at its centre. The 1 m hub cutout is an aerodynamic blank,
+not an assumed 1 m structural clamp. Candidate 3 m products are independently
+listed in the supplier catalogue; 22/18 is excluded because it displays out of
+stock. Availability display is not a warehouse quantity/delivery confirmation.
+Mass is calculated with measured effective density, not assumed from shop
+weights. A circular tube sits on each profile's camber line; profiles may be
+offset to keep the circular spine straight. Baseline placement is 0.3c.
+Tube fit is checked across the blade with 0.5 mm diametral installation margin,
+using the smaller of the linear design chord and retained QPROP spline samples.
+This is not a manufacturing tolerance stack or exact dense spline fit proof.
+
+Baseline prop ribs are gross 1 mm carbon-sheet airfoil blanks every 0.2 m from
+0.5 to 1.5 m radius; no lightening cutouts or tube holes are deducted. Their
+areal density is the measured 89 g/(0.2*0.3 m2)=1.483333 kg/m2. Covering mass is
+assumed 0.05 kg/m2 on the airfoil contour, with no covering stiffness credited;
+finalists also receive 0 and 0.10 kg/m2 sensitivities. Printed shoulders,
+adhesive, hub clamp, fittings, balancing, shaft and spinner masses are unknown
+and excluded, not zero-weight validated parts. Finalists are screened for axes
+0.2,0.25,0.3,0.35,0.4c and rib spacings 0.10,0.15,0.20,0.25 m.
+
+Rotating structural model: two-plane Euler-Bernoulli bending with centrifugal
+axial tension/geometric stiffening, in-plane centrifugal spin softening, rib/
+covering off-axis centrifugal loading, centrifugal pitching torque and its
+linearized torsional stiffness. Local quarter-chord aerodynamic moments and
+force eccentricity are included. Worst +/- tangential gravity is enveloped for
+bending; it is not a transient multibody analysis. Tube E=52 GPa, G=3.5 GPa,
+density=1500 kg/m3. Nominal blade mesh is 60 elements plus rib stations;
+selected designs are recomputed at 120 and 240 elements.
+
+Propeller provisional targets: max elastic displacement 50 mm, max elastic
+twist 2 degrees, peak axial+bending stress 100 MPa and torsional shear 15 MPa.
+Stress numbers are unverified screening assumptions, NOT measured design
+allowables. Non-positive stiffness, missing CM coverage and poor tube fit are
+rejected. All-blade radial thrust and shaft torque are reconstructed and
+checked against QPROP, and shaft efficiency must not exceed the power bound.
+No local shell stability, composite failure criterion, rib buckling, bond/
+shoulder/hub-clamp strength, fatigue, balance, gyroscopic manoeuvre, transient,
+rotordynamic/Campbell or flutter approval is implied. The aerodynamic solver
+does not feed back structural deformation. Reported maxima are therefore rigid
+aerodynamic predictions subject to one-way structural screens, not verified
+loaded-shape performance. A compensating manufactured pitch is not assumed.

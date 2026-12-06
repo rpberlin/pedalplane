@@ -1,0 +1,1058 @@
+{
+  "generated_utc": "2026-12-02T06:12:05.936433+00:00",
+  "wing_status": {
+    "phase": "completed",
+    "finished_utc": "2026-12-02T06:11:59.413840+00:00",
+    "evaluated": 10809,
+    "failed": 107,
+    "verified": 6
+  },
+  "propeller_status": {
+    "phase": "completed",
+    "finished_utc": "2026-12-02T06:11:13.744395+00:00",
+    "evaluated": 63784,
+    "valid": 53964,
+    "structurally_screened": 32442,
+    "verified": 5
+  },
+  "wing_verified": [
+    {
+      "evaluation": 2027,
+      "design": {
+        "guys": [
+          {
+            "spine": "front",
+            "station_m": 3.5,
+            "diameter_mm": 2.0
+          },
+          {
+            "spine": "front",
+            "station_m": 7.5,
+            "diameter_mm": 2.0
+          },
+          {
+            "spine": "rear",
+            "station_m": 4.0,
+            "diameter_mm": 2.25
+          },
+          {
+            "spine": "rear",
+            "station_m": 8.0,
+            "diameter_mm": 1.75
+          }
+        ]
+      },
+      "coarse_metrics": {
+        "mass_kg": 9.630338185585687,
+        "max_section_twist_deg": 1.672266904490029,
+        "max_main_vertical_displacement_m": 0.09520917919080325,
+        "tip_rise_m": 0.09520917919080325,
+        "max_wire_stress_MPa": 169.24494032201272,
+        "max_wire_tension_N": 531.6986611728781,
+        "max_spine_displacement_m": 0.1022838924923773,
+        "ideal_global_multiplier": 2.447035557727226,
+        "maximum_nodal_rotation_deg": 4.374505072848844,
+        "positive_tangent": true,
+        "screen_5deg_pass": true,
+        "screen_2deg_pass": true
+      },
+      "verified_metrics": {
+        "mass_kg": 9.630336471142607,
+        "max_section_twist_deg": 1.6745986621327358,
+        "max_main_vertical_displacement_m": 0.09585829207090514,
+        "tip_rise_m": 0.09585829207090514,
+        "max_wire_stress_MPa": 169.37371387180175,
+        "max_wire_tension_N": 532.103215210872,
+        "max_spine_displacement_m": 0.10305565473645388,
+        "ideal_global_multiplier": 2.4419514666642863,
+        "maximum_nodal_rotation_deg": 4.258253304037307,
+        "positive_tangent": true,
+        "screen_5deg_pass": true,
+        "screen_2deg_pass": true
+      }
+    },
+    {
+      "evaluation": 1712,
+      "design": {
+        "guys": [
+          {
+            "spine": "front",
+            "station_m": 3.5,
+            "diameter_mm": 2.0
+          },
+          {
+            "spine": "front",
+            "station_m": 7.5,
+            "diameter_mm": 2.0
+          },
+          {
+            "spine": "rear",
+            "station_m": 4.0,
+            "diameter_mm": 2.0
+          },
+          {
+            "spine": "rear",
+            "station_m": 8.0,
+            "diameter_mm": 1.75
+          }
+        ]
+      },
+      "coarse_metrics": {
+        "mass_kg": 9.574331912006118,
+        "max_section_twist_deg": 1.7203796535092821,
+        "max_main_vertical_displacement_m": 0.09435696122175802,
+        "tip_rise_m": 0.09435696122175802,
+        "max_wire_stress_MPa": 168.91860921219077,
+        "max_wire_tension_N": 530.6734617556236,
+        "max_spine_displacement_m": 0.10167172799338191,
+        "ideal_global_multiplier": 2.4443880932890756,
+        "maximum_nodal_rotation_deg": 4.410601850383514,
+        "positive_tangent": true,
+        "screen_5deg_pass": true,
+        "screen_2deg_pass": true
+      },
+      "verified_metrics": {
+        "mass_kg": 9.574330197563038,
+        "max_section_twist_deg": 1.7205507677224483,
+        "max_main_vertical_displacement_m": 0.09500663797381992,
+        "tip_rise_m": 0.09500663797381992,
+        "max_wire_stress_MPa": 169.04791588753508,
+        "max_wire_tension_N": 531.0796906569454,
+        "max_spine_displacement_m": 0.10244377538173789,
+        "ideal_global_multiplier": 2.439349396731034,
+        "maximum_nodal_rotation_deg": 4.293036263131773,
+        "positive_tangent": true,
+        "screen_5deg_pass": true,
+        "screen_2deg_pass": true
+      }
+    },
+    {
+      "evaluation": 2305,
+      "design": {
+        "guys": [
+          {
+            "spine": "front",
+            "station_m": 3.5,
+            "diameter_mm": 2.25
+          },
+          {
+            "spine": "front",
+            "station_m": 7.75,
+            "diameter_mm": 2.0
+          },
+          {
+            "spine": "rear",
+            "station_m": 4.0,
+            "diameter_mm": 1.5
+          },
+          {
+            "spine": "rear",
+            "station_m": 8.0,
+            "diameter_mm": 2.0
+          }
+        ]
+      },
+      "coarse_metrics": {
+        "mass_kg": 9.638183028961283,
+        "max_section_twist_deg": 1.603443260607923,
+        "max_main_vertical_displacement_m": 0.08530940986412026,
+        "tip_rise_m": 0.05232613357133305,
+        "max_wire_stress_MPa": 158.23799501902118,
+        "max_wire_tension_N": 497.1193226705352,
+        "max_spine_displacement_m": 0.09300447602441075,
+        "ideal_global_multiplier": 2.3073095089914872,
+        "maximum_nodal_rotation_deg": 3.559052091523758,
+        "positive_tangent": true,
+        "screen_5deg_pass": true,
+        "screen_2deg_pass": true
+      },
+      "verified_metrics": {
+        "mass_kg": 9.63818131420581,
+        "max_section_twist_deg": 1.6122355460764564,
+        "max_main_vertical_displacement_m": 0.0853416840919711,
+        "tip_rise_m": 0.052936544006036555,
+        "max_wire_stress_MPa": 158.3568298725082,
+        "max_wire_tension_N": 497.4926533732404,
+        "max_spine_displacement_m": 0.09303930147900447,
+        "ideal_global_multiplier": 2.3034931528943847,
+        "maximum_nodal_rotation_deg": 3.459267241332134,
+        "positive_tangent": true,
+        "screen_5deg_pass": true,
+        "screen_2deg_pass": true
+      }
+    },
+    {
+      "evaluation": 1555,
+      "design": {
+        "guys": [
+          {
+            "spine": "front",
+            "station_m": 3.5,
+            "diameter_mm": 2.0
+          },
+          {
+            "spine": "front",
+            "station_m": 7.75,
+            "diameter_mm": 1.75
+          },
+          {
+            "spine": "rear",
+            "station_m": 4.0,
+            "diameter_mm": 1.25
+          },
+          {
+            "spine": "rear",
+            "station_m": 8.0,
+            "diameter_mm": 2.0
+          }
+        ]
+      },
+      "coarse_metrics": {
+        "mass_kg": 9.460801680568192,
+        "max_section_twist_deg": 2.053736457576835,
+        "max_main_vertical_displacement_m": 0.09289605756408746,
+        "tip_rise_m": 0.059808621716008446,
+        "max_wire_stress_MPa": 196.45298669199877,
+        "max_wire_tension_N": 474.08510283218976,
+        "max_spine_displacement_m": 0.098328090460772,
+        "ideal_global_multiplier": 2.287402189274548,
+        "maximum_nodal_rotation_deg": 3.500458880711096,
+        "positive_tangent": true,
+        "screen_5deg_pass": true,
+        "screen_2deg_pass": false
+      },
+      "verified_metrics": {
+        "mass_kg": 9.460799965812718,
+        "max_section_twist_deg": 2.070757150195421,
+        "max_main_vertical_displacement_m": 0.09293592013070877,
+        "tip_rise_m": 0.06042426826442689,
+        "max_wire_stress_MPa": 196.60290662584535,
+        "max_wire_tension_N": 474.17125981942917,
+        "max_spine_displacement_m": 0.09836674113181682,
+        "ideal_global_multiplier": 2.2836928917916524,
+        "maximum_nodal_rotation_deg": 3.543893565446902,
+        "positive_tangent": true,
+        "screen_5deg_pass": true,
+        "screen_2deg_pass": false
+      }
+    },
+    {
+      "evaluation": 1201,
+      "design": {
+        "guys": [
+          {
+            "spine": "front",
+            "station_m": 3.5,
+            "diameter_mm": 2.5
+          },
+          {
+            "spine": "front",
+            "station_m": 7.75,
+            "diameter_mm": 1.75
+          },
+          {
+            "spine": "rear",
+            "station_m": 4.0,
+            "diameter_mm": 1.25
+          },
+          {
+            "spine": "rear",
+            "station_m": 8.0,
+            "diameter_mm": 1.75
+          }
+        ]
+      },
+      "coarse_metrics": {
+        "mass_kg": 9.472339204596706,
+        "max_section_twist_deg": 1.7657040545565839,
+        "max_main_vertical_displacement_m": 0.09076673896813456,
+        "tip_rise_m": 0.06424196656340066,
+        "max_wire_stress_MPa": 199.4745909007398,
+        "max_wire_tension_N": 479.7926180973139,
+        "max_spine_displacement_m": 0.09898525171733728,
+        "ideal_global_multiplier": 2.2727550112051498,
+        "maximum_nodal_rotation_deg": 3.4557469684288415,
+        "positive_tangent": true,
+        "screen_5deg_pass": true,
+        "screen_2deg_pass": true
+      },
+      "verified_metrics": {
+        "mass_kg": 9.472337489841232,
+        "max_section_twist_deg": 1.7688593007772293,
+        "max_main_vertical_displacement_m": 0.09080267746151013,
+        "tip_rise_m": 0.0648681319963878,
+        "max_wire_stress_MPa": 199.63468415745578,
+        "max_wire_tension_N": 480.17768750606734,
+        "max_spine_displacement_m": 0.09902309994707113,
+        "ideal_global_multiplier": 2.2691259709145144,
+        "maximum_nodal_rotation_deg": 3.5408181000697443,
+        "positive_tangent": true,
+        "screen_5deg_pass": true,
+        "screen_2deg_pass": true
+      }
+    },
+    {
+      "evaluation": 2237,
+      "design": {
+        "guys": [
+          {
+            "spine": "front",
+            "station_m": 3.5,
+            "diameter_mm": 2.0
+          },
+          {
+            "spine": "front",
+            "station_m": 7.5,
+            "diameter_mm": 2.0
+          },
+          {
+            "spine": "rear",
+            "station_m": 4.0,
+            "diameter_mm": 1.5
+          },
+          {
+            "spine": "rear",
+            "station_m": 8.0,
+            "diameter_mm": 1.75
+          }
+        ]
+      },
+      "coarse_metrics": {
+        "mass_kg": 9.482086284933883,
+        "max_section_twist_deg": 1.8902435261497852,
+        "max_main_vertical_displacement_m": 0.09136652164936357,
+        "tip_rise_m": 0.09136652164936357,
+        "max_wire_stress_MPa": 167.7712297789897,
+        "max_wire_tension_N": 527.0688629573991,
+        "max_spine_displacement_m": 0.09954120905345051,
+        "ideal_global_multiplier": 2.435409693362603,
+        "maximum_nodal_rotation_deg": 4.546837053611286,
+        "positive_tangent": true,
+        "screen_5deg_pass": true,
+        "screen_2deg_pass": true
+      },
+      "verified_metrics": {
+        "mass_kg": 9.482084570490803,
+        "max_section_twist_deg": 1.8953545316940918,
+        "max_main_vertical_displacement_m": 0.09201816518462948,
+        "tip_rise_m": 0.09201816518462948,
+        "max_wire_stress_MPa": 167.9023521590814,
+        "max_wire_tension_N": 527.4807960634164,
+        "max_spine_displacement_m": 0.10031389507851292,
+        "ideal_global_multiplier": 2.4305247406808883,
+        "maximum_nodal_rotation_deg": 4.425004949907635,
+        "positive_tangent": true,
+        "screen_5deg_pass": true,
+        "screen_2deg_pass": true
+      }
+    }
+  ],
+  "propeller_verified": [
+    {
+      "evaluation": 63174,
+      "thrust_N": 20.86,
+      "rpm": 122.23070968098423,
+      "refined_structure": {
+        "tube": {
+          "od_m": 0.022,
+          "id_m": 0.02,
+          "length_m": 3.0,
+          "source_url": "https://www.carbonwebshop.de/carbon-rohre/industrial-performance-rundrohre/industrial-performance-rundrohr-22x20x3000mm/",
+          "availability": "add_to_cart"
+        },
+        "axis_fraction": 0.3,
+        "rib_spacing_m": 0.2,
+        "covering_kg_m2": 0.05,
+        "fits": true,
+        "available_diameter_m": 0.022502739042338966,
+        "fit_margin_mm": 0.5027390423389677,
+        "modeled_mass_kg": 0.3983259540249998,
+        "tube_mass_kg": 0.2968805057642352,
+        "ribs_mass_kg": 0.058414266498287334,
+        "covering_mass_kg": 0.043031181762477284,
+        "ribs_per_blade": 6,
+        "max_deflection_m": 0.048929343422398026,
+        "max_twist_deg": 1.0334399468830153,
+        "peak_axial_plus_bending_stress_MPa": 47.31212083173286,
+        "peak_torsional_shear_MPa": 0.6511741963990211,
+        "root_centrifugal_N": 26.54879545652988,
+        "tip_axial_extension_m": 7.965740317832291e-06,
+        "stiffness_screen_pass": true,
+        "provisional_stress_screen_pass": true,
+        "n_elements": 240,
+        "G_GPa": 3.5
+      },
+      "verification_path": "/Users/ryanblanchard/myApplications/pedalplane/results/overnight_design/2026-12-01/propeller/candidate_0063174/verification.json"
+    },
+    {
+      "evaluation": 59365,
+      "thrust_N": 20.85,
+      "rpm": 122.30144195101302,
+      "refined_structure": {
+        "tube": {
+          "od_m": 0.022,
+          "id_m": 0.02,
+          "length_m": 3.0,
+          "source_url": "https://www.carbonwebshop.de/carbon-rohre/industrial-performance-rundrohre/industrial-performance-rundrohr-22x20x3000mm/",
+          "availability": "add_to_cart"
+        },
+        "axis_fraction": 0.3,
+        "rib_spacing_m": 0.2,
+        "covering_kg_m2": 0.05,
+        "fits": true,
+        "available_diameter_m": 0.022502739042338966,
+        "fit_margin_mm": 0.5027390423389677,
+        "modeled_mass_kg": 0.39828223120629946,
+        "tube_mass_kg": 0.2968805057642352,
+        "ribs_mass_kg": 0.05838402702419643,
+        "covering_mass_kg": 0.043017698417867865,
+        "ribs_per_blade": 6,
+        "max_deflection_m": 0.04879661938140739,
+        "max_twist_deg": 1.0315976234044875,
+        "peak_axial_plus_bending_stress_MPa": 47.244138636663315,
+        "peak_torsional_shear_MPa": 0.6497544952964562,
+        "root_centrifugal_N": 26.57300960781687,
+        "tip_axial_extension_m": 7.97245820617583e-06,
+        "stiffness_screen_pass": true,
+        "provisional_stress_screen_pass": true,
+        "n_elements": 240,
+        "G_GPa": 3.5
+      },
+      "verification_path": "/Users/ryanblanchard/myApplications/pedalplane/results/overnight_design/2026-12-01/propeller/candidate_0059365/verification.json"
+    },
+    {
+      "evaluation": 53401,
+      "thrust_N": 20.82,
+      "rpm": 122.238818380155,
+      "refined_structure": {
+        "tube": {
+          "od_m": 0.022,
+          "id_m": 0.02,
+          "length_m": 3.0,
+          "source_url": "https://www.carbonwebshop.de/carbon-rohre/industrial-performance-rundrohre/industrial-performance-rundrohr-22x20x3000mm/",
+          "availability": "add_to_cart"
+        },
+        "axis_fraction": 0.3,
+        "rib_spacing_m": 0.2,
+        "covering_kg_m2": 0.05,
+        "fits": true,
+        "available_diameter_m": 0.022501354578049207,
+        "fit_margin_mm": 0.5013545780492081,
+        "modeled_mass_kg": 0.3905596806400633,
+        "tube_mass_kg": 0.2968805057642352,
+        "ribs_mass_kg": 0.053038238369683716,
+        "covering_mass_kg": 0.040640936506144365,
+        "ribs_per_blade": 6,
+        "max_deflection_m": 0.048590172445982675,
+        "max_twist_deg": 0.8664883150923824,
+        "peak_axial_plus_bending_stress_MPa": 47.074224466340034,
+        "peak_torsional_shear_MPa": 0.5169587545482894,
+        "root_centrifugal_N": 25.963719545689248,
+        "tip_axial_extension_m": 7.806299530986634e-06,
+        "stiffness_screen_pass": true,
+        "provisional_stress_screen_pass": true,
+        "n_elements": 240,
+        "G_GPa": 3.5
+      },
+      "verification_path": "/Users/ryanblanchard/myApplications/pedalplane/results/overnight_design/2026-12-01/propeller/candidate_0053401/verification.json"
+    },
+    {
+      "evaluation": 58905,
+      "thrust_N": 20.81,
+      "rpm": 122.25636077837002,
+      "refined_structure": {
+        "tube": {
+          "od_m": 0.022,
+          "id_m": 0.02,
+          "length_m": 3.0,
+          "source_url": "https://www.carbonwebshop.de/carbon-rohre/industrial-performance-rundrohre/industrial-performance-rundrohr-22x20x3000mm/",
+          "availability": "add_to_cart"
+        },
+        "axis_fraction": 0.3,
+        "rib_spacing_m": 0.2,
+        "covering_kg_m2": 0.05,
+        "fits": true,
+        "available_diameter_m": 0.022501354578049207,
+        "fit_margin_mm": 0.5013545780492081,
+        "modeled_mass_kg": 0.3903868065690746,
+        "tube_mass_kg": 0.2968805057642352,
+        "ribs_mass_kg": 0.05291967002344791,
+        "covering_mass_kg": 0.040586630781391506,
+        "ribs_per_blade": 6,
+        "max_deflection_m": 0.04855606917174945,
+        "max_twist_deg": 0.8618939906478043,
+        "peak_axial_plus_bending_stress_MPa": 47.04852100385952,
+        "peak_torsional_shear_MPa": 0.5145466867425679,
+        "root_centrifugal_N": 25.95362149941128,
+        "tip_axial_extension_m": 7.802164103551834e-06,
+        "stiffness_screen_pass": true,
+        "provisional_stress_screen_pass": true,
+        "n_elements": 240,
+        "G_GPa": 3.5
+      },
+      "verification_path": "/Users/ryanblanchard/myApplications/pedalplane/results/overnight_design/2026-12-01/propeller/candidate_0058905/verification.json"
+    },
+    {
+      "evaluation": 693,
+      "thrust_N": 20.58,
+      "rpm": 129.00724122872813,
+      "refined_structure": {
+        "tube": {
+          "od_m": 0.022,
+          "id_m": 0.02,
+          "length_m": 3.0,
+          "source_url": "https://www.carbonwebshop.de/carbon-rohre/industrial-performance-rundrohre/industrial-performance-rundrohr-22x20x3000mm/",
+          "availability": "add_to_cart"
+        },
+        "axis_fraction": 0.3,
+        "rib_spacing_m": 0.2,
+        "covering_kg_m2": 0.05,
+        "fits": true,
+        "available_diameter_m": 0.022539576873412855,
+        "fit_margin_mm": 0.5395768734128559,
+        "modeled_mass_kg": 0.38676074534393057,
+        "tube_mass_kg": 0.2968805057642352,
+        "ribs_mass_kg": 0.05047156667724552,
+        "covering_mass_kg": 0.03940867290244985,
+        "ribs_per_blade": 6,
+        "max_deflection_m": 0.04918998328067482,
+        "max_twist_deg": 0.8628367722272643,
+        "peak_axial_plus_bending_stress_MPa": 46.47066083906021,
+        "peak_torsional_shear_MPa": 0.5323786777379822,
+        "root_centrifugal_N": 28.520811895808556,
+        "tip_axial_extension_m": 8.557649688724592e-06,
+        "stiffness_screen_pass": true,
+        "provisional_stress_screen_pass": true,
+        "n_elements": 240,
+        "G_GPa": 3.5
+      },
+      "verification_path": "/Users/ryanblanchard/myApplications/pedalplane/results/overnight_design/2026-12-01/propeller/candidate_0000693/verification.json"
+    }
+  ],
+  "best_propeller_aero": {
+    "evaluation": 14973,
+    "n_profiles": 9,
+    "thrust_N": 20.86,
+    "rpm": 122.42555152704676,
+    "shaft_power_W": 249.99728863788172,
+    "efficiency": 0.927121166155947,
+    "mass_kg": 0.3991411834020254,
+    "stiffness_screen_pass": true,
+    "merit": 20.86,
+    "chords_m": [
+      0.19463081133299207,
+      0.19881750418587552,
+      0.202960185134753,
+      0.26244844038656523,
+      0.19358874512227842,
+      0.23036248060069095,
+      0.21335079690838404,
+      0.1984068602192006,
+      0.19472269423464914
+    ],
+    "twists_deg": [
+      60.85811317993167,
+      56.855730482308196,
+      51.44739761932656,
+      44.87357882255132,
+      43.52569193648657,
+      39.23117646336151,
+      36.06621912190758,
+      32.6292213528256,
+      29.222968162946582
+    ],
+    "airfoils": [
+      "dae41.dat",
+      "dae41.dat",
+      "dae41.dat",
+      "dae51.dat",
+      "dae41.dat",
+      "dae41.dat",
+      "dae41.dat",
+      "dae41.dat",
+      "dae41.dat"
+    ]
+  },
+  "best_propeller_screened": {
+    "evaluation": 63174,
+    "n_profiles": 9,
+    "thrust_N": 20.86,
+    "rpm": 122.23070968098423,
+    "shaft_power_W": 249.98341382452733,
+    "efficiency": 0.9271726241024584,
+    "mass_kg": 0.39832595504975815,
+    "stiffness_screen_pass": true,
+    "merit": 20.86,
+    "chords_m": [
+      0.1930438211285874,
+      0.19881750418587552,
+      0.20255352180982317,
+      0.26244844038656523,
+      0.19355647295883793,
+      0.22813774100337073,
+      0.21098672614489794,
+      0.1984127901148694,
+      0.19278368938809648
+    ],
+    "twists_deg": [
+      60.91195188719574,
+      57.30285922261448,
+      51.379564987088195,
+      44.89896813473242,
+      43.53253358714742,
+      39.23117646336151,
+      36.08740732247246,
+      32.6292213528256,
+      29.80309288920425
+    ],
+    "airfoils": [
+      "dae41.dat",
+      "dae41.dat",
+      "dae41.dat",
+      "dae51.dat",
+      "dae41.dat",
+      "dae41.dat",
+      "dae41.dat",
+      "dae41.dat",
+      "dae41.dat"
+    ]
+  },
+  "best_verified_propeller": {
+    "evaluation": 63174,
+    "thrust_N": 20.86,
+    "rpm": 122.23070968098423,
+    "refined_structure": {
+      "tube": {
+        "od_m": 0.022,
+        "id_m": 0.02,
+        "length_m": 3.0,
+        "source_url": "https://www.carbonwebshop.de/carbon-rohre/industrial-performance-rundrohre/industrial-performance-rundrohr-22x20x3000mm/",
+        "availability": "add_to_cart"
+      },
+      "axis_fraction": 0.3,
+      "rib_spacing_m": 0.2,
+      "covering_kg_m2": 0.05,
+      "fits": true,
+      "available_diameter_m": 0.022502739042338966,
+      "fit_margin_mm": 0.5027390423389677,
+      "modeled_mass_kg": 0.3983259540249998,
+      "tube_mass_kg": 0.2968805057642352,
+      "ribs_mass_kg": 0.058414266498287334,
+      "covering_mass_kg": 0.043031181762477284,
+      "ribs_per_blade": 6,
+      "max_deflection_m": 0.048929343422398026,
+      "max_twist_deg": 1.0334399468830153,
+      "peak_axial_plus_bending_stress_MPa": 47.31212083173286,
+      "peak_torsional_shear_MPa": 0.6511741963990211,
+      "root_centrifugal_N": 26.54879545652988,
+      "tip_axial_extension_m": 7.965740317832291e-06,
+      "stiffness_screen_pass": true,
+      "provisional_stress_screen_pass": true,
+      "n_elements": 240,
+      "G_GPa": 3.5
+    },
+    "verification_path": "/Users/ryanblanchard/myApplications/pedalplane/results/overnight_design/2026-12-01/propeller/candidate_0063174/verification.json"
+  },
+  "best_verified_wing_2deg": {
+    "evaluation": 2237,
+    "design": {
+      "guys": [
+        {
+          "spine": "front",
+          "station_m": 3.5,
+          "diameter_mm": 2.0
+        },
+        {
+          "spine": "front",
+          "station_m": 7.5,
+          "diameter_mm": 2.0
+        },
+        {
+          "spine": "rear",
+          "station_m": 4.0,
+          "diameter_mm": 1.5
+        },
+        {
+          "spine": "rear",
+          "station_m": 8.0,
+          "diameter_mm": 1.75
+        }
+      ]
+    },
+    "verified_metrics": {
+      "mass_kg": 9.482098247650201,
+      "max_section_twist_deg": 1.8899821527846377,
+      "max_main_vertical_displacement_m": 0.09935263790471376,
+      "tip_rise_m": 0.09935263790471376,
+      "max_wire_stress_MPa": 168.6086226603386,
+      "max_wire_tension_N": 529.6996102816132,
+      "max_spine_displacement_m": 0.10675299813949557,
+      "ideal_global_multiplier": 2.4151772530191797,
+      "maximum_nodal_rotation_deg": 4.671709614170486,
+      "positive_tangent": true,
+      "screen_5deg_pass": true,
+      "screen_2deg_pass": true
+    },
+    "verification_mesh": "6 subdivisions/m, 4 rib segments",
+    "source": "/Users/ryanblanchard/myApplications/pedalplane/results/overnight_design/2026-12-01/wing/balanced_strict_refined/solution.json"
+  },
+  "best_verified_wing_5deg": {
+    "evaluation": 1555,
+    "design": {
+      "guys": [
+        {
+          "spine": "front",
+          "station_m": 3.5,
+          "diameter_mm": 2.0
+        },
+        {
+          "spine": "front",
+          "station_m": 7.75,
+          "diameter_mm": 1.75
+        },
+        {
+          "spine": "rear",
+          "station_m": 4.0,
+          "diameter_mm": 1.25
+        },
+        {
+          "spine": "rear",
+          "station_m": 8.0,
+          "diameter_mm": 2.0
+        }
+      ]
+    },
+    "verified_metrics": {
+      "mass_kg": 9.460813643648846,
+      "max_section_twist_deg": 2.187006215632667,
+      "max_main_vertical_displacement_m": 0.09266820888016523,
+      "tip_rise_m": 0.06721095717414703,
+      "max_wire_stress_MPa": 197.66942780135557,
+      "max_wire_tension_N": 475.45069201221565,
+      "max_spine_displacement_m": 0.09784596494795916,
+      "ideal_global_multiplier": 2.2702557714018416,
+      "maximum_nodal_rotation_deg": 3.5246592660688902,
+      "positive_tangent": true,
+      "screen_5deg_pass": true,
+      "screen_2deg_pass": false
+    },
+    "verification_mesh": "6 subdivisions/m, 4 rib segments",
+    "source": "/Users/ryanblanchard/myApplications/pedalplane/results/overnight_design/2026-12-01/wing/lightest_relaxed_refined/solution.json"
+  },
+  "baseline_propeller_at_40kmh": {
+    "error": "Radial operating point leaves the approved Re/CL fit envelope.",
+    "note": "Unmodified prior three-profile geometry at the new speed; rejected rather than extrapolated."
+  },
+  "supplemental_review": {
+    "kind": "Additional finalist verification only; no new search or changed assumptions.",
+    "original_deadline_epoch": 1796195464.44441,
+    "one_guy_evaluated": 6479,
+    "one_guy_coarse_5deg_pass_count": 0,
+    "cases": [
+      {
+        "label": "one_guy_diagnostic",
+        "evaluation": 8964,
+        "design": {
+          "guys": [
+            {
+              "spine": "front",
+              "station_m": 5.5,
+              "diameter_mm": 3.0
+            },
+            {
+              "spine": "rear",
+              "station_m": 6.25,
+              "diameter_mm": 1.25
+            }
+          ]
+        },
+        "metrics": {
+          "mass_kg": 9.24752676959419,
+          "max_section_twist_deg": 3.817860594927393,
+          "max_main_vertical_displacement_m": 0.9757373279651967,
+          "tip_rise_m": 0.9757373279651967,
+          "max_wire_stress_MPa": 374.4910133256926,
+          "max_wire_tension_N": 833.6517438646886,
+          "max_spine_displacement_m": 0.9878143290830387,
+          "ideal_global_multiplier": 1.2102424907643048,
+          "maximum_nodal_rotation_deg": 17.31629128814264,
+          "positive_tangent": true,
+          "screen_5deg_pass": false,
+          "screen_2deg_pass": false
+        }
+      },
+      {
+        "label": "lightest_strict_refined",
+        "evaluation": 1201,
+        "design": {
+          "guys": [
+            {
+              "spine": "front",
+              "station_m": 3.5,
+              "diameter_mm": 2.5
+            },
+            {
+              "spine": "front",
+              "station_m": 7.75,
+              "diameter_mm": 1.75
+            },
+            {
+              "spine": "rear",
+              "station_m": 4.0,
+              "diameter_mm": 1.25
+            },
+            {
+              "spine": "rear",
+              "station_m": 8.0,
+              "diameter_mm": 1.75
+            }
+          ]
+        },
+        "metrics": {
+          "mass_kg": 9.47235116767736,
+          "max_section_twist_deg": 1.7733873868107624,
+          "max_main_vertical_displacement_m": 0.09069972662585085,
+          "tip_rise_m": 0.0716935548270663,
+          "max_wire_stress_MPa": 200.7432105951584,
+          "max_wire_tension_N": 482.84400605508034,
+          "max_spine_displacement_m": 0.09860368171341499,
+          "ideal_global_multiplier": 2.2556525334595827,
+          "maximum_nodal_rotation_deg": 3.5237378755047217,
+          "positive_tangent": true,
+          "screen_5deg_pass": false,
+          "screen_2deg_pass": false
+        }
+      },
+      {
+        "label": "balanced_strict_refined",
+        "evaluation": 2237,
+        "design": {
+          "guys": [
+            {
+              "spine": "front",
+              "station_m": 3.5,
+              "diameter_mm": 2.0
+            },
+            {
+              "spine": "front",
+              "station_m": 7.5,
+              "diameter_mm": 2.0
+            },
+            {
+              "spine": "rear",
+              "station_m": 4.0,
+              "diameter_mm": 1.5
+            },
+            {
+              "spine": "rear",
+              "station_m": 8.0,
+              "diameter_mm": 1.75
+            }
+          ]
+        },
+        "metrics": {
+          "mass_kg": 9.482098247650201,
+          "max_section_twist_deg": 1.8899821527846377,
+          "max_main_vertical_displacement_m": 0.09935263790471376,
+          "tip_rise_m": 0.09935263790471376,
+          "max_wire_stress_MPa": 168.6086226603386,
+          "max_wire_tension_N": 529.6996102816132,
+          "max_spine_displacement_m": 0.10675299813949557,
+          "ideal_global_multiplier": 2.4151772530191797,
+          "maximum_nodal_rotation_deg": 4.671709614170486,
+          "positive_tangent": true,
+          "screen_5deg_pass": true,
+          "screen_2deg_pass": true
+        }
+      },
+      {
+        "label": "lightest_relaxed_refined",
+        "evaluation": 1555,
+        "design": {
+          "guys": [
+            {
+              "spine": "front",
+              "station_m": 3.5,
+              "diameter_mm": 2.0
+            },
+            {
+              "spine": "front",
+              "station_m": 7.75,
+              "diameter_mm": 1.75
+            },
+            {
+              "spine": "rear",
+              "station_m": 4.0,
+              "diameter_mm": 1.25
+            },
+            {
+              "spine": "rear",
+              "station_m": 8.0,
+              "diameter_mm": 2.0
+            }
+          ]
+        },
+        "metrics": {
+          "mass_kg": 9.460813643648846,
+          "max_section_twist_deg": 2.187006215632667,
+          "max_main_vertical_displacement_m": 0.09266820888016523,
+          "tip_rise_m": 0.06721095717414703,
+          "max_wire_stress_MPa": 197.66942780135557,
+          "max_wire_tension_N": 475.45069201221565,
+          "max_spine_displacement_m": 0.09784596494795916,
+          "ideal_global_multiplier": 2.2702557714018416,
+          "maximum_nodal_rotation_deg": 3.5246592660688902,
+          "positive_tangent": true,
+          "screen_5deg_pass": true,
+          "screen_2deg_pass": false
+        }
+      }
+    ],
+    "balanced_wing_shear_sensitivity": [
+      {
+        "G_GPa": 1.5,
+        "metrics": {
+          "mass_kg": 9.482084570490803,
+          "max_section_twist_deg": 5.087692476860318,
+          "max_main_vertical_displacement_m": 0.09314809406196199,
+          "tip_rise_m": 0.09314809406196199,
+          "max_wire_stress_MPa": 168.39815292335703,
+          "max_wire_tension_N": 529.038400102109,
+          "max_spine_displacement_m": 0.11881874262032016,
+          "ideal_global_multiplier": 2.221834186214974,
+          "maximum_nodal_rotation_deg": 8.100909084632182,
+          "positive_tangent": true,
+          "screen_5deg_pass": false,
+          "screen_2deg_pass": false
+        }
+      },
+      {
+        "G_GPa": 6.0,
+        "metrics": {
+          "mass_kg": 9.482084570490803,
+          "max_section_twist_deg": 1.0160358601651525,
+          "max_main_vertical_displacement_m": 0.09062596808627206,
+          "tip_rise_m": 0.09062596808627206,
+          "max_wire_stress_MPa": 167.28816464959513,
+          "max_wire_tension_N": 525.5512690956878,
+          "max_spine_displacement_m": 0.09447403994146852,
+          "ideal_global_multiplier": 2.5132819205350567,
+          "maximum_nodal_rotation_deg": 3.4533140690423694,
+          "positive_tangent": true,
+          "screen_5deg_pass": true,
+          "screen_2deg_pass": true
+        }
+      }
+    ]
+  },
+  "initial_3_per_m_best_verified_wing_2deg": {
+    "evaluation": 1201,
+    "design": {
+      "guys": [
+        {
+          "spine": "front",
+          "station_m": 3.5,
+          "diameter_mm": 2.5
+        },
+        {
+          "spine": "front",
+          "station_m": 7.75,
+          "diameter_mm": 1.75
+        },
+        {
+          "spine": "rear",
+          "station_m": 4.0,
+          "diameter_mm": 1.25
+        },
+        {
+          "spine": "rear",
+          "station_m": 8.0,
+          "diameter_mm": 1.75
+        }
+      ]
+    },
+    "coarse_metrics": {
+      "mass_kg": 9.472339204596706,
+      "max_section_twist_deg": 1.7657040545565839,
+      "max_main_vertical_displacement_m": 0.09076673896813456,
+      "tip_rise_m": 0.06424196656340066,
+      "max_wire_stress_MPa": 199.4745909007398,
+      "max_wire_tension_N": 479.7926180973139,
+      "max_spine_displacement_m": 0.09898525171733728,
+      "ideal_global_multiplier": 2.2727550112051498,
+      "maximum_nodal_rotation_deg": 3.4557469684288415,
+      "positive_tangent": true,
+      "screen_5deg_pass": true,
+      "screen_2deg_pass": true
+    },
+    "verified_metrics": {
+      "mass_kg": 9.472337489841232,
+      "max_section_twist_deg": 1.7688593007772293,
+      "max_main_vertical_displacement_m": 0.09080267746151013,
+      "tip_rise_m": 0.0648681319963878,
+      "max_wire_stress_MPa": 199.63468415745578,
+      "max_wire_tension_N": 480.17768750606734,
+      "max_spine_displacement_m": 0.09902309994707113,
+      "ideal_global_multiplier": 2.2691259709145144,
+      "maximum_nodal_rotation_deg": 3.5408181000697443,
+      "positive_tangent": true,
+      "screen_5deg_pass": true,
+      "screen_2deg_pass": true
+    }
+  },
+  "initial_3_per_m_best_verified_wing_5deg": {
+    "evaluation": 1555,
+    "design": {
+      "guys": [
+        {
+          "spine": "front",
+          "station_m": 3.5,
+          "diameter_mm": 2.0
+        },
+        {
+          "spine": "front",
+          "station_m": 7.75,
+          "diameter_mm": 1.75
+        },
+        {
+          "spine": "rear",
+          "station_m": 4.0,
+          "diameter_mm": 1.25
+        },
+        {
+          "spine": "rear",
+          "station_m": 8.0,
+          "diameter_mm": 2.0
+        }
+      ]
+    },
+    "coarse_metrics": {
+      "mass_kg": 9.460801680568192,
+      "max_section_twist_deg": 2.053736457576835,
+      "max_main_vertical_displacement_m": 0.09289605756408746,
+      "tip_rise_m": 0.059808621716008446,
+      "max_wire_stress_MPa": 196.45298669199877,
+      "max_wire_tension_N": 474.08510283218976,
+      "max_spine_displacement_m": 0.098328090460772,
+      "ideal_global_multiplier": 2.287402189274548,
+      "maximum_nodal_rotation_deg": 3.500458880711096,
+      "positive_tangent": true,
+      "screen_5deg_pass": true,
+      "screen_2deg_pass": false
+    },
+    "verified_metrics": {
+      "mass_kg": 9.460799965812718,
+      "max_section_twist_deg": 2.070757150195421,
+      "max_main_vertical_displacement_m": 0.09293592013070877,
+      "tip_rise_m": 0.06042426826442689,
+      "max_wire_stress_MPa": 196.60290662584535,
+      "max_wire_tension_N": 474.17125981942917,
+      "max_spine_displacement_m": 0.09836674113181682,
+      "ideal_global_multiplier": 2.2836928917916524,
+      "maximum_nodal_rotation_deg": 3.543893565446902,
+      "positive_tangent": true,
+      "screen_5deg_pass": true,
+      "screen_2deg_pass": false
+    }
+  }
+}

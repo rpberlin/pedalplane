@@ -1,0 +1,26 @@
+[
+  {
+    "face_and_web_thickness_mm": 0.1,
+    "added_mass_kg": 2.1472649740638956,
+    "ideal_tip_twist_deg": -8.094574638421149,
+    "minimum_box_GJ_Nm2": 265.45232844680044
+  },
+  {
+    "face_and_web_thickness_mm": 0.2,
+    "added_mass_kg": 4.294529948127791,
+    "ideal_tip_twist_deg": -4.731182696067184,
+    "minimum_box_GJ_Nm2": 530.9046568936009
+  },
+  {
+    "face_and_web_thickness_mm": 0.5,
+    "added_mass_kg": 10.736324870319475,
+    "ideal_tip_twist_deg": -2.1102460368391607,
+    "minimum_box_GJ_Nm2": 1327.2616422340022
+  },
+  {
+    "face_and_web_thickness_mm": 1.0,
+    "added_mass_kg": 21.47264974063895,
+    "ideal_tip_twist_deg": -1.0977288534228824,
+    "minimum_box_GJ_Nm2": 2654.5232844680045
+  }
+]

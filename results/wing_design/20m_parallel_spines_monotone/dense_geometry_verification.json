@@ -1,0 +1,9 @@
+{
+  "dense_samples": 1006,
+  "minimum_rear_skin_clearance_mm": 2.0499999999948044,
+  "critical_span_station_m": 10.0,
+  "rear_chord_fraction_range": [
+    0.5387356018986658,
+    0.8066247797918293
+  ]
+}

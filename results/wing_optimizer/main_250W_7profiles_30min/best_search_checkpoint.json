@@ -1,0 +1,116 @@
+{
+  "alpha_deg": -0.7147384388557186,
+  "speed_m_s": 12.705586192845425,
+  "rho_kg_m3": 1.22,
+  "mu_Pa_s": 1.81e-05,
+  "span_m": 17.0,
+  "area_m2": 10.304827707761019,
+  "aspect_ratio": 28.04510741915087,
+  "lift_N": 1013.1301363542914,
+  "profile_drag_N": 7.85836998679679,
+  "induced_drag_N": 11.818014679713109,
+  "total_drag_N": 19.676384666509897,
+  "section_moment_Nm": -88.05229493837294,
+  "CL": 0.9984015591377363,
+  "CDi": 0.011646207983306966,
+  "span_efficiency": 0.971446703618314,
+  "planar_fourier_induced_drag_N": 11.498608133495345,
+  "offsets_included": true,
+  "offset_core_fraction": 0.05,
+  "offset_induced_drag_correction_N": 0.3194065462177633,
+  "nonlinear_residual": 8.881784197001252e-16,
+  "n_modes": 24,
+  "lift_integration_error_N": 0.00016200795039367222,
+  "induced_drag_integration_error_N": null,
+  "effective_alpha_range_deg": [
+    -2.0471045152326357,
+    4.413783513876469
+  ],
+  "negative_lift_slope_points": 0,
+  "max_dense_cl_residual": 0.06419041928813109,
+  "dense_cl_residual_rms": 0.0022887915425795153,
+  "warnings": [
+    "Off-grid section CL residual exceeds 0.05; inspect spanwise resolution and the offset approximation."
+  ],
+  "note": "Symmetric Fourier lifting-line with small-offset 3D horseshoe correction; CM is about each local quarter-chord, not an aircraft trim moment.",
+  "drag_power_W": 250.00000134392357,
+  "power_error_W": 1.3439235715395625e-06,
+  "aircraft_incidence_deg": -0.7147384388557186,
+  "wing_definition": {
+    "schema_version": 1,
+    "span_m": 17.0,
+    "alignment_fraction": 0.2,
+    "sections": [
+      {
+        "span_fraction": 0,
+        "chord_m": 0.6349216428424471,
+        "twist_deg": 6.0,
+        "airfoil": "dae31.dat",
+        "offset_xz_m": [
+          0,
+          0
+        ]
+      },
+      {
+        "span_fraction": 0.15,
+        "chord_m": 0.7556739265980725,
+        "twist_deg": 3.7364884508988627,
+        "airfoil": "dae31.dat",
+        "offset_xz_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "span_fraction": 0.3,
+        "chord_m": 0.6965709388512791,
+        "twist_deg": 4.371220307529861,
+        "airfoil": "dae31.dat",
+        "offset_xz_m": [
+          0,
+          0
+        ]
+      },
+      {
+        "span_fraction": 0.45,
+        "chord_m": 0.577056388809511,
+        "twist_deg": 5.40836764792629,
+        "airfoil": "dae31.dat",
+        "offset_xz_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "span_fraction": 0.6,
+        "chord_m": 0.5951544251350582,
+        "twist_deg": 3.846374728273559,
+        "airfoil": "dae31.dat",
+        "offset_xz_m": [
+          0,
+          0
+        ]
+      },
+      {
+        "span_fraction": 0.8,
+        "chord_m": 0.5,
+        "twist_deg": 5.617676034214901,
+        "airfoil": "dae51.dat",
+        "offset_xz_m": [
+          -0.05,
+          0.05
+        ]
+      },
+      {
+        "span_fraction": 1.0,
+        "chord_m": 0.5,
+        "twist_deg": 1.568257117843421,
+        "airfoil": "dae41.dat",
+        "offset_xz_m": [
+          -0.1,
+          0.05
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,3 @@
+# Preserve airfoil source bytes across Windows/macOS checkouts: approved polar
+# libraries verify geometry by SHA-256, including original line endings.
+airfoils/*.dat -text

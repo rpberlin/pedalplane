@@ -14,4 +14,18 @@ __pycache__/
 :00.bl
 
 # Local solver execution logs
-/results/wing_solver_comparison/*.log
+/results/**/*.log
+
+# Local workbook inspection exports and generated optimizer search traces
+/outputs/
+/results/**/history.jsonl
+/results/**/search.jsonl
+/results/**/taut_search.jsonl
+/results/**/search_history.json
+/results/overnight_design/*/wing/case_*/
+
+# Downloaded local solver distributions
+/tools/
+
+# Legacy XFOIL binary scratch file with a Windows-invalid filename
+/\\

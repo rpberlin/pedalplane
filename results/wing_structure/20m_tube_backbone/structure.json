@@ -1,0 +1,73 @@
+{
+  "settings": {
+    "E_Pa": 52000000000.0,
+    "density_kg_m3": 1500.0,
+    "poisson_ratio": 0.3,
+    "sheet_areal_density_kg_m2": 1.4833333333333334,
+    "rib_spacing_m": 1.0,
+    "central_od_m": 0.04,
+    "central_id_m": 0.036,
+    "central_length_m": 6.0,
+    "intermediate_od_m": 0.03,
+    "intermediate_id_m": 0.027,
+    "intermediate_length_m": 6.0,
+    "outer_od_m": 0.015,
+    "outer_id_m": 0.014,
+    "outer_length_m": 1.0,
+    "overlap_diameters": 4.0,
+    "gravity_m_s2": 9.80665,
+    "cells_per_m": 100
+  },
+  "G_Pa": 20000000000.0,
+  "span_m": 20.0,
+  "tube_end_halfspan_m": 9.819999999999999,
+  "rigid_tip_extension_each_m": 0.1800000000000015,
+  "overlaps_m": [
+    0.12,
+    0.06
+  ],
+  "adapter_radial_gaps_mm": [
+    2.999999999999999,
+    6.0
+  ],
+  "tube_mass_kg": 4.634634562208345,
+  "rib_mass_kg": 1.0407394624195105,
+  "total_mass_kg": 5.675374024627855,
+  "rib_count": 21,
+  "aerodynamic_lift_N": 1139.84395557256,
+  "root_vertical_shear_N": 542.3835851512627,
+  "root_bending_moment_Nm": 2290.020801156106,
+  "root_torque_Nm": -75.79686918046585,
+  "tube_end_deflection_m": 32.681743178754964,
+  "tip_deflection_rigid_extension_m": 33.582577687026706,
+  "tip_bending_slope_deg": 286.7445297983914,
+  "tip_twist_deg": -20.2999882707697,
+  "tip_dragwise_deflection_m": 0.7186281168353236,
+  "tip_deflection_aero_only_m": 35.18682835078989,
+  "max_nominal_bending_stress_MPa": 1066.2643514391398,
+  "profiles_needing_larger_chord_at_literal_C5": [
+    0.0,
+    1.0,
+    2.0,
+    3.0,
+    4.0,
+    5.0,
+    6.0,
+    7.0,
+    8.0
+  ],
+  "profiles_needing_larger_chord_with_vertical_recentering": [],
+  "warnings": [
+    "Linear undeformed-load screening only; not a geometrically nonlinear or coupled aeroelastic solution.",
+    "Root held at zero displacement, slope and twist; no fuselage mount compliance or bracing.",
+    "C/5 is the chord-line axis. Prior section offsets are removed for the straight backbone layout; stored rigid-wing aerodynamic loads are reused.",
+    "Last tip segment is an ideal rigid load collector with unknown additional flex, torsion and mass.",
+    "Tube mass includes overlap material; stiffness uses only the largest OD present.",
+    "Ribs are complete solid 1 mm sheet outlines with no holes, including no tube holes; masses are gross blanks.",
+    "Sleeves, adhesive, adapters, covering, mounts and tip structure are excluded from mass and stiffness.",
+    "No strength allowables, local buckling or joint failure model; bending stress is nominal only.",
+    "Large rotations invalidate small-deflection accuracy; reported deformation is a flexibility diagnostic, not a physical final shape."
+  ],
+  "source_wing": "/Users/ryanblanchard/myApplications/pedalplane/results/wing_optimizer/span20m_250W_7profiles_30min/wing.json",
+  "source_loads": "/Users/ryanblanchard/myApplications/pedalplane/results/wing_optimizer/span20m_250W_7profiles_30min/spanwise.csv"
+}

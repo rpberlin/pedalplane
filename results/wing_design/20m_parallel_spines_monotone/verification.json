@@ -1,0 +1,117 @@
+{
+  "geometry": {
+    "front_axis_xz_m": [
+      0.0,
+      0.0
+    ],
+    "rear_center_xz_m": [
+      0.2502982987733225,
+      -0.020707744652152624
+    ],
+    "rear_tubes": [
+      {
+        "name": "rear_inner_half",
+        "start_m": 0.0,
+        "length_m": 9.06,
+        "od_m": 0.02,
+        "id_m": 0.019
+      },
+      {
+        "name": "rear_outer",
+        "start_m": 9.0,
+        "length_m": 1.0,
+        "od_m": 0.015,
+        "id_m": 0.014
+      }
+    ],
+    "minimum_skin_clearance_m": 0.0020499999999948042,
+    "required_skin_clearance_m": 0.002,
+    "critical_span_station_m": 10.0,
+    "numerical_clearance_allowance_m": 5e-05,
+    "minimum_front_skin_clearance_m": 0.01194214348271043,
+    "fit_samples": 506,
+    "aft_optimization_success": true,
+    "aft_optimization_message": "Optimization terminated successfully",
+    "placement_rule": "Two constant x,z tube axes in the aircraft geometry frame. Aft axis maximizes its x coordinate subject to exact circle-to-polyline clearance. Profiles follow exported C/5 offsets.",
+    "rear_outer_note": "One 1m 15/14 tube per tip at y=9..10m, with 60mm overlap; 20/19 parent ends at 9.06m. Adapter and bond mass excluded."
+  },
+  "aero_refined": {
+    "alpha_deg": -1.0897384388557185,
+    "speed_m_s": 11.211351739786174,
+    "rho_kg_m3": 1.22,
+    "mu_Pa_s": 1.81e-05,
+    "span_m": 20.0,
+    "area_m2": 14.607186749623047,
+    "aspect_ratio": 27.383780796142858,
+    "lift_N": 1146.9518537184315,
+    "profile_drag_N": 8.602920687898916,
+    "induced_drag_N": 13.694053722445577,
+    "total_drag_N": 22.296974410344493,
+    "section_moment_Nm": -124.86082606404861,
+    "CL": 1.0240774772128012,
+    "CDi": 0.012226992740308498,
+    "span_efficiency": 0.9970172966490256,
+    "planar_fourier_induced_drag_N": 13.699477044009747,
+    "offsets_included": true,
+    "offset_core_fraction": 0.05,
+    "offset_induced_drag_correction_N": -0.00542332156416947,
+    "nonlinear_residual": 5.551115123125783e-16,
+    "n_modes": 96,
+    "lift_integration_error_N": 1.6246333416347625e-06,
+    "induced_drag_integration_error_N": null,
+    "effective_alpha_range_deg": [
+      -2.6967879845512686,
+      4.0241726693121205
+    ],
+    "negative_lift_slope_points": 0,
+    "max_dense_cl_residual": 0.016984253604978745,
+    "dense_cl_residual_rms": 0.00024110369607603912,
+    "warnings": [],
+    "note": "Symmetric Fourier lifting-line with small-offset 3D horseshoe correction; CM is about each local quarter-chord, not an aircraft trim moment."
+  },
+  "structure": {
+    "mass_kg": 9.667331210062295,
+    "max_section_twist_deg": 3.272884363934979,
+    "max_main_vertical_displacement_m": 0.10938880877863078,
+    "tip_rise_m": 0.10938880877863078,
+    "max_wire_stress_MPa": 180.93733684826773,
+    "max_wire_tension_N": 568.4314082026197,
+    "max_spine_displacement_m": 0.12572804782132263,
+    "ideal_global_multiplier": 2.070734174713324,
+    "maximum_nodal_rotation_deg": 5.900309120666743,
+    "positive_tangent": true,
+    "screen_5deg_pass": true,
+    "screen_2deg_pass": false
+  },
+  "structure_refined": {
+    "mass_kg": 9.667331210062295,
+    "max_section_twist_deg": 3.2371932754196395,
+    "max_main_vertical_displacement_m": 0.11802333698692732,
+    "tip_rise_m": 0.11802333698692732,
+    "max_wire_stress_MPa": 181.57925409823542,
+    "max_wire_tension_N": 570.4480507193307,
+    "max_spine_displacement_m": 0.13216085329672095,
+    "ideal_global_multiplier": 2.063918155505709,
+    "maximum_nodal_rotation_deg": 6.065080111709415,
+    "positive_tangent": true,
+    "screen_5deg_pass": true,
+    "screen_2deg_pass": false
+  },
+  "monotonic_chord": true,
+  "previous_cruise": {
+    "speed_m_s": 11.721719170213746,
+    "aircraft_incidence_deg": -1.0897384388557185,
+    "drag_power_W": 249.9999999643819,
+    "lift_N": 1124.084622225347,
+    "rho_kg_m3": 1.22,
+    "mu_Pa_s": 1.81e-05
+  },
+  "lift_change_percent": 2.0354967787216793,
+  "limitations": [
+    "One-way structural screen, no elastic aerodynamic feedback, local shell/joint/hub/fatigue or flutter qualification.",
+    "Retains overnight guy stations/diameters; guys were not reoptimized.",
+    "Rear tube stays straight at a constant x,z; its position within the airfoil and distance from camber varies.",
+    "1m rear 15/14 tip tubes engage 60mm into 20/19 parents, requiring an adapter; adapter and bond mass excluded."
+  ],
+  "geometry_gradient_check": "Analytic signed-distance Jacobian independently finite-difference tested; aft placement converged successfully."
+}

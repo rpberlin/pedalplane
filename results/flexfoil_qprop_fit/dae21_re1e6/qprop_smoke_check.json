@@ -1,0 +1,7 @@
+{
+  "rpm": 500,
+  "U_axial": 2,
+  "thrust_N": 9.585,
+  "shaft_power_W": 49.302060710335816,
+  "note": "File-format and execution smoke check only; operating Reynolds numbers are not matched to the fitted range."
+}

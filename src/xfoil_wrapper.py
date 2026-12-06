@@ -91,7 +91,7 @@ def plot_polar_contours(df: pd.DataFrame, nlevels=20, log_x=True, interpolate=Fa
     do_contour(ax12, Z_CD,   "CD")
     do_contour(ax21, Z_CM,   "CM",    xlabel=True, ylabel=True)
     do_contour(ax22, Z_CLCD, "CL/CD", xlabel=True)
-    
+
     Re_list = X[0,:]
     AoA_list = Y[:,0]
     Re_idxs = spaced_indices(len(Re_list),6)
@@ -204,9 +204,9 @@ def run_xfoil_naca_with_cpmin(
         ""
         f"VISC {Re:.1f}",
         f"ITER {max_iter}",
-        "CINC",                                       
-        f"ALFA {AoA:.2f}", 
-                # solve point                       
+        "CINC",
+        f"ALFA {AoA:.2f}",
+                # solve point
         f"CPWR {cp_file}",          # write surface Cp distribution for current solution
         "",
         "QUIT"
@@ -355,9 +355,9 @@ def run_xfoil_with_cpmin(
         ""
         f"VISC {Re:.1f}",
         f"ITER {max_iter}",
-        "CINC",                                       
-        f"ALFA {AoA:.2f}", 
-                # solve point                       
+        "CINC",
+        f"ALFA {AoA:.2f}",
+                # solve point
         f"CPWR {cp_file}",          # write surface Cp distribution for current solution
         "",
         "QUIT"
@@ -681,155 +681,20 @@ def df_cleanup(df: pd.DataFrame, value_cols=("Cl", "Cd", "Cm")) -> pd.DataFrame:
 
     return df_clean
 
-def get_qprop_fit_params(airfoil, Re, makeplot = False):
-    Re_fit_multiple = 10
-    alpha0 = 0 
-    alpha1 = 12
-    alpha2 = -5
-    alphalow = -10
-    alphahigh = 20
-    alphamid = 0.5*(alpha0+alpha1)
-    alphamid2 = 0.5*(alpha0+alpha2)
-    result0 = run_xfoil(airfoil,Re,alpha0)
-    result1 = run_xfoil(airfoil,Re,alpha1)
-    result2 = run_xfoil(airfoil,Re,alpha2)
-    resultlow = run_xfoil(airfoil,Re,alphalow)
-    resulthigh = run_xfoil(airfoil,Re,alphahigh)
-    resultmid = run_xfoil(airfoil,Re,alphamid)
-    resultmid2 = run_xfoil(airfoil,Re, alphamid2)
+def get_qprop_fit_params(airfoil, Re, makeplot=False, **kwargs):
+    """Compatibility entry point; all new QPROP fits use FlexFoil.
 
-    alpha_list1 = []
-    alpha_list2 = []
-    Cl_list1 = []
-    Cl_list2 = []
-    Cd_list1 = []
-    Cd_list2 = []
-
-    for tmp_alpha in np.linspace(alpha0,alphahigh,20):
-        tmp_res = run_xfoil(airfoil,Re, tmp_alpha)
-        Cl_tmp, Cd_tmp = tmp_res['Cl'], tmp_res['Cd']
-        if Cl_tmp is not None and Cd_tmp is not None:
-            alpha_list1.append(tmp_alpha)
-            Cl_list1.append(Cl_tmp)
-            Cd_list1.append(Cd_tmp)
-
-    for tmp_alpha in np.linspace(alphalow,alpha0,10):
-        tmp_res = run_xfoil(airfoil,Re, tmp_alpha)
-        Cl_tmp, Cd_tmp = tmp_res['Cl'], tmp_res['Cd']
-        if Cl_tmp is not None and Cd_tmp is not None:
-            alpha_list2.append(tmp_alpha)
-            Cl_list2.append(Cl_tmp)
-            Cd_list2.append(Cd_tmp)
-
-    if len(alpha_list1) < 5 or len(alpha_list2) < 3:
-        return None
-    
-
-    alpha_list1 = np.asarray(alpha_list1)
-    i0 = np.argmin(np.abs(alpha_list1 - alpha0))
-    i1 = np.argmin(np.abs(alpha_list1 - alpha1))
-    ihigh = np.argmin(np.abs(alpha_list1 - alphahigh))
-    imid = np.argmin(np.abs(alpha_list1 - alphamid))
-    alpha0 ,Cl0, Cd0 = alpha_list1[i0], Cl_list1[i0], Cd_list1[i0]
-    alpha1 ,Cl1, Cd1 = alpha_list1[i1], Cl_list1[i1], Cd_list1[i1]
-    alphahigh ,Clhigh, Cdhigh = alpha_list1[ihigh], Cl_list1[ihigh], Cd_list1[ihigh]
-    alphamid ,Clmid, Cdmid = alpha_list1[imid], Cl_list1[imid], Cd_list1[imid]
-
-    resultRefit = run_xfoil(airfoil,Re_fit_multiple*Re,alpha0)
-    ClRefit, CdRefit = resultRefit['Cl'], resultRefit['Cd']
-
-    alpha_list2 = np.asarray(alpha_list2)
-    i2 = np.argmin(np.abs(alpha_list2 - alpha2))
-    ilow = np.argmin(np.abs(alpha_list2 - alphalow))
-    imid2 = np.argmin(np.abs(alpha_list2 - alphamid2))
-    alpha2 ,Cl2, Cd2 = alpha_list2[i2], Cl_list2[i2], Cd_list2[i2]
-    alphalow ,Cllow, Cdlow = alpha_list2[ilow], Cl_list2[ilow], Cd_list2[ilow]
-    alphamid2 ,Clmid2, Cdmid2 = alpha_list2[imid2], Cl_list2[imid2], Cd_list2[imid2]
-
-    
-    #Cl0, Cd0 = result0['Cl'], result0['Cd']
-    #Cl1, Cd1 = result1['Cl'], result1['Cd']
-    #Cl2, Cd2 = result2['Cl'], result2['Cd']
-    #Cllow, Cdlow = resultlow['Cl'], resultlow['Cd']
-    #Clhigh, Cdhigh = resulthigh['Cl'], resulthigh['Cd']
-    #Clmid, Cdmid = resultmid['Cl'], resultmid['Cd']
-    #Clmid2, Cdmid2 = resultmid2['Cl'], resultmid2['Cd']
-    
-    Cl_a_deg = (Cl1-Cl0)/(alpha1-alpha0)
-    Cl_a_rad = (180/3.14159)*Cl_a_deg
-    #Clx = [Cl0,Clmid,Cl1]
-    #Cdy = [Cd0,Cdmid,Cd1]
-    #Clx2 = [Cl2,Clmid2,Cl0]
-    #Cdy2 = [Cd2,Cdmid2,Cd0]
-    Clx = Cl_list1[i0:i1+1]
-    Cdy = Cd_list1[i0:i1+1]
-    Clx2 = Cl_list2[i2:-1]
-    Cdy2 = Cd_list2[i2:-1]
-
-    parab_terms = np.polyfit(Clx, Cdy, 2)
-    parab_terms2 = np.polyfit(Clx2, Cdy2, 2)
-    [Cd2u, b, c] = parab_terms
-    [Cd2l, b2,c2] = parab_terms2
-    fitted_parab = np.poly1d(parab_terms)
-    fitted_parab2 = np.poly1d(parab_terms2)
-
-    Re_exp = np.log(CdRefit/Cd0)/np.log(Re_fit_multiple)
-
-    prop_params = {}
-    prop_params['CL0'] = Cl0
-    prop_params['CL_a'] = Cl_a_rad
-    prop_params['CD0'] = Cd0
-    prop_params['Cd2u'] = max(Cd2u,0.001)
-    prop_params['Cd2l'] = max(Cd2l,0.001)
-    prop_params['CLCD0'] = Cl0
-    prop_params['Re_ref'] = Re
-    prop_params['Re_exp'] = min(Re_exp,0)
-    prop_params['Cl_min'] = min(Cl_list2)
-    prop_params['Cl_max'] = max(Cl_list1)
-
-    print('\nParameters for Qprop: ', airfoil)
-    for key in prop_params:
-        print(key, prop_params[key])
-
-
-    print(Cl_a_rad)
-    if makeplot == True:
-        alpha_pts = np.linspace(alphalow,alphahigh,20)
-        Cl_theory = 6.28*(3.14/180)*(alpha_pts-alpha0)+Cl0
-        Cl_fit = Cl_a_deg*(alpha_pts-alpha0)+Cl0
-        Cl_pts = [ Cl0+Cl_a_deg*(alpha_tmp-alpha0) for alpha_tmp in alpha_pts]
-        
-        Cd_pts = fitted_parab(Cl_pts)
-        Cd_pts2 = fitted_parab2(Cl_pts)
-
-        plt.plot([alphalow,alpha2,alphamid2,alpha0,alphamid,alpha1,alphahigh],[Cllow,Cl2, Clmid2, Cl0,Clmid,Cl1,Clhigh],'o')
-        plt.plot(alpha_pts,Cl_theory,label='2pi-Theory')
-        plt.plot(alpha_pts,Cl_fit,label='Current Fit')
-        plt.title(airfoil)
-        plt.xlabel('Angle of Attack (deg)')
-        plt.ylabel('Lift Coefficient (-)')
-        plt.legend()
-        plt.show()
-
-        plt.plot([Cdlow,Cd2, Cdmid2, Cd0,Cdmid,Cd1,Cdhigh],[Cllow,Cl2, Clmid2, Cl0,Clmid,Cl1,Clhigh],'o')
-        plt.title(airfoil)
-        plt.plot(Cdy,Clx,'+',label='to fit1')
-        plt.plot(Cdy2,Clx2,'x',label='to fit2')
-        plt.plot(Cd_pts,Cl_pts,label='Cd2u')
-        plt.plot(Cd_pts2,Cl_pts,label="Cd2l")
-        plt.xlabel('Drag Coefficient(-)')
-        plt.ylabel('Lift Coefficient (-)')
-        plt.legend()
-        plt.show()
-
-    return prop_params  
+    Legacy XFOIL execution remains available for baseline comparisons only.
+    """
+    from flexfoil_wrapper import get_qprop_fit_params as fit_with_flexfoil
+    return fit_with_flexfoil(airfoil, Re, makeplot, **kwargs)
 
 
 if __name__ == "__main__":
     #airfoil = "eppler387.dat"
     airfoil = "dae11.dat"
     naca_code = 2315
-    
+
     #result = run_xfoil(airfoil, Re=3.4567e5, AoA=5.0, debug=True)
     #resultw = run_xfoil_with_cpmin(airfoil, Re=1e6, AoA=5.0, debug=True)
     Cpmins = []
@@ -848,8 +713,8 @@ if __name__ == "__main__":
     # Choose your grids (tune as needed)
 
     #result = run_xfoil('dae11.dat', 1e5, 1)
-    
-    
+
+
     Re_min = 3e5
     Re_max = 2e6
     Re_list  = np.logspace(np.log10(Re_min), np.log10(Re_max), 6)    # ~3.2e4 to 1e6

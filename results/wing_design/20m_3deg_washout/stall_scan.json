@@ -1,0 +1,204 @@
+{
+  "records": [
+    {
+      "incidence_deg": -1.0897384388557185,
+      "speed_m_s": 11.718685140215863,
+      "status": "computed",
+      "lift_N": 1124.0827040905253,
+      "min_margin_deg": 10.552341550178957,
+      "critical_y_m": 0.0,
+      "inboard_min_margin_deg": 10.552341550178957,
+      "outboard_min_margin_deg": 11.564271143404216,
+      "all_peaks_bracketed": true,
+      "warnings": []
+    },
+    {
+      "incidence_deg": -0.3397384388557185,
+      "speed_m_s": 11.304109839107898,
+      "status": "computed",
+      "lift_N": 1124.0855199735654,
+      "min_margin_deg": 9.794203016934832,
+      "critical_y_m": 0.0,
+      "inboard_min_margin_deg": 9.794203016934832,
+      "outboard_min_margin_deg": 10.862403622249158,
+      "all_peaks_bracketed": true,
+      "warnings": []
+    },
+    {
+      "incidence_deg": 0.4102615611442815,
+      "speed_m_s": 10.941809838364357,
+      "status": "computed",
+      "lift_N": 1124.085349160033,
+      "min_margin_deg": 9.033352331170487,
+      "critical_y_m": 0.0,
+      "inboard_min_margin_deg": 9.033352331170487,
+      "outboard_min_margin_deg": 10.16167077669269,
+      "all_peaks_bracketed": true,
+      "warnings": []
+    },
+    {
+      "incidence_deg": 1.1602615611442815,
+      "speed_m_s": 10.623592112749732,
+      "status": "computed",
+      "lift_N": 1124.0852705807963,
+      "min_margin_deg": 8.255157837087886,
+      "critical_y_m": 0.0,
+      "inboard_min_margin_deg": 8.255157837087886,
+      "outboard_min_margin_deg": 9.458941991253216,
+      "all_peaks_bracketed": true,
+      "warnings": []
+    },
+    {
+      "incidence_deg": 1.9102615611442815,
+      "speed_m_s": 10.34414945354742,
+      "status": "computed",
+      "lift_N": 1124.0853222362782,
+      "min_margin_deg": 7.437310082978346,
+      "critical_y_m": 0.0,
+      "inboard_min_margin_deg": 7.437310082978346,
+      "outboard_min_margin_deg": 8.75175434975166,
+      "all_peaks_bracketed": true,
+      "warnings": []
+    },
+    {
+      "incidence_deg": 2.6602615611442815,
+      "speed_m_s": 10.103228583585452,
+      "status": "computed",
+      "lift_N": 1124.0855774177112,
+      "min_margin_deg": 6.6097562297346215,
+      "critical_y_m": 0.0,
+      "inboard_min_margin_deg": 6.6097562297346215,
+      "outboard_min_margin_deg": 8.046010965721589,
+      "all_peaks_bracketed": true,
+      "warnings": []
+    },
+    {
+      "incidence_deg": 3.4102615611442815,
+      "speed_m_s": 9.903314534054273,
+      "status": "computed",
+      "lift_N": 1124.0857049473768,
+      "min_margin_deg": 5.783625293536566,
+      "critical_y_m": 0.0,
+      "inboard_min_margin_deg": 5.783625293536566,
+      "outboard_min_margin_deg": 7.332226722659086,
+      "all_peaks_bracketed": true,
+      "warnings": []
+    },
+    {
+      "incidence_deg": 4.1602615611442815,
+      "speed_m_s": 9.735492952689727,
+      "status": "computed",
+      "lift_N": 1124.0858813548753,
+      "min_margin_deg": 4.957948041698323,
+      "critical_y_m": 0.0,
+      "inboard_min_margin_deg": 4.957948041698323,
+      "outboard_min_margin_deg": 6.602276346012561,
+      "all_peaks_bracketed": true,
+      "warnings": []
+    },
+    {
+      "incidence_deg": 4.9102615611442815,
+      "speed_m_s": 9.596845919217754,
+      "status": "computed",
+      "lift_N": 1124.0864733266837,
+      "min_margin_deg": 4.1385415521427795,
+      "critical_y_m": 0.0,
+      "inboard_min_margin_deg": 4.1385415521427795,
+      "outboard_min_margin_deg": 5.872977978187224,
+      "all_peaks_bracketed": true,
+      "warnings": []
+    },
+    {
+      "incidence_deg": 5.6602615611442815,
+      "speed_m_s": 9.483319318729146,
+      "status": "computed",
+      "lift_N": 1124.0879201003766,
+      "min_margin_deg": 3.309560657906488,
+      "critical_y_m": 0.0,
+      "inboard_min_margin_deg": 3.309560657906488,
+      "outboard_min_margin_deg": 5.1168105961717085,
+      "all_peaks_bracketed": true,
+      "warnings": []
+    },
+    {
+      "incidence_deg": 6.4102615611442815,
+      "speed_m_s": 9.388330968855286,
+      "status": "computed",
+      "lift_N": 1124.089363080258,
+      "min_margin_deg": 2.4831581109694447,
+      "critical_y_m": 0.0,
+      "inboard_min_margin_deg": 2.4831581109694447,
+      "outboard_min_margin_deg": 4.337871744569366,
+      "all_peaks_bracketed": true,
+      "warnings": []
+    },
+    {
+      "incidence_deg": 7.1602615611442815,
+      "speed_m_s": 9.309618182183288,
+      "status": "computed",
+      "lift_N": 1124.0902757425615,
+      "min_margin_deg": 1.6467949183496131,
+      "critical_y_m": 0.0,
+      "inboard_min_margin_deg": 1.6467949183496131,
+      "outboard_min_margin_deg": 3.526432466964181,
+      "all_peaks_bracketed": true,
+      "warnings": []
+    },
+    {
+      "incidence_deg": 7.9102615611442815,
+      "speed_m_s": 9.24570160028814,
+      "status": "computed",
+      "lift_N": 1124.0907225413766,
+      "min_margin_deg": 0.8068238470132982,
+      "critical_y_m": 0.0,
+      "inboard_min_margin_deg": 0.8068238470132982,
+      "outboard_min_margin_deg": 2.7505535585426912,
+      "all_peaks_bracketed": true,
+      "warnings": []
+    },
+    {
+      "incidence_deg": 8.660261561144281,
+      "speed_m_s": 9.191240714975658,
+      "status": "computed",
+      "lift_N": 1124.0909929850206,
+      "min_margin_deg": -0.019962584068931477,
+      "critical_y_m": 0.0,
+      "inboard_min_margin_deg": -0.019962584068931477,
+      "outboard_min_margin_deg": 1.0141277941632811,
+      "all_peaks_bracketed": true,
+      "warnings": [
+        "Negative local lift slope: partly stalled polar branch; steady lifting-line prediction is provisional.",
+        "Off-grid section CL residual exceeds 0.05; inspect spanwise resolution and the offset approximation."
+      ]
+    }
+  ],
+  "last_prestall": {
+    "incidence_deg": 7.9102615611442815,
+    "speed_m_s": 9.24570160028814,
+    "status": "computed",
+    "lift_N": 1124.0907225413766,
+    "min_margin_deg": 0.8068238470132982,
+    "critical_y_m": 0.0,
+    "inboard_min_margin_deg": 0.8068238470132982,
+    "outboard_min_margin_deg": 2.7505535585426912,
+    "all_peaks_bracketed": true,
+    "warnings": []
+  },
+  "first_peak_crossing": {
+    "incidence_deg": 8.660261561144281,
+    "speed_m_s": 9.191240714975658,
+    "status": "computed",
+    "lift_N": 1124.0909929850206,
+    "min_margin_deg": -0.019962584068931477,
+    "critical_y_m": 0.0,
+    "inboard_min_margin_deg": -0.019962584068931477,
+    "outboard_min_margin_deg": 1.0141277941632811,
+    "all_peaks_bracketed": true,
+    "warnings": [
+      "Negative local lift slope: partly stalled polar branch; steady lifting-line prediction is provisional.",
+      "Off-grid section CL residual exceeds 0.05; inspect spanwise resolution and the offset approximation."
+    ]
+  },
+  "target_lift_N": 1124.084622225347,
+  "note": "Increasing aircraft incidence; speed decreases to retain revised cruise lift. Power is not held at 250 W during this stall approach. Screening only, no post-stall progression or safety assurance."
+}

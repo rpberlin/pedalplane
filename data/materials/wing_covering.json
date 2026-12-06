@@ -1,0 +1,9 @@
+{
+  "material": "ORALIGHT opaque",
+  "areal_density_kg_m2": 0.048,
+  "selection_basis": "Heaviest published opaque colour, 48 g/m2; includes factory heat-activated adhesive. Colour not yet selected.",
+  "source": "https://www.oracover.de/downloads2/datenblaetter/Foliengewichte_engl.pdf",
+  "area_basis": "Both airfoil contour surfaces integrated along span",
+  "additional_overlap_patch_and_attachment_mass_included": false,
+  "structural_stiffness_included": false
+}

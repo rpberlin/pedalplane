@@ -1,0 +1,292 @@
+{
+  "architecture": "dual_alternating",
+  "E_GPa": 52.0,
+  "G_GPa": 3.5,
+  "modeled_mass_kg": 9.460799965812718,
+  "component_mass": [
+    {
+      "component": "Main center_half",
+      "mass_kg": 2.3874140671873962
+    },
+    {
+      "component": "Main intermediate",
+      "mass_kg": 3.587306111317843
+    },
+    {
+      "component": "Main outer",
+      "mass_kg": 0.06832964021557793
+    },
+    {
+      "component": "Rear 20/19 spine",
+      "mass_kg": 0.9192079390817556
+    },
+    {
+      "component": "Hybrid rib blanks",
+      "mass_kg": 1.2670829165813766
+    },
+    {
+      "component": "Internal 1.5mm diagonals",
+      "mass_kg": 0.2616541232962308
+    },
+    {
+      "component": "front guys at 3.5m",
+      "mass_kg": 0.18781640620019188
+    },
+    {
+      "component": "front guys at 7.75m",
+      "mass_kg": 0.29809398921143654
+    },
+    {
+      "component": "rear guys at 4m",
+      "mass_kg": 0.08236216702878006
+    },
+    {
+      "component": "rear guys at 8m",
+      "mass_kg": 0.4015326056921318
+    }
+  ],
+  "aerodynamic_lift_N": 1124.0846222253467,
+  "tip_up_m": 0.06042426826442689,
+  "tip_aft_m": 0.018661532894619023,
+  "tip_local_dihedral_deg": 1.5410548690766435,
+  "tip_spine_rotation_x_deg": 1.541459624730632,
+  "tip_twist_deg": -0.41154700551346957,
+  "root_to_tip_angle_deg": 0.34631836005503536,
+  "tangent_tip_vertical_compliance_m_N": 0.012909159720997014,
+  "tangent_tip_foreaft_compliance_m_N": 0.009461886922930566,
+  "tangent_tip_torsion_compliance_deg_Nm": 5.590512296114072,
+  "tangent_positive_definite": true,
+  "minimum_tangent_eigenvalue": 0.4138875280360972,
+  "frozen_state_buckling_multiplier": 2.2836928917916524,
+  "maximum_nodal_rotation_deg": 3.543893565446902,
+  "wire_states": [
+    {
+      "kind": "internal",
+      "station_m": 0,
+      "diameter_mm": 1.5,
+      "tension_N": 0.0,
+      "stress_MPa": 0.0,
+      "slack": true,
+      "loaded_length_m": 1.0631088236205612
+    },
+    {
+      "kind": "internal",
+      "station_m": 1,
+      "diameter_mm": 1.5,
+      "tension_N": 88.12535130281424,
+      "stress_MPa": 49.86874763218733,
+      "slack": false,
+      "loaded_length_m": 1.0637705237853334
+    },
+    {
+      "kind": "internal",
+      "station_m": 2,
+      "diameter_mm": 1.5,
+      "tension_N": 0.0,
+      "stress_MPa": 0.0,
+      "slack": true,
+      "loaded_length_m": 1.0609247418060008
+    },
+    {
+      "kind": "internal",
+      "station_m": 3,
+      "diameter_mm": 1.5,
+      "tension_N": 125.54476060948448,
+      "stress_MPa": 71.04380170769112,
+      "slack": false,
+      "loaded_length_m": 1.062289266133524
+    },
+    {
+      "kind": "internal",
+      "station_m": 4,
+      "diameter_mm": 1.5,
+      "tension_N": 0.0,
+      "stress_MPa": 0.0,
+      "slack": true,
+      "loaded_length_m": 1.0404858791843652
+    },
+    {
+      "kind": "internal",
+      "station_m": 5,
+      "diameter_mm": 1.5,
+      "tension_N": 50.18920575431676,
+      "stress_MPa": 28.401280660109194,
+      "slack": false,
+      "loaded_length_m": 1.0418514154458385
+    },
+    {
+      "kind": "internal",
+      "station_m": 6,
+      "diameter_mm": 1.5,
+      "tension_N": 0.0,
+      "stress_MPa": 0.0,
+      "slack": true,
+      "loaded_length_m": 1.035201190420858
+    },
+    {
+      "kind": "internal",
+      "station_m": 7,
+      "diameter_mm": 1.5,
+      "tension_N": 35.63977610388686,
+      "stress_MPa": 20.167987689322683,
+      "slack": false,
+      "loaded_length_m": 1.0357883105632768
+    },
+    {
+      "kind": "internal",
+      "station_m": 8,
+      "diameter_mm": 1.5,
+      "tension_N": 0.0,
+      "stress_MPa": 0.0,
+      "slack": true,
+      "loaded_length_m": 1.0248287191801748
+    },
+    {
+      "kind": "front_guy",
+      "station_m": 3.5,
+      "diameter_mm": 2.0,
+      "tension_N": 474.17125981942917,
+      "stress_MPa": 150.93339974474716,
+      "slack": false,
+      "loaded_length_m": 3.810760239248336
+    },
+    {
+      "kind": "front_guy",
+      "station_m": 7.75,
+      "diameter_mm": 1.75,
+      "tension_N": 472.8854079590256,
+      "stress_MPa": 196.60290662584535,
+      "slack": false,
+      "loaded_length_m": 7.901586448293466
+    },
+    {
+      "kind": "rear_guy",
+      "station_m": 4.0,
+      "diameter_mm": 1.25,
+      "tension_N": 219.7196712731405,
+      "stress_MPa": 179.04369550155073,
+      "slack": false,
+      "loaded_length_m": 4.278650566912051
+    },
+    {
+      "kind": "rear_guy",
+      "station_m": 8.0,
+      "diameter_mm": 2.0,
+      "tension_N": 231.9705684167641,
+      "stress_MPa": 73.83852523072942,
+      "slack": false,
+      "loaded_length_m": 8.143884407025903
+    }
+  ],
+  "history": [
+    {
+      "load_factor": 0.08333333333333333,
+      "iterations": 5,
+      "residual_N": 2.0411317080970548e-10
+    },
+    {
+      "load_factor": 0.16666666666666666,
+      "iterations": 4,
+      "residual_N": 1.0510170511679462e-10
+    },
+    {
+      "load_factor": 0.25,
+      "iterations": 4,
+      "residual_N": 1.6818724191125511e-10
+    },
+    {
+      "load_factor": 0.3333333333333333,
+      "iterations": 4,
+      "residual_N": 7.310418936867791e-11
+    },
+    {
+      "load_factor": 0.41666666666666663,
+      "iterations": 4,
+      "residual_N": 1.5799273000993708e-10
+    },
+    {
+      "load_factor": 0.49999999999999994,
+      "iterations": 4,
+      "residual_N": 2.533298015805485e-10
+    },
+    {
+      "load_factor": 0.5833333333333334,
+      "iterations": 4,
+      "residual_N": 3.466444908895028e-10
+    },
+    {
+      "load_factor": 0.6666666666666666,
+      "iterations": 4,
+      "residual_N": 1.3642602325614206e-10
+    },
+    {
+      "load_factor": 0.75,
+      "iterations": 4,
+      "residual_N": 7.510446431435724e-10
+    },
+    {
+      "load_factor": 0.8333333333333334,
+      "iterations": 4,
+      "residual_N": 4.390035779344714e-09
+    },
+    {
+      "load_factor": 0.9166666666666666,
+      "iterations": 4,
+      "residual_N": 2.4228741929421815e-08
+    },
+    {
+      "load_factor": 1.0,
+      "iterations": 4,
+      "residual_N": 1.249790925195171e-07
+    }
+  ],
+  "fit_failures_y_m": [],
+  "limitations": [
+    "Same rigid-wing cruise aerodynamic loads; no aeroelastic load redistribution.",
+    "Small-strain von Karman beams and finite-geometry cables, not a fully co-rotational large-rotation model.",
+    "G=3.5 GPa is an independent sensitivity assumption suggested by the uploaded laminate data, not a measurement of these tubes.",
+    "Hybrid sandwich ribs assume 0.5 mm faces, 4 mm core, face E=52 GPa, shear proxy3.44 GPa, core G=10 MPa; product properties unverified.",
+    "Both spine roots fixed, ideal fully bonded joints and ideal rigid main-spine tip cap; no coupling sleeve/hardware/skin/adhesive mass.",
+    "The internal wire pattern preserves the nine complete bays per half-wing ending at 9 m; the unfinished tip-cap bay has no diagonal.",
+    "The 80/76 main tubes use ideal external butt joints at +/-3 m; no impossible same-diameter nesting. Fits and added joint mass remain unresolved.",
+    "Buckling multiplier is a frozen-state ideal global estimate, not a safety factor. Material, local shell, bond and attachment failure unchecked."
+  ],
+  "design": {
+    "guys": [
+      {
+        "spine": "front",
+        "station_m": 3.5,
+        "diameter_mm": 2.0
+      },
+      {
+        "spine": "front",
+        "station_m": 7.75,
+        "diameter_mm": 1.75
+      },
+      {
+        "spine": "rear",
+        "station_m": 4.0,
+        "diameter_mm": 1.25
+      },
+      {
+        "spine": "rear",
+        "station_m": 8.0,
+        "diameter_mm": 2.0
+      }
+    ]
+  },
+  "metrics": {
+    "mass_kg": 9.460799965812718,
+    "max_section_twist_deg": 2.070757150195421,
+    "max_main_vertical_displacement_m": 0.09293592013070877,
+    "tip_rise_m": 0.06042426826442689,
+    "max_wire_stress_MPa": 196.60290662584535,
+    "max_wire_tension_N": 474.17125981942917,
+    "max_spine_displacement_m": 0.09836674113181682,
+    "ideal_global_multiplier": 2.2836928917916524,
+    "maximum_nodal_rotation_deg": 3.543893565446902,
+    "positive_tangent": true,
+    "screen_5deg_pass": true,
+    "screen_2deg_pass": false
+  }
+}

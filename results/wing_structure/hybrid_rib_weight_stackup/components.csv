@@ -1,0 +1,10 @@
+component,quantity,specification,alternating_mass_kg,crossed_mass_kg
+Main spine: center tube,1,"50/46.5 mm, 6 m each",2.3874140671873962,2.3874140671873962
+Main spine: intermediate tubes,2,"38/34.5 mm, 6 m each",3.587306111317843,3.587306111317843
+Main spine: outer tubes,2,"15/14 mm, 1 m each",0.06832964021557793,0.06832964021557793
+Rear spine: bonded tube lengths,2,"20/19 mm, 10.0032 m per side",0.9192072985972506,0.9192072985972506
+Ribs: 5 mm carbon/foam sandwich,10,Odd metre stations,0.7376268912280096,0.7376268912280096
+Ribs: 1 mm solid carbon sheet,11,Center and even metre stations,0.5294560253533669,0.5294560253533669
+Lift bracing: 5 m attachment,2,"2 mm solid steel, 5.2202 m each",0.25747364330250977,0.25747364330250977
+Lift bracing: 7.5 m attachment,2,"1.5 mm solid steel, 7.6485 m each",0.21220225023147293,0.21220225023147293
+Internal diagonal bracing,18 / 36,1.5 mm solid steel; alternating / crossed,0.261581359060441,0.5230064841188847

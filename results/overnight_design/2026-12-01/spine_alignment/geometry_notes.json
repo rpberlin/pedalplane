@@ -1,0 +1,27 @@
+{
+  "propeller_source": "/Users/ryanblanchard/myApplications/pedalplane/results/overnight_design/2026-12-01/propeller/candidate_0063174/design.json",
+  "wing_source": "/Users/ryanblanchard/myApplications/pedalplane/results/overnight_design/2026-12-01/source_snapshot/results/wing_design/20m_3deg_washout/wing.json",
+  "wing_structure_source": "/Users/ryanblanchard/myApplications/pedalplane/results/overnight_design/2026-12-01/wing/balanced_strict_refined/solution.json",
+  "conventions": [
+    "Unloaded geometry: elastic cruise displacement and twist are not included.",
+    "Prop pitch and wing twist plus aircraft incidence use the structural solvers rotation about +radial/span axis.",
+    "Prop tube centre is at 0.3c on the camber line; wing rear at 0.7c on camber.",
+    "Wing front fractions reproduce the prior 0.1c forward shift used in the two-spine structural solver.",
+    "Profile translations align the front tube centres; original C/5 offset fields are not applied again by the structural model.",
+    "Wing rear centreline follows profile camber, chord and pitch and is not constrained to a single straight line.",
+    "Physical nested front tubes are drawn at overlap sections; solver does not add their stiffness.",
+    "The wing front tube ends at 9.788m; its last 212mm is the assumed rigid load collector.",
+    "Cross-section axes have equal physical scales; plan-view span/chord axes have different labelled scales."
+  ],
+  "wing_front_fit_failures": [],
+  "wing_rear_fit_failures": [],
+  "prop_min_available_diameter_mm": 22.502739042338966,
+  "wing_rear_x_range_mm": [
+    197.48945257957845,
+    369.71436091080847
+  ],
+  "wing_rear_z_range_mm": [
+    -33.26141894534797,
+    -10.408032813620942
+  ]
+}

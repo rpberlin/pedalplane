@@ -1,0 +1,15 @@
+# Two-spine versus 80/76 backbone benchmark
+
+Run with `OPENBLAS_NUM_THREADS=1 python3 src/wing_frame_3d.py` from the repository root. Plot with `MPLBACKEND=Agg python3 src/plot_wing_comparison_3d.py`. Analytical checks are in `tests/test_wing_frame_3d.py`.
+
+`summary.csv` and `comparison.png` show the baseline mesh (three longitudinal subdivisions per metre, three segments per rib crossmember). `verification.json` compares a refined mesh with six longitudinal subdivisions and four rib segments. Refinement changes tip rise by less than 3%, twist by less than 1.4%, vertical tip compliance by less than 0.5%, and the ideal global buckling multiplier by less than 0.3%. Local tip slope changes by up to 5.4%.
+
+The loads are the previous rigid-wing 250 W cruise loads: lift 1124.085 N at 11.7217 m/s. They are held fixed, not recomputed after deformation. All cases retain the hybrid ribs, external 2 mm wire at 5 m and 1.5 mm wire at 7.5 m, anchored 1.5 m below the root, and 15/14 mm outer tubes. E = 52 GPa, density = 1500 kg/m³; G = 3.5 GPa is provisional. The `G20_sensitivity` folder repeats the calculation with the old optimistic G = 20 GPa assumption.
+
+The two-spine cases retain the 50/46.5 and 38/34.5 main tubes and continuous 20/19 rear tube at 0.7c, with alternating or crossed 1.5 mm tension-only steel diagonals in the nine complete bays per half-span. The forward spine follows the prior 0.1c forward shift. Roots are fixed and joints ideal. Sandwich ribs assume 0.5 mm carbon faces and 4 mm foam, face E = 52 GPa, core G = 10 MPa; those product properties remain unverified.
+
+The single-spine case replaces centre and intermediate tubes with 80/76 mm, removes the rear spine and internal diagonals, and retains the same main-axis chord fractions. Equal-sized 80/76 tubes cannot nest, so the model uses ideal external butt joints at ±3 m and excludes their coupler mass. Existing profiles cannot accommodate the tube at several stations; `fit.csv` identifies these. Therefore its mass is a lower bound before geometry changes and connectors. Physical overlap mass is counted; overlapping tubes do not receive double stiffness. Short unsupported tip closures are ideal rigid load collectors of unspecified mass.
+
+The spatial beam model uses small-strain von Kármán stretching and finite-geometry tension-only cables, with load continuation. It is not a fully co-rotational finite-rotation model. Predicted rotations are large, especially with G = 3.5 GPa, so neither design is established as a viable aeroelastic cruise shape. Positive tangents and frozen-state global buckling multipliers do not check local shell instability, laminate strength, rib attachments, bonds, hardware or skin. Mass excludes skin, printed shoulders, adhesive, joint and wire fittings, lower anchor structure and tip closures.
+
+Tangent tip stiffness describes an additional small point load about the loaded state. It is different from response to distributed aerodynamic loads: the two-spine structure can have higher tip-torque stiffness while accumulating more cruise twist along its smaller main backbone.

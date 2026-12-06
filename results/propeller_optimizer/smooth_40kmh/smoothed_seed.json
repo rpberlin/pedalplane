@@ -1,0 +1,73 @@
+{
+  "chord_controls_m": [
+    0.18792756194553456,
+    0.24785981857004374,
+    0.2203587730465528,
+    0.19091109677081025
+  ],
+  "pitch_controls_deg": [
+    61.23348537785766,
+    52.59171761247089,
+    37.42279255034411,
+    38.161358338632255,
+    29.57133680706585
+  ],
+  "profiles": [
+    {
+      "radius_m": 0.5,
+      "chord_m": 0.18792756194553456,
+      "twist_deg": 61.23348537785766,
+      "airfoil": "dae41.dat"
+    },
+    {
+      "radius_m": 0.6248125,
+      "chord_m": 0.20647068829660783,
+      "twist_deg": 56.46431282632721,
+      "airfoil": "dae41.dat"
+    },
+    {
+      "radius_m": 0.749625,
+      "chord_m": 0.21781873950172498,
+      "twist_deg": 51.35998536071313,
+      "airfoil": "dae41.dat"
+    },
+    {
+      "radius_m": 0.8744375,
+      "chord_m": 0.222973512491305,
+      "twist_deg": 46.55314611988908,
+      "airfoil": "dae51.dat"
+    },
+    {
+      "radius_m": 0.99925,
+      "chord_m": 0.2229368041957668,
+      "twist_deg": 42.39711758071255,
+      "airfoil": "dae41.dat"
+    },
+    {
+      "radius_m": 1.1240625,
+      "chord_m": 0.2187104115455293,
+      "twist_deg": 38.96590155802486,
+      "airfoil": "dae41.dat"
+    },
+    {
+      "radius_m": 1.248875,
+      "chord_m": 0.2112961314710114,
+      "twist_deg": 36.054179204651206,
+      "airfoil": "dae41.dat"
+    },
+    {
+      "radius_m": 1.3736875,
+      "chord_m": 0.20169576090263208,
+      "twist_deg": 33.17731101140058,
+      "airfoil": "dae41.dat"
+    },
+    {
+      "radius_m": 1.4985,
+      "chord_m": 0.19091109677081025,
+      "twist_deg": 29.57133680706585,
+      "airfoil": "dae41.dat"
+    }
+  ],
+  "chord_law": "Cubic Bernstein polynomial over normalized active radius; four controls.",
+  "pitch_law": "Quartic Bernstein polynomial; five controls."
+}

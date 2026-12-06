@@ -1,0 +1,158 @@
+{
+  "selected_pattern": "Sandwich at odd |y|=1,3,5,7,9 m; 1 mm sheet at center and even stations.",
+  "rib_schedules": {
+    "sandwich_odd": {
+      "5 mm carbon/foam sandwich": {
+        "count": 10,
+        "area_m2": 0.3446854631906587,
+        "mass_kg": 0.7376268912280096
+      },
+      "1 mm solid carbon sheet": {
+        "count": 11,
+        "area_m2": 0.3569366463056406,
+        "mass_kg": 0.5294560253533669
+      }
+    },
+    "sandwich_even": {
+      "5 mm carbon/foam sandwich": {
+        "count": 11,
+        "area_m2": 0.3569366463056406,
+        "mass_kg": 0.7638444230940707
+      },
+      "1 mm solid carbon sheet": {
+        "count": 10,
+        "area_m2": 0.3446854631906587,
+        "mass_kg": 0.5112834370661438
+      }
+    }
+  },
+  "component_stackup": [
+    {
+      "component": "Main spine: center tube",
+      "quantity": 1,
+      "specification": "50/46.5 mm, 6 m each",
+      "alternating_mass_kg": 2.3874140671873962,
+      "crossed_mass_kg": 2.3874140671873962
+    },
+    {
+      "component": "Main spine: intermediate tubes",
+      "quantity": 2,
+      "specification": "38/34.5 mm, 6 m each",
+      "alternating_mass_kg": 3.587306111317843,
+      "crossed_mass_kg": 3.587306111317843
+    },
+    {
+      "component": "Main spine: outer tubes",
+      "quantity": 2,
+      "specification": "15/14 mm, 1 m each",
+      "alternating_mass_kg": 0.06832964021557793,
+      "crossed_mass_kg": 0.06832964021557793
+    },
+    {
+      "component": "Rear spine: bonded tube lengths",
+      "quantity": 2,
+      "specification": "20/19 mm, 10.0032 m per side",
+      "alternating_mass_kg": 0.9192072985972506,
+      "crossed_mass_kg": 0.9192072985972506
+    },
+    {
+      "component": "Ribs: 5 mm carbon/foam sandwich",
+      "quantity": 10,
+      "specification": "Odd metre stations",
+      "alternating_mass_kg": 0.7376268912280096,
+      "crossed_mass_kg": 0.7376268912280096
+    },
+    {
+      "component": "Ribs: 1 mm solid carbon sheet",
+      "quantity": 11,
+      "specification": "Center and even metre stations",
+      "alternating_mass_kg": 0.5294560253533669,
+      "crossed_mass_kg": 0.5294560253533669
+    },
+    {
+      "component": "Lift bracing: 5 m attachment",
+      "quantity": 2,
+      "specification": "2 mm solid steel, 5.2202 m each",
+      "alternating_mass_kg": 0.25747364330250977,
+      "crossed_mass_kg": 0.25747364330250977
+    },
+    {
+      "component": "Lift bracing: 7.5 m attachment",
+      "quantity": 2,
+      "specification": "1.5 mm solid steel, 7.6485 m each",
+      "alternating_mass_kg": 0.21220225023147293,
+      "crossed_mass_kg": 0.21220225023147293
+    },
+    {
+      "component": "Internal diagonal bracing",
+      "quantity": "18 / 36",
+      "specification": "1.5 mm solid steel; alternating / crossed",
+      "alternating_mass_kg": 0.261581359060441,
+      "crossed_mass_kg": 0.5230064841188847
+    }
+  ],
+  "specified_component_subtotal_kg": {
+    "alternating": 8.960597286493867,
+    "crossed": 9.22202241155231
+  },
+  "rib_mass_kg": 1.2670829165813764,
+  "rib_mass_change_from_all_solid_kg": 0.22634345416186585,
+  "opposite_phase_rib_mass_kg": 1.2751278601602145,
+  "unweighed_components": [
+    {
+      "component": "Printed tube shoulders, sleeves and rib outlines",
+      "quantity": null,
+      "mass_kg": null,
+      "status": "Not included: mass not specified"
+    },
+    {
+      "component": "Rear tube joint sleeves and couplers",
+      "quantity": null,
+      "mass_kg": null,
+      "status": "Not included: mass not specified"
+    },
+    {
+      "component": "Adhesive, potting and sandwich edge closeouts",
+      "quantity": null,
+      "mass_kg": null,
+      "status": "Not included: mass not specified"
+    },
+    {
+      "component": "Wire end terminations",
+      "quantity": "44 alternating / 80 crossed",
+      "mass_kg": null,
+      "status": "Not included: mass not specified"
+    },
+    {
+      "component": "Tension adjusters, wire attachment fittings and fasteners",
+      "quantity": null,
+      "mass_kg": null,
+      "status": "Not included: mass not specified"
+    },
+    {
+      "component": "Center frame, wing mounts and lower wire-anchor structure",
+      "quantity": null,
+      "mass_kg": null,
+      "status": "Not included: mass not specified"
+    },
+    {
+      "component": "Covering film/fabric, tapes and attachment adhesive",
+      "quantity": null,
+      "mass_kg": null,
+      "status": "Not included: mass not specified"
+    },
+    {
+      "component": "Tip caps/winglets and control surfaces/linkages",
+      "quantity": null,
+      "mass_kg": null,
+      "status": "Not included: mass not specified"
+    }
+  ],
+  "assumptions": [
+    "Same 20 m washout wing, existing 50/38/15 mm main tubes, 20/19 mm rear spine, external wires at 5 and 7.5 m, and 1.5 mm internal diagonals.",
+    "Ribs every metre from -10 to +10 m, center counted once. Full outlines, no tube holes or cutouts removed.",
+    "1 mm sheet uses measured areal mass 1.483333 kg/m\u00b2; sandwich uses supplied 2.14 kg/m\u00b2; tubes use 1500 kg/m\u00b3; solid steel 7850 kg/m\u00b3.",
+    "Main-tube overlap material included. Rear joints ideal; coupler/adhesive mass unknown. No covering or unweighed hardware allowance invented.",
+    "Odd-station sandwich selected to reinforce the governing +/-1 m ribs. This is a mass update, not a new structural approval or 3D load redistribution."
+  ]
+}

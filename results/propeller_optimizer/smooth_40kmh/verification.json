@@ -1,0 +1,73 @@
+{
+  "previous_thrust_N": 20.86,
+  "new_thrust_N": 20.81,
+  "method": "Smoothed original seed then bounded multistart mixed airfoil search using cubic chord and quartic pitch laws; not a global optimum guarantee.",
+  "verified_finalists": 5,
+  "settings": {
+    "diameter_m": 3.0,
+    "hub_diameter_m": 1.0,
+    "power_W": 250.0,
+    "velocity_m_s": 11.11111111111111,
+    "n_profiles": 9,
+    "n_blades": 2,
+    "chord_bounds_m": [
+      0.1,
+      0.5
+    ],
+    "twist_bounds_deg": [
+      0.0,
+      80.0
+    ],
+    "rpm_bounds": [
+      60.0,
+      800.0
+    ],
+    "max_evaluations": 3000,
+    "seed": 1,
+    "power_rtol": 0.002,
+    "max_mach": 0.3
+  },
+  "refined_structure": {
+    "tube": {
+      "od_m": 0.022,
+      "id_m": 0.02,
+      "length_m": 3.0,
+      "source_url": "https://www.carbonwebshop.de/carbon-rohre/industrial-performance-rundrohre/industrial-performance-rundrohr-22x20x3000mm/",
+      "availability": "add_to_cart"
+    },
+    "axis_fraction": 0.3,
+    "rib_spacing_m": 0.2,
+    "covering_kg_m2": 0.05,
+    "fits": true,
+    "available_diameter_m": 0.022693018153577108,
+    "fit_margin_mm": 0.6930181535771095,
+    "modeled_mass_kg": 0.40578269757898683,
+    "tube_mass_kg": 0.2968805057642352,
+    "ribs_mass_kg": 0.06370768658067506,
+    "covering_mass_kg": 0.04519450523407657,
+    "ribs_per_blade": 6,
+    "max_deflection_m": 0.04941689025478605,
+    "max_twist_deg": 1.0065316227760048,
+    "peak_axial_plus_bending_stress_MPa": 47.73117772515242,
+    "peak_torsional_shear_MPa": 0.6241813943135986,
+    "root_centrifugal_N": 26.31817284066225,
+    "tip_axial_extension_m": 7.889916726180405e-06,
+    "stiffness_screen_pass": true,
+    "provisional_stress_screen_pass": true,
+    "n_elements": 240,
+    "G_GPa": 3.5
+  },
+  "polynomial_chord_controls_m": [
+    0.19767525600162172,
+    0.2643018725578743,
+    0.231184888539983,
+    0.19441383356783204
+  ],
+  "polynomial_pitch_controls_deg": [
+    62.28573281747921,
+    52.33393629738409,
+    38.39962449916261,
+    38.844177534937025,
+    29.457672208295822
+  ]
+}

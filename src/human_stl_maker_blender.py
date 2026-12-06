@@ -5,12 +5,12 @@ def create_part(name, start, end, radius):
     dx, dy, dz = end[0]-start[0], end[1]-start[1], end[2]-start[2]
     dist = math.sqrt(dx**2 + dy**2 + dz**2)
     if dist < 0.001: return None
-    
+
     bpy.ops.mesh.primitive_cylinder_add(radius=radius, depth=dist)
     obj = bpy.context.object
     obj.name = name
     obj.location = (start[0] + dx/2, start[1] + dy/2, start[2] + dz/2)
-    
+
     phi = math.atan2(dy, dx)
     theta = math.acos(dz/dist)
     obj.rotation_euler = (0, theta, phi)
@@ -21,9 +21,9 @@ bpy.ops.object.select_all(action='SELECT')
 bpy.ops.object.delete()
 
 # --- SETTINGS ---
-torso_radius = 0.16 
-leg_y_offset = 0.14 
-arm_y_offset = 0.2 
+torso_radius = 0.16
+leg_y_offset = 0.14
+arm_y_offset = 0.2
 foot_length = 0.25 # Length of the foot from heel/ankle to toe
 shoulder_w = -0.2
 shoulder_h = 0.5

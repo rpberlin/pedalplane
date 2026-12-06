@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "span_m": 20.0,
+  "alignment_fraction": 0.2,
+  "sections": [
+    {
+      "span_fraction": 0,
+      "chord_m": 0.8306739265980726,
+      "twist_deg": 6.0,
+      "airfoil": "dae31.dat",
+      "offset_xz_m": [
+        -0.03492956362032915,
+        -0.042582378033057866
+      ]
+    },
+    {
+      "span_fraction": 0.15,
+      "chord_m": 0.8306739265980726,
+      "twist_deg": 5.55,
+      "airfoil": "dae31.dat",
+      "offset_xz_m": [
+        -0.04854305876379576,
+        -0.04301203390763644
+      ]
+    },
+    {
+      "span_fraction": 0.3,
+      "chord_m": 0.8090709388512793,
+      "twist_deg": 5.1,
+      "airfoil": "dae31.dat",
+      "offset_xz_m": [
+        -0.051242675143650177,
+        -0.042344375212527194
+      ]
+    },
+    {
+      "span_fraction": 0.45,
+      "chord_m": 0.7995294251350585,
+      "twist_deg": 4.65,
+      "airfoil": "dae31.dat",
+      "offset_xz_m": [
+        -0.04892150231222928,
+        -0.04220439116938842
+      ]
+    },
+    {
+      "span_fraction": 0.6,
+      "chord_m": 0.7595294251350585,
+      "twist_deg": 4.2,
+      "airfoil": "dae31.dat",
+      "offset_xz_m": [
+        -0.06171759180575433,
+        -0.040827345994884676
+      ]
+    },
+    {
+      "span_fraction": 0.8,
+      "chord_m": 0.5962500000000002,
+      "twist_deg": 3.5999999999999996,
+      "airfoil": "dae31.dat",
+      "offset_xz_m": [
+        -0.03260058671905422,
+        -0.03198857676879779
+      ]
+    },
+    {
+      "span_fraction": 1.0,
+      "chord_m": 0.5,
+      "twist_deg": 3.0,
+      "airfoil": "dae41.dat",
+      "offset_xz_m": [
+        -0.052956836279040125,
+        -0.011672742703524586
+      ]
+    }
+  ],
+  "spine_geometry": {
+    "front_axis_xz_m": [
+      0.0,
+      0.0
+    ],
+    "rear_center_xz_m": [
+      0.2502982987733225,
+      -0.020707744652152624
+    ],
+    "rear_tubes": [
+      {
+        "name": "rear_inner_half",
+        "start_m": 0.0,
+        "length_m": 9.06,
+        "od_m": 0.02,
+        "id_m": 0.019
+      },
+      {
+        "name": "rear_outer",
+        "start_m": 9.0,
+        "length_m": 1.0,
+        "od_m": 0.015,
+        "id_m": 0.014
+      }
+    ],
+    "minimum_skin_clearance_m": 0.0020499999999948042,
+    "required_skin_clearance_m": 0.002,
+    "critical_span_station_m": 10.0,
+    "numerical_clearance_allowance_m": 5e-05,
+    "minimum_front_skin_clearance_m": 0.01194214348271043,
+    "fit_samples": 506,
+    "aft_optimization_success": true,
+    "aft_optimization_message": "Optimization terminated successfully",
+    "placement_rule": "Two constant x,z tube axes in the aircraft geometry frame. Aft axis maximizes its x coordinate subject to exact circle-to-polyline clearance. Profiles follow exported C/5 offsets.",
+    "rear_outer_note": "One 1m 15/14 tube per tip at y=9..10m, with 60mm overlap; 20/19 parent ends at 9.06m. Adapter and bond mass excluded."
+  },
+  "cruise": {
+    "speed_m_s": 11.211351739786174,
+    "aircraft_incidence_deg": -1.0897384388557185,
+    "drag_power_W": 250.00000478910158,
+    "lift_N": 1146.9653285008496,
+    "rho_kg_m3": 1.22,
+    "mu_Pa_s": 1.81e-05
+  }
+}

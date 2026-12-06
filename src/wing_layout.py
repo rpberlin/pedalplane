@@ -3,7 +3,8 @@ import numpy as np
 import matplotlib.pyplot as plt
 from scipy.spatial import cKDTree
 
-airfoil_db_path = '/Users/ryanblanchard/myApplications/Xfoil/airfoils/'
+from pathlib import Path
+airfoil_db_path = Path(__file__).resolve().parents[1] / 'airfoils'
 
 from typing import List, Callable
 import numpy as np
@@ -35,15 +36,17 @@ class WingSection:
             Local (x,z) offset for positioning section in plane.
         """
         #self.airfoil_file = pathlib.Path(airfoil_db_path + airfoil_file)
-        self.airfoil_file = airfoil_file
+        self.airfoil_file = Path(airfoil_file)
+        if not self.airfoil_file.is_absolute():
+            self.airfoil_file = airfoil_db_path / self.airfoil_file
         self.span_frac = span_frac
         self.chord_frac = chord_frac
         self.twist_deg = twist_deg
-        self.offset = offset
+        self.offset = tuple(offset)
         #self.airfoil_coords = self._load_airfoil()
-        label, xy_ptm, self.suction_pts, self.pressure_pts = read_airfoil_xy_pts(airfoil_name)
+        label, xy_ptm, self.suction_pts, self.pressure_pts = read_airfoil_xy_pts(self.airfoil_file)
         self.suction_xyz_coords = None
-        self.pressure_xyz_coords = None 
+        self.pressure_xyz_coords = None
         self.fullsection_xyz_coords = None
 
     def _load_airfoil(self) -> np.ndarray:
@@ -85,6 +88,8 @@ class Wing:
         interpolation : str
             Interpolation scheme for geometry ('linear', 'spline', etc).
         """
+        if not np.isfinite([span,root_chord]).all() or span <= 0 or root_chord <= 0:
+            raise ValueError('Span and root chord must be finite and positive.')
         self.span = span
         self.root_chord = root_chord
         self.interpolation = interpolation
@@ -95,11 +100,16 @@ class Wing:
 
     def add_section(self, section: WingSection):
         """Attach a WingSection to this wing."""
+        if (not np.isfinite([section.span_frac,section.chord_frac,section.twist_deg,*section.offset]).all()
+                or len(section.offset)!=2 or not 0 <= section.span_frac <= 1 or section.chord_frac <= 0):
+            raise ValueError("Section requires span fraction in [0,1] and positive chord.")
+        if any(s.span_frac == section.span_frac for s in self.sections):
+            raise ValueError("Duplicate spanwise section.")
         self.sections.append(section)
         self.sections.sort(key=lambda s: s.span_frac)
-        suction_positioned, pressure_positioned = offset_scale_and_rotate(section.offset, section.suction_pts, section.pressure_pts,section.chord_frac,section.twist_deg)
+        suction_positioned, pressure_positioned = offset_scale_and_rotate(section.offset, section.suction_pts, section.pressure_pts,section.chord_frac*self.root_chord,section.twist_deg)
         y_val = 0.5*self.span*section.span_frac
-        
+
         p_xvals = pressure_positioned[:,0]
         s_xvals = suction_positioned[:,0]
         p_yvals = y_val*np.ones_like(p_xvals)
@@ -126,28 +136,18 @@ class Wing:
         allpress = allpress[allpress[:,0].argsort()]
         allsuct = allsuct[allsuct[:,0].argsort()]
         return allpress, allsuct
-        
+
     def update_wing_area_properties(self):
         sections = self.get_chord_distribution()
-        n_sections = len(sections)
-        if n_sections ==1:
-            chord = sections[0][1]
-            self.full_area = chord*self.span
-            self.half_area = 0.5*self.full_area
-            self.aspect_ratio = self.full_area/self.span
-        
-        self.half_area = 0
-        if n_sections > 1:
-            for i in range(1,n_sections):
-                chord_0 = sections[i-1][1]
-                chord_1 = sections[i][1]
-                span_0 = sections[i-1][0]
-                span_1 = sections[i][0]
-                dspan = span_1 - span_0
-                self.half_area += 0.5*dspan*(chord_0+chord_1)
-            self.full_area = 2*self.half_area
-            self.aspect_ratio = self.full_area/self.span
-        #print(f"Full Area: {self.full_area} Half Area: {self.half_area} Aspect Ratio {self.aspect_ratio}")
+        if not sections:
+            self.full_area = self.half_area = self.aspect_ratio = None
+            return
+        if len(sections) == 1:
+            self.full_area = sections[0][1]*self.span
+        else:
+            self.full_area = 2*float(np.trapz([c for _,c in sections], [y for y,_ in sections]))
+        self.half_area = self.full_area/2
+        self.aspect_ratio = self.span**2/self.full_area
 
 
     def get_chord_distribution(self) -> List[tuple]:
@@ -159,7 +159,7 @@ class Wing:
     def __repr__(self):
         return (f"Wing(span={self.span}, root_chord={self.root_chord}, "
                 f"sections={len(self.sections)}, interpolation='{self.interpolation}')")
-    
+
     def plot_planview(self):
         planview = None
         leading_edge = []
@@ -178,7 +178,7 @@ class Wing:
         plt.plot(trailing_edge[:,1],trailing_edge[:,0],'k')
         plt.legend()
         plt.show()
-        
+
 
     def plot_spanview(self):
         planview = None
@@ -186,9 +186,9 @@ class Wing:
         trailing_edge = []
         for i, section in enumerate(self.sections):
             plt.plot(section.fullsection_xyz_coords[:,0],section.fullsection_xyz_coords[:,2],label=f'Section {i}')
-        plt.legend()  
-        plt.show()          
-            
+        plt.legend()
+        plt.show()
+
 
 def find_max_thickness_point(suction_pts,pressure_pts):
     n_suction_pts = suction_pts.shape[0]
@@ -199,7 +199,7 @@ def find_max_thickness_point(suction_pts,pressure_pts):
     max_thickness_point = [0,0]
     max_distance = 0
     max_dist_point = [0,0]
-    
+
     for i in range(0,n_suction_pts):
         x0, y1 = suction_pts[i,0], suction_pts[i,1]
         y0 = np.interp(x0,pressure_pts[:,0],pressure_pts[:,1])
@@ -224,7 +224,7 @@ def find_max_thickness_point(suction_pts,pressure_pts):
             print(i, max_distance)
 
     thetas = np.linspace(0,2*np.pi,100)
-    
+
     reduced_camber_for_circle_plots = camber_line[0:-1:5,:]
     reduced_distances = distance_profile[0:-1:5]
 
@@ -238,7 +238,7 @@ def find_max_thickness_point(suction_pts,pressure_pts):
     plt.plot(max_dist_point[0],max_dist_point[1],'o',label='max dist')
     for i, ctr_pt in enumerate(reduced_camber_for_circle_plots):
         max_dist_circle = np.zeros([100,2])
-        for j, theta in enumerate(thetas): 
+        for j, theta in enumerate(thetas):
             max_dist_circle[j,:] = [ctr_pt[0]+reduced_distances[i]*np.cos(theta),ctr_pt[1]+reduced_distances[i]*np.sin(theta)]
         plt.plot(max_dist_circle[:,0],max_dist_circle[:,1])
     plt.legend()
@@ -249,7 +249,7 @@ def find_max_thickness_point(suction_pts,pressure_pts):
 def largest_inscribed_circle(suction_pts, pressure_pts, plot=True):
     """
     Find the largest circle that fits between suction and pressure curves.
-    
+
     Parameters
     ----------
     suction_pts : ndarray [N,2]
@@ -258,7 +258,7 @@ def largest_inscribed_circle(suction_pts, pressure_pts, plot=True):
         Points defining pressure surface.
     plot : bool
         If True, plots the curves and the fitted circle.
-    
+
     Returns
     -------
     center : ndarray [2]
@@ -302,45 +302,26 @@ def largest_inscribed_circle(suction_pts, pressure_pts, plot=True):
 
     return center, radius
 
-        
 
 
 
-def read_airfoil_xy_pts (airfoil_name):
-    airfoil_file_full_path = airfoil_db_path +airfoil_name
-    try:
-        with open(airfoil_file_full_path, "r") as f:
-            lines = f.readlines()
-        num_pts = len(lines)-1
-        xy_array = np.zeros([num_pts,2])
-        
-        for i, line in enumerate(lines):
-            if i == 0:
-                label = line
-            else:
-                data_row = line.split()
-                x_loc = float(data_row[0])
-                y_loc = float(data_row[1])
-                xy_array[i-1,:] = [x_loc,y_loc]
 
-        split_idx = np.argmin(xy_array[:,0])
-        suction_pts = xy_array[0:split_idx+1,:]
-        pressure_pts = np.flipud(xy_array[split_idx:-1,:])
+def read_airfoil_xy_pts(airfoil_name):
+    path = Path(airfoil_name)
+    if not path.is_absolute():
+        path = airfoil_db_path / path
+    label = path.read_text().splitlines()[0]
+    xy_array = np.loadtxt(path, skiprows=1)
+    split_idx = np.argmin(xy_array[:,0])
+    suction_pts = xy_array[:split_idx+1]
+    pressure_pts = np.flipud(xy_array[split_idx:])
+    return label, xy_array, suction_pts, pressure_pts
 
-
-        #plt.plot(suction_pts[:,0], suction_pts[:,1])
-        #plt.plot(pressure_pts[:,0], pressure_pts[:,1])
-        #plt.show()
-        
-        return label, xy_array, suction_pts, pressure_pts
-
-    except ValueError:
-        return None
 
 def offset_scale_and_rotate(spec_offset, suction_pts,pressure_pts,chord,alpha_deg, plot = False):
-    default_offset = -0.25*suction_pts[0,:]
+    default_offset = np.array([-0.2, 0.0])  # Common C/5 stacking point.
     spec_offset = np.array([spec_offset[0], spec_offset[1]])
-    net_offset = default_offset+spec_offset
+    net_offset = default_offset
     suction_pts = suction_pts + net_offset
     pressure_pts = pressure_pts + net_offset
     suction_pts = chord * suction_pts
@@ -352,35 +333,34 @@ def offset_scale_and_rotate(spec_offset, suction_pts,pressure_pts,chord,alpha_de
     #pressure_pts = np.matmul(rotation_matrix,pressure_pts.T).T
     suction_pts = (rotation_matrix @ suction_pts.T).T
     pressure_pts = (rotation_matrix @ pressure_pts.T).T
+    suction_pts += spec_offset
+    pressure_pts += spec_offset
     if plot == True:
         plt.plot(suction_pts[:,0], suction_pts[:,1])
         plt.plot(pressure_pts[:,0], pressure_pts[:,1])
         plt.show()
-    return suction_pts, pressure_pts 
+    return suction_pts, pressure_pts
 
 
-if __name__ == "__main__":
-    wingspan = 17
-    rootchord = 1 
-    halfspan_ratios = [0, .3,  .6, .8, 1.0]
-    chord_ratios =    [1,  1 , .9, .8, .7] 
-    twist_angles =    [6,  4,   3,  2,  1]
-    offsets = [(0,0),(0,0),(0,0),(-.05,.05),(-.1,.05)]
-    airfoil_names = ['dae11.dat','dae21.dat','dae31.dat','dae41.dat','dae51.dat']
-    mainwing = Wing(wingspan,rootchord, "linear")
-    
-    for i, airfoil_name in enumerate(airfoil_names):
-        sectioni = WingSection(airfoil_name, halfspan_ratios[i], chord_ratios[i],twist_angles[i],offsets[i])
-        mainwing.add_section(sectioni)
+def rectangular_wing():
+    wing = Wing(9.0, 1.5)
+    for eta in [0.,1.]:
+        wing.add_section(WingSection('dae11.dat',eta,1.,0.))
+    return wing
 
-    all_pressure2d, all_suction2d = mainwing.get_allpresssuct2d()
-    find_max_thickness_point(all_suction2d,all_pressure2d)
-    #center, radius = largest_inscribed_circle(all_suction2d,all_pressure2d, True)
 
+def main_wing():
+    wing = Wing(17.,1.)
+    for eta,chord,twist,foil,offset in zip([0,.3,.6,.8,1.], [1,1,.9,.8,.7],
+                                    [6,4,3,2,1],
+                                    ['dae11.dat','dae21.dat','dae31.dat','dae41.dat','dae51.dat'],
+                                    [(0,0),(0,0),(0,0),(-.05,.05),(-.1,.05)]):
+        wing.add_section(WingSection(foil,eta,chord,twist,offset))
+    return wing
+
+
+if __name__ == '__main__':
+    mainwing = main_wing()
     mainwing.plot_spanview()
     mainwing.plot_planview()
-    print(mainwing.get_chord_distribution())
-    
-    
-
-
+    print(mainwing)

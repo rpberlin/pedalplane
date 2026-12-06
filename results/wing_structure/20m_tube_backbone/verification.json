@@ -1,0 +1,20 @@
+{
+  "analytic_tests_passed": 5,
+  "grid_refinement": {
+    "tip_deflection_rigid_extension_m": {
+      "100_cells_per_m": 33.582577687026706,
+      "200_cells_per_m": 33.5821615824287,
+      "relative_change": 1.2390643675167737e-05
+    },
+    "tip_twist_deg": {
+      "100_cells_per_m": -20.2999882707697,
+      "200_cells_per_m": -20.29987990976381,
+      "relative_change": 5.338012164153737e-06
+    },
+    "root_bending_moment_Nm": {
+      "100_cells_per_m": 2290.020801156106,
+      "200_cells_per_m": 2290.004800973518,
+      "relative_change": 6.986964647915609e-06
+    }
+  }
+}

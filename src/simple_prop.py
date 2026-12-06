@@ -1,4 +1,4 @@
-from xfoil_wrapper import get_qprop_fit_params
+from flexfoil_wrapper import get_qprop_fit_params
 from propeller_layout import Propeller
 from pint import Quantity as Q_
 import matplotlib.pyplot as plt
@@ -8,22 +8,22 @@ import numpy as np
 
 if __name__ == "__main__":
     prop_diam = Q_(1.0,'m')
-    hub_diam = Q_(0.2,'m') 
+    hub_diam = Q_(0.2,'m')
     prop_R = 0.5*prop_diam
     hub_R = 0.5*hub_diam
     N_blades =  2
-    chord_ref =  Q_(5,'cm') 
-    rho_ref = Q_(1.225,'kg/m^3') 
+    chord_ref =  Q_(5,'cm')
+    rho_ref = Q_(1.225,'kg/m^3')
     U_axial = Q_(0,'m/s')
     mu_ref = Q_(1.18e-5,'Pa*s')
     prop_omega = Q_(1000, 'rpm')
     U_tan_ref = prop_omega*prop_R
     U_mag_ref = (U_axial**2 + U_tan_ref**2)**0.5
 
-    
 
-    #radius_ratios = [0, .2,  0.4, .6, .8, 0.98] #0 
-    #chord_ratios =    [0.7, 0.8, .9 , .9, .6, .4] 
+
+    #radius_ratios = [0, .2,  0.4, .6, .8, 0.98] #0
+    #chord_ratios =    [0.7, 0.8, .9 , .9, .6, .4]
     #beta_angles =    [45,  25, 25,  25,  25,  20]
     #Re_ref = (rho_ref*U_mag_ref*chord_ref/mu_ref).to('')
     Re_ref = 1e5
@@ -39,8 +39,9 @@ if __name__ == "__main__":
 
 
 
+    fits = {name: get_qprop_fit_params(name, Re_ref, False) for name in set(airfoil_names)}
     for rr, cr, beta, name in zip(radius_ratios, chord_ratios, beta_angles, airfoil_names):
-        fit = get_qprop_fit_params(name, Re_ref, False)
+        fit = fits[name]
         prop.add_section(
             r_m=(hub_R+rr*(prop_R-hub_R)).m_as('m'),
             chord_m=(cr * chord_ref).m_as('m'),
@@ -48,7 +49,7 @@ if __name__ == "__main__":
             af_fit=fit,
             airfoil_name=name,   # optional label
         )
- 
+
     T0,rpm0 = prop.calc_thrust_and_rpm_from_power(1,0)
     res0 = prop.evaluate_qprop(rpm=rpm0, U_axial=0.0,keep_dir=False)
     opt_output = prop.maximize_static_thrust(power=1, U_axial=0)
@@ -149,7 +150,7 @@ if __name__ == "__main__":
         plt.ylabel(plt_qty)
         plt.title(plt_qty)
     plt.show()
-    
+
     print(thrust_list,torque_list,power_list)
 
 
@@ -166,7 +167,7 @@ if __name__ == "__main__":
         res = prop.evaluate_qprop(rpm=240,U_axial=speed,keep_dir=False)
         deffp_dbeta_list.append(res.summary['effprop']-res0.summary['effprop'])
         dThrust_dbeta.append(res.summary['T_N']-res0.summary['T_N'])
-    
+
     for i, section in enumerate(prop.sections):
         section.beta_deg = beta_angles[i]
 
@@ -262,7 +263,7 @@ if __name__ == "__main__":
 
 
 
-    
 
-        
+
+
 

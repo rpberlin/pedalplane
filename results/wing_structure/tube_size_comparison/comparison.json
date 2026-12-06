@@ -1,0 +1,80 @@
+{
+  "cases": [
+    {
+      "case": "baseline",
+      "central_od_mm": 50,
+      "central_id_mm": 46.5,
+      "intermediate_od_mm": 38,
+      "intermediate_id_mm": 34.5,
+      "total_mass_kg": 7.553465174674309,
+      "mass_change_kg": 0.0,
+      "foreaft_multiplier": 0.4922225020556914,
+      "vertical_multiplier": 2.159440296415718,
+      "root_compression_N": 1240.2650930188533,
+      "tip_deflection_m": 0.3576532622721859,
+      "fit_failures_y_m": [],
+      "max_refinement_difference": 1.819597303942544e-07
+    },
+    {
+      "case": "intermediate_up",
+      "central_od_mm": 50,
+      "central_id_mm": 46.5,
+      "intermediate_od_mm": 40,
+      "intermediate_id_mm": 36,
+      "total_mass_kg": 8.263857813467308,
+      "mass_change_kg": 0.7103926387929986,
+      "foreaft_multiplier": 0.620210470242512,
+      "vertical_multiplier": 2.611176740978575,
+      "root_compression_N": 1234.8475849311212,
+      "tip_deflection_m": 0.3250117054479228,
+      "fit_failures_y_m": [],
+      "max_refinement_difference": 1.8437587057107407e-07
+    },
+    {
+      "case": "center_up",
+      "central_od_mm": 60,
+      "central_id_mm": 56,
+      "intermediate_od_mm": 38,
+      "intermediate_id_mm": 34.5,
+      "total_mass_kg": 8.445873837834656,
+      "mass_change_kg": 0.8924086631603467,
+      "foreaft_multiplier": 0.5353209824145504,
+      "vertical_multiplier": 2.587810622112493,
+      "root_compression_N": 1213.6399400277517,
+      "tip_deflection_m": 0.3570113862214334,
+      "fit_failures_y_m": [],
+      "max_refinement_difference": 2.9849404281634406e-07
+    },
+    {
+      "case": "both_up",
+      "central_od_mm": 60,
+      "central_id_mm": 56,
+      "intermediate_od_mm": 40,
+      "intermediate_id_mm": 36,
+      "total_mass_kg": 9.156266476627653,
+      "mass_change_kg": 1.6028013019533445,
+      "foreaft_multiplier": 0.6987165924627475,
+      "vertical_multiplier": 3.18857049987135,
+      "root_compression_N": 1211.3385440382,
+      "tip_deflection_m": 0.3256516452032083,
+      "fit_failures_y_m": [],
+      "max_refinement_difference": 3.26600191780102e-07
+    },
+    {
+      "case": "center_up_intermediate_50",
+      "central_od_mm": 60,
+      "central_id_mm": 56,
+      "intermediate_od_mm": 50,
+      "intermediate_id_mm": 46.5,
+      "total_mass_kg": 9.633395860891605,
+      "mass_change_kg": 2.0799306862172964,
+      "foreaft_multiplier": 1.1595114148872365,
+      "vertical_multiplier": 4.697926246727542,
+      "root_compression_N": 1220.1138526180248,
+      "tip_deflection_m": 0.2934846853785653,
+      "fit_failures_y_m": [],
+      "max_refinement_difference": 3.245469155643832e-07
+    }
+  ],
+  "note": "Same cruise aerodynamic loads, wire sizes/anchor, 4OD overlaps and rear-wall spine rule; each case re-solves wire forces. Tube fit checked at 1 m rib stations; no sleeve allowances, aeroelastic iteration or material strength checks."
+}

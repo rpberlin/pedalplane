@@ -1,0 +1,150 @@
+{
+  "settings": {
+    "E_Pa": 52000000000.0,
+    "density_kg_m3": 1500.0,
+    "poisson_ratio": 0.3,
+    "sheet_areal_density_kg_m2": 1.4833333333333334,
+    "rib_spacing_m": 1.0,
+    "central_od_m": 0.05,
+    "central_id_m": 0.0465,
+    "central_length_m": 6.0,
+    "intermediate_od_m": 0.038,
+    "intermediate_id_m": 0.0345,
+    "intermediate_length_m": 6.0,
+    "outer_od_m": 0.015,
+    "outer_id_m": 0.014,
+    "outer_length_m": 1.0,
+    "overlap_diameters": 4.0,
+    "gravity_m_s2": 9.80665,
+    "cells_per_m": 100
+  },
+  "G_Pa": 20000000000.0,
+  "span_m": 20.0,
+  "spine_alignment": "resultant-rear-wall",
+  "alignment_fallback_cell_range_m": [
+    9.995181818181818,
+    9.995181818181818
+  ],
+  "tube_end_halfspan_m": 9.787999999999998,
+  "rigid_tip_extension_each_m": 0.21200000000000152,
+  "overlaps_m": [
+    0.152,
+    0.06
+  ],
+  "adapter_radial_gaps_mm": [
+    4.25,
+    9.750000000000002
+  ],
+  "tube_mass_kg": 6.043049818720816,
+  "rib_mass_kg": 1.0407394624195105,
+  "wire_mass_kg": 0.4696758935339827,
+  "total_mass_kg": 7.553465174674309,
+  "rib_count": 21,
+  "aerodynamic_lift_N": 1124.078407391105,
+  "root_vertical_shear_N": 203.43978835991823,
+  "root_bending_moment_Nm": 204.8772089793199,
+  "root_torque_Nm": -11.608376393359698,
+  "root_aerodynamic_torque_Nm": -11.77669683082657,
+  "root_rib_weight_torque_Nm": 0.16832043746687075,
+  "tube_end_deflection_m": 0.31448025526768597,
+  "tip_deflection_rigid_extension_m": 0.3576532622721859,
+  "tip_bending_slope_deg": 11.668071180408221,
+  "tip_twist_deg": -1.2929317298294625,
+  "tip_dragwise_deflection_m": 0.30418025138352106,
+  "tip_deflection_aero_only_m": 16.060598597715472,
+  "max_nominal_bending_stress_MPa": 142.19665552020606,
+  "profiles_needing_larger_chord_at_literal_C5": [
+    0.0,
+    1.0,
+    2.0,
+    3.0,
+    4.0,
+    5.0,
+    6.0,
+    7.0,
+    8.0
+  ],
+  "profiles_needing_larger_chord_with_vertical_recentering": [],
+  "warnings": [
+    "Linear undeformed-load screening only; not a geometrically nonlinear or coupled aeroelastic solution.",
+    "Root held at zero displacement, slope and twist; elastic tension-only wires solved simultaneously, zero pretension and rigid lower anchor.",
+    "Profiles are geometrically restacked to a straight cruise-resultant/camber spine using saved aerodynamic loads, without an aerodynamic rerun. Where no intersection exists, use C/5 camber fallback. Spine center is ahead of the crossing; the crossing lies on its rear circumference.",
+    "Last tip segment is an ideal rigid load collector with unknown additional flex, torsion and mass.",
+    "Tube mass includes overlap material; stiffness uses only the largest OD present.",
+    "Ribs are complete solid 1 mm sheet outlines with no holes, including no tube holes; masses are gross blanks.",
+    "Sleeves, adhesive, adapters, covering, mounts and tip structure are excluded from mass and stiffness.",
+    "No strength allowables, local buckling or joint failure model; bending stress is nominal only.",
+    "Large rotations invalidate small-deflection accuracy; reported deformation is a flexibility diagnostic, not a physical final shape.",
+    "Wire is a solid circular steel section, E=200 GPa and density 7850 kg/m\u00b3; stranded cable needs actual metallic area and effective modulus.",
+    "Wire spanwise force is reported as tube compression, but axial shortening, beam-column effects, buckling, sag and anchor flexibility are omitted.",
+    "Half wire weight is carried at each endpoint; fittings and lower-anchor structure are excluded. Steel grade and termination allowables are unspecified."
+  ],
+  "aligned_tube_fit_failures_y_m": [],
+  "wires": [
+    {
+      "attachment_deflection_m": 0.020274903324926204,
+      "vertical_point_load_down_N": 205.25620877265996,
+      "spanwise_compression_N": 675.0628071401862,
+      "tension_N": 705.5777099821918,
+      "tensile_stress_MPa": 224.59236055825113,
+      "strain": 0.0011229618027912558,
+      "unstretched_length_each_m": 5.220153254455275,
+      "loaded_length_each_m": 5.226015287164745,
+      "extension_mm": 5.862032709469389,
+      "area_m2": 3.141592653589793e-06,
+      "mass_each_kg": 0.12873682165125488,
+      "point_torque_Nm": 0.0,
+      "equilibrium_residual_m": 4.849454171562684e-13,
+      "slack": false,
+      "settings": {
+        "attach_y_m": 5.0,
+        "anchor_drop_m": 1.5,
+        "diameter_m": 0.002,
+        "E_Pa": 200000000000.0,
+        "density_kg_m3": 7850.0
+      },
+      "endpoint_weight_down_N": 0.6312384760231393,
+      "count": 2,
+      "mass_total_kg": 0.25747364330250977
+    },
+    {
+      "attachment_deflection_m": 0.06245930470631224,
+      "vertical_point_load_down_N": 117.74740941498672,
+      "spanwise_compression_N": 565.202285878667,
+      "tension_N": 577.337056134812,
+      "tensile_stress_MPa": 326.70594244970096,
+      "strain": 0.0016335297122485049,
+      "unstretched_length_each_m": 7.648529270389178,
+      "loaded_length_each_m": 7.66102337020736,
+      "extension_mm": 12.494099818182391,
+      "area_m2": 1.7671458676442586e-06,
+      "mass_each_kg": 0.10610112511573647,
+      "point_torque_Nm": 0.0,
+      "equilibrium_residual_m": 1.0320633236915455e-12,
+      "slack": false,
+      "settings": {
+        "attach_y_m": 7.5,
+        "anchor_drop_m": 1.5,
+        "diameter_m": 0.0015,
+        "E_Pa": 200000000000.0,
+        "density_kg_m3": 7850.0
+      },
+      "endpoint_weight_down_N": 0.5202482993081184,
+      "count": 2,
+      "mass_total_kg": 0.21220225023147293
+    }
+  ],
+  "wire_compliance_matrix_m_N": [
+    [
+      0.01126576386965697,
+      0.020726991309073187
+    ],
+    [
+      0.020726991309073108,
+      0.04523171332879976
+    ]
+  ],
+  "unbraced_tip_deflection_m": 15.001103713301532,
+  "source_wing": "results/wing_design/20m_3deg_washout/wing.json",
+  "source_loads": "/Users/ryanblanchard/myApplications/pedalplane/results/wing_design/20m_parallel_spines_monotone/spanwise.csv"
+}

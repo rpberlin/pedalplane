@@ -1,0 +1,332 @@
+[
+  {
+    "evaluation": 2027,
+    "design": {
+      "guys": [
+        {
+          "spine": "front",
+          "station_m": 3.5,
+          "diameter_mm": 2.0
+        },
+        {
+          "spine": "front",
+          "station_m": 7.5,
+          "diameter_mm": 2.0
+        },
+        {
+          "spine": "rear",
+          "station_m": 4.0,
+          "diameter_mm": 2.25
+        },
+        {
+          "spine": "rear",
+          "station_m": 8.0,
+          "diameter_mm": 1.75
+        }
+      ]
+    },
+    "coarse_metrics": {
+      "mass_kg": 9.630338185585687,
+      "max_section_twist_deg": 1.672266904490029,
+      "max_main_vertical_displacement_m": 0.09520917919080325,
+      "tip_rise_m": 0.09520917919080325,
+      "max_wire_stress_MPa": 169.24494032201272,
+      "max_wire_tension_N": 531.6986611728781,
+      "max_spine_displacement_m": 0.1022838924923773,
+      "ideal_global_multiplier": 2.447035557727226,
+      "maximum_nodal_rotation_deg": 4.374505072848844,
+      "positive_tangent": true,
+      "screen_5deg_pass": true,
+      "screen_2deg_pass": true
+    },
+    "verified_metrics": {
+      "mass_kg": 9.630336471142607,
+      "max_section_twist_deg": 1.6745986621327358,
+      "max_main_vertical_displacement_m": 0.09585829207090514,
+      "tip_rise_m": 0.09585829207090514,
+      "max_wire_stress_MPa": 169.37371387180175,
+      "max_wire_tension_N": 532.103215210872,
+      "max_spine_displacement_m": 0.10305565473645388,
+      "ideal_global_multiplier": 2.4419514666642863,
+      "maximum_nodal_rotation_deg": 4.258253304037307,
+      "positive_tangent": true,
+      "screen_5deg_pass": true,
+      "screen_2deg_pass": true
+    }
+  },
+  {
+    "evaluation": 1712,
+    "design": {
+      "guys": [
+        {
+          "spine": "front",
+          "station_m": 3.5,
+          "diameter_mm": 2.0
+        },
+        {
+          "spine": "front",
+          "station_m": 7.5,
+          "diameter_mm": 2.0
+        },
+        {
+          "spine": "rear",
+          "station_m": 4.0,
+          "diameter_mm": 2.0
+        },
+        {
+          "spine": "rear",
+          "station_m": 8.0,
+          "diameter_mm": 1.75
+        }
+      ]
+    },
+    "coarse_metrics": {
+      "mass_kg": 9.574331912006118,
+      "max_section_twist_deg": 1.7203796535092821,
+      "max_main_vertical_displacement_m": 0.09435696122175802,
+      "tip_rise_m": 0.09435696122175802,
+      "max_wire_stress_MPa": 168.91860921219077,
+      "max_wire_tension_N": 530.6734617556236,
+      "max_spine_displacement_m": 0.10167172799338191,
+      "ideal_global_multiplier": 2.4443880932890756,
+      "maximum_nodal_rotation_deg": 4.410601850383514,
+      "positive_tangent": true,
+      "screen_5deg_pass": true,
+      "screen_2deg_pass": true
+    },
+    "verified_metrics": {
+      "mass_kg": 9.574330197563038,
+      "max_section_twist_deg": 1.7205507677224483,
+      "max_main_vertical_displacement_m": 0.09500663797381992,
+      "tip_rise_m": 0.09500663797381992,
+      "max_wire_stress_MPa": 169.04791588753508,
+      "max_wire_tension_N": 531.0796906569454,
+      "max_spine_displacement_m": 0.10244377538173789,
+      "ideal_global_multiplier": 2.439349396731034,
+      "maximum_nodal_rotation_deg": 4.293036263131773,
+      "positive_tangent": true,
+      "screen_5deg_pass": true,
+      "screen_2deg_pass": true
+    }
+  },
+  {
+    "evaluation": 2305,
+    "design": {
+      "guys": [
+        {
+          "spine": "front",
+          "station_m": 3.5,
+          "diameter_mm": 2.25
+        },
+        {
+          "spine": "front",
+          "station_m": 7.75,
+          "diameter_mm": 2.0
+        },
+        {
+          "spine": "rear",
+          "station_m": 4.0,
+          "diameter_mm": 1.5
+        },
+        {
+          "spine": "rear",
+          "station_m": 8.0,
+          "diameter_mm": 2.0
+        }
+      ]
+    },
+    "coarse_metrics": {
+      "mass_kg": 9.638183028961283,
+      "max_section_twist_deg": 1.603443260607923,
+      "max_main_vertical_displacement_m": 0.08530940986412026,
+      "tip_rise_m": 0.05232613357133305,
+      "max_wire_stress_MPa": 158.23799501902118,
+      "max_wire_tension_N": 497.1193226705352,
+      "max_spine_displacement_m": 0.09300447602441075,
+      "ideal_global_multiplier": 2.3073095089914872,
+      "maximum_nodal_rotation_deg": 3.559052091523758,
+      "positive_tangent": true,
+      "screen_5deg_pass": true,
+      "screen_2deg_pass": true
+    },
+    "verified_metrics": {
+      "mass_kg": 9.63818131420581,
+      "max_section_twist_deg": 1.6122355460764564,
+      "max_main_vertical_displacement_m": 0.0853416840919711,
+      "tip_rise_m": 0.052936544006036555,
+      "max_wire_stress_MPa": 158.3568298725082,
+      "max_wire_tension_N": 497.4926533732404,
+      "max_spine_displacement_m": 0.09303930147900447,
+      "ideal_global_multiplier": 2.3034931528943847,
+      "maximum_nodal_rotation_deg": 3.459267241332134,
+      "positive_tangent": true,
+      "screen_5deg_pass": true,
+      "screen_2deg_pass": true
+    }
+  },
+  {
+    "evaluation": 1555,
+    "design": {
+      "guys": [
+        {
+          "spine": "front",
+          "station_m": 3.5,
+          "diameter_mm": 2.0
+        },
+        {
+          "spine": "front",
+          "station_m": 7.75,
+          "diameter_mm": 1.75
+        },
+        {
+          "spine": "rear",
+          "station_m": 4.0,
+          "diameter_mm": 1.25
+        },
+        {
+          "spine": "rear",
+          "station_m": 8.0,
+          "diameter_mm": 2.0
+        }
+      ]
+    },
+    "coarse_metrics": {
+      "mass_kg": 9.460801680568192,
+      "max_section_twist_deg": 2.053736457576835,
+      "max_main_vertical_displacement_m": 0.09289605756408746,
+      "tip_rise_m": 0.059808621716008446,
+      "max_wire_stress_MPa": 196.45298669199877,
+      "max_wire_tension_N": 474.08510283218976,
+      "max_spine_displacement_m": 0.098328090460772,
+      "ideal_global_multiplier": 2.287402189274548,
+      "maximum_nodal_rotation_deg": 3.500458880711096,
+      "positive_tangent": true,
+      "screen_5deg_pass": true,
+      "screen_2deg_pass": false
+    },
+    "verified_metrics": {
+      "mass_kg": 9.460799965812718,
+      "max_section_twist_deg": 2.070757150195421,
+      "max_main_vertical_displacement_m": 0.09293592013070877,
+      "tip_rise_m": 0.06042426826442689,
+      "max_wire_stress_MPa": 196.60290662584535,
+      "max_wire_tension_N": 474.17125981942917,
+      "max_spine_displacement_m": 0.09836674113181682,
+      "ideal_global_multiplier": 2.2836928917916524,
+      "maximum_nodal_rotation_deg": 3.543893565446902,
+      "positive_tangent": true,
+      "screen_5deg_pass": true,
+      "screen_2deg_pass": false
+    }
+  },
+  {
+    "evaluation": 1201,
+    "design": {
+      "guys": [
+        {
+          "spine": "front",
+          "station_m": 3.5,
+          "diameter_mm": 2.5
+        },
+        {
+          "spine": "front",
+          "station_m": 7.75,
+          "diameter_mm": 1.75
+        },
+        {
+          "spine": "rear",
+          "station_m": 4.0,
+          "diameter_mm": 1.25
+        },
+        {
+          "spine": "rear",
+          "station_m": 8.0,
+          "diameter_mm": 1.75
+        }
+      ]
+    },
+    "coarse_metrics": {
+      "mass_kg": 9.472339204596706,
+      "max_section_twist_deg": 1.7657040545565839,
+      "max_main_vertical_displacement_m": 0.09076673896813456,
+      "tip_rise_m": 0.06424196656340066,
+      "max_wire_stress_MPa": 199.4745909007398,
+      "max_wire_tension_N": 479.7926180973139,
+      "max_spine_displacement_m": 0.09898525171733728,
+      "ideal_global_multiplier": 2.2727550112051498,
+      "maximum_nodal_rotation_deg": 3.4557469684288415,
+      "positive_tangent": true,
+      "screen_5deg_pass": true,
+      "screen_2deg_pass": true
+    },
+    "verified_metrics": {
+      "mass_kg": 9.472337489841232,
+      "max_section_twist_deg": 1.7688593007772293,
+      "max_main_vertical_displacement_m": 0.09080267746151013,
+      "tip_rise_m": 0.0648681319963878,
+      "max_wire_stress_MPa": 199.63468415745578,
+      "max_wire_tension_N": 480.17768750606734,
+      "max_spine_displacement_m": 0.09902309994707113,
+      "ideal_global_multiplier": 2.2691259709145144,
+      "maximum_nodal_rotation_deg": 3.5408181000697443,
+      "positive_tangent": true,
+      "screen_5deg_pass": true,
+      "screen_2deg_pass": true
+    }
+  },
+  {
+    "evaluation": 2237,
+    "design": {
+      "guys": [
+        {
+          "spine": "front",
+          "station_m": 3.5,
+          "diameter_mm": 2.0
+        },
+        {
+          "spine": "front",
+          "station_m": 7.5,
+          "diameter_mm": 2.0
+        },
+        {
+          "spine": "rear",
+          "station_m": 4.0,
+          "diameter_mm": 1.5
+        },
+        {
+          "spine": "rear",
+          "station_m": 8.0,
+          "diameter_mm": 1.75
+        }
+      ]
+    },
+    "coarse_metrics": {
+      "mass_kg": 9.482086284933883,
+      "max_section_twist_deg": 1.8902435261497852,
+      "max_main_vertical_displacement_m": 0.09136652164936357,
+      "tip_rise_m": 0.09136652164936357,
+      "max_wire_stress_MPa": 167.7712297789897,
+      "max_wire_tension_N": 527.0688629573991,
+      "max_spine_displacement_m": 0.09954120905345051,
+      "ideal_global_multiplier": 2.435409693362603,
+      "maximum_nodal_rotation_deg": 4.546837053611286,
+      "positive_tangent": true,
+      "screen_5deg_pass": true,
+      "screen_2deg_pass": true
+    },
+    "verified_metrics": {
+      "mass_kg": 9.482084570490803,
+      "max_section_twist_deg": 1.8953545316940918,
+      "max_main_vertical_displacement_m": 0.09201816518462948,
+      "tip_rise_m": 0.09201816518462948,
+      "max_wire_stress_MPa": 167.9023521590814,
+      "max_wire_tension_N": 527.4807960634164,
+      "max_spine_displacement_m": 0.10031389507851292,
+      "ideal_global_multiplier": 2.4305247406808883,
+      "maximum_nodal_rotation_deg": 4.425004949907635,
+      "positive_tangent": true,
+      "screen_5deg_pass": true,
+      "screen_2deg_pass": true
+    }
+  }
+]

@@ -1,0 +1,140 @@
+{
+  "total_thickness_mm": 5,
+  "areal_density_kg_m2": 2.14,
+  "total_rib_blank_area_m2": 0.7016221094962992,
+  "old_rib_mass_kg": 1.0407394624195105,
+  "new_rib_mass_kg": 1.5014713143220804,
+  "added_mass_kg": 0.4607318519025698,
+  "alternating_updated_modeled_mass_kg": 9.19498568423457,
+  "crossed_updated_modeled_mass_kg": 9.456410809293013,
+  "nominal_assumptions": {
+    "face_thickness_each_mm": 0.5,
+    "core_thickness_mm": 4.0,
+    "face_E_GPa": 52.0,
+    "carbon_density_kg_m3": 1500.0,
+    "implied_core_density_kg_m3": 160.00000000000003,
+    "face_bending_stiffness_ratio_to_1mm_solid": 61.0
+  },
+  "core_density_skin_sensitivity": [
+    {
+      "assumed_core_density_kg_m3": 60.0,
+      "implied_face_thickness_each_mm": 0.638888888888889,
+      "face_only_bending_stiffness_ratio": 73.42884087791494
+    },
+    {
+      "assumed_core_density_kg_m3": 100.0,
+      "implied_face_thickness_each_mm": 0.5857142857142857,
+      "face_only_bending_stiffness_ratio": 68.88095626822158
+    },
+    {
+      "assumed_core_density_kg_m3": 160.0,
+      "implied_face_thickness_each_mm": 0.5,
+      "face_only_bending_stiffness_ratio": 61.000000000000014
+    },
+    {
+      "assumed_core_density_kg_m3": 200.0,
+      "implied_face_thickness_each_mm": 0.4384615384615385,
+      "face_only_bending_stiffness_ratio": 54.90866818388712
+    }
+  ],
+  "capacity_sensitivity": [
+    {
+      "pattern": "alternating",
+      "core_G_MPa": 1,
+      "worst_ratio": 10.172369495306999,
+      "governing_case": "alternating_reverse",
+      "governing_y_m": 1.0,
+      "demand_N": 16.580015735740186,
+      "critical_N": 168.6580463019535
+    },
+    {
+      "pattern": "alternating",
+      "core_G_MPa": 5,
+      "worst_ratio": 30.554412378548793,
+      "governing_case": "alternating_reverse",
+      "governing_y_m": 1.0,
+      "demand_N": 16.580015735740186,
+      "critical_N": 506.5926380326337
+    },
+    {
+      "pattern": "alternating",
+      "core_G_MPa": 10,
+      "worst_ratio": 40.76413139437966,
+      "governing_case": "alternating_reverse",
+      "governing_y_m": 1.0,
+      "demand_N": 16.580015735740186,
+      "critical_N": 675.8699399725953
+    },
+    {
+      "pattern": "alternating",
+      "core_G_MPa": 20,
+      "worst_ratio": 48.94090231009336,
+      "governing_case": "alternating_reverse",
+      "governing_y_m": 1.0,
+      "demand_N": 16.580015735740186,
+      "critical_N": 811.440930422671
+    },
+    {
+      "pattern": "alternating",
+      "core_G_MPa": 50,
+      "worst_ratio": 55.636944113041125,
+      "governing_case": "alternating_reverse",
+      "governing_y_m": 1.0,
+      "demand_N": 16.580015735740186,
+      "critical_N": 922.4614088827192
+    },
+    {
+      "pattern": "crossed",
+      "core_G_MPa": 1,
+      "worst_ratio": 15.335438403695976,
+      "governing_case": "crossed_reverse",
+      "governing_y_m": 1.0,
+      "demand_N": 10.997927927597129,
+      "critical_N": 168.6580463019535
+    },
+    {
+      "pattern": "crossed",
+      "core_G_MPa": 5,
+      "worst_ratio": 46.062552997955144,
+      "governing_case": "crossed_reverse",
+      "governing_y_m": 1.0,
+      "demand_N": 10.997927927597129,
+      "critical_N": 506.5926380326337
+    },
+    {
+      "pattern": "crossed",
+      "core_G_MPa": 10,
+      "worst_ratio": 61.45429797522432,
+      "governing_case": "crossed_reverse",
+      "governing_y_m": 1.0,
+      "demand_N": 10.997927927597129,
+      "critical_N": 675.8699399725953
+    },
+    {
+      "pattern": "crossed",
+      "core_G_MPa": 20,
+      "worst_ratio": 73.78125550236788,
+      "governing_case": "crossed_reverse",
+      "governing_y_m": 1.0,
+      "demand_N": 10.997927927597129,
+      "critical_N": 811.440930422671
+    },
+    {
+      "pattern": "crossed",
+      "core_G_MPa": 50,
+      "worst_ratio": 83.87592780709032,
+      "governing_case": "crossed_reverse",
+      "governing_y_m": 1.0,
+      "demand_N": 10.997927927597129,
+      "critical_N": 922.4614088827192
+    }
+  ],
+  "limitations": [
+    "Only total thickness and areal mass are supplied; skins, foam and adhesive properties remain unknown.",
+    "Existing planar rib compression is reused. The nominal 0.5 mm skins retain the same 1 mm total carbon thickness and assumed axial stiffness as the old rib ties.",
+    "Core shear correction is a simplified pin-ended strip estimate; no strength reduction factors or imperfections are applied.",
+    "Core crushing/shear strength, face wrinkling/compression, delamination, cut edges, tube fittings and local load introduction are unchecked.",
+    "Connect both skins through structural inserts/potting/edge closeouts at load introductions; bonding only to exposed foam is not credited.",
+    "Added mass does not feed back into the existing vertical wire-force or 3D torsional solution. No rib holes or cutouts removed from mass."
+  ]
+}

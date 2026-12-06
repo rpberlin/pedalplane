@@ -1,0 +1,30 @@
+{
+  "phase": "completed",
+  "command": [
+    "/usr/local/bin/python3",
+    "-u",
+    "/Users/ryanblanchard/myApplications/pedalplane/src/optimize_wing.py",
+    "--wing-definition",
+    "/Users/ryanblanchard/myApplications/pedalplane/results/wing_optimizer/main_250W/wing.json",
+    "--add-profiles",
+    ".15",
+    ".45",
+    "--power",
+    "250",
+    "--duration-minutes",
+    "30",
+    "--seed",
+    "7",
+    "--output",
+    "/Users/ryanblanchard/myApplications/pedalplane/results/wing_optimizer/main_250W_7profiles_30min"
+  ],
+  "cwd": "/Users/ryanblanchard/myApplications/pedalplane",
+  "search_seconds": 1800,
+  "created_utc": "2026-11-30T22:08:56.127206+00:00",
+  "note": "Thirty minutes of search, followed by fine-grid verification and export.",
+  "supervisor_pid": 88465,
+  "started_utc": "2026-11-30T22:08:56.150100+00:00",
+  "solver_pid": 88466,
+  "exit_code": 0,
+  "finished_utc": "2026-11-30T22:39:22.782223+00:00"
+}

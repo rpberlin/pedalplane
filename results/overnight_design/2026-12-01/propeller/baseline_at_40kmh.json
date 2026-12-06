@@ -1,0 +1,4 @@
+{
+  "error": "Radial operating point leaves the approved Re/CL fit envelope.",
+  "note": "Unmodified prior three-profile geometry at the new speed; rejected rather than extrapolated."
+}

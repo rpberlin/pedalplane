@@ -1,0 +1,24 @@
+[
+  {
+    "airspeed_m_s": 8.0,
+    "rpm": 112.82250260024105,
+    "rho_kg_m3": 1.225,
+    "qprop_thrust_N": 28.2,
+    "reconstructed_thrust_N": 28.195679218850792,
+    "relative_reconstruction_error": 0.0001532191896882064,
+    "radial_cell_width_m": 0.039939999999999996,
+    "n_blades": 2,
+    "note": "Reconstructed from rounded QPROP radial output; all blades included."
+  },
+  {
+    "airspeed_m_s": 0.0,
+    "rpm": 179.4980567827879,
+    "rho_kg_m3": 1.225,
+    "qprop_thrust_N": 86.87,
+    "reconstructed_thrust_N": 86.8733568161055,
+    "relative_reconstruction_error": 3.8641833837854624e-05,
+    "radial_cell_width_m": 0.039939999999999996,
+    "n_blades": 2,
+    "note": "Reconstructed from rounded QPROP radial output; all blades included."
+  }
+]

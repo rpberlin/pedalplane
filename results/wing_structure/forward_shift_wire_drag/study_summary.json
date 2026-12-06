@@ -1,0 +1,569 @@
+{
+  "wing_cases": [
+    {
+      "case": "original",
+      "cruise": {
+        "speed_m_s": 10.072436137101153,
+        "aircraft_incidence_deg": -1.0897384388557185,
+        "drag_power_W": 184.86331164599432,
+        "lift_N": 924.8483270699626,
+        "rho_kg_m3": 1.22,
+        "mu_Pa_s": 1.81e-05,
+        "wing_drag_power_W": 184.86331164599432,
+        "wire_drag_power_W": 65.1366883632626,
+        "total_drag_power_W": 250.00000000925692,
+        "power_budget_W": 250.0
+      },
+      "aero_refined": {
+        "alpha_deg": -1.0897384388557185,
+        "speed_m_s": 10.072436137101153,
+        "rho_kg_m3": 1.22,
+        "mu_Pa_s": 1.81e-05,
+        "span_m": 20.0,
+        "area_m2": 14.607186749623047,
+        "aspect_ratio": 27.383780796142858,
+        "lift_N": 924.8377019515809,
+        "profile_drag_N": 7.32011832295351,
+        "induced_drag_N": 11.031760239240898,
+        "total_drag_N": 18.351878562194408,
+        "section_moment_Nm": -100.75991594214585,
+        "CL": 1.0230575488518991,
+        "CDi": 0.01220335802277934,
+        "span_efficiency": 0.9969594477369549,
+        "planar_fourier_induced_drag_N": 11.036327833855431,
+        "offsets_included": true,
+        "offset_core_fraction": 0.05,
+        "offset_induced_drag_correction_N": -0.004567594614533377,
+        "nonlinear_residual": 3.3306690738754696e-16,
+        "n_modes": 96,
+        "lift_integration_error_N": 1.3124564475219813e-06,
+        "induced_drag_integration_error_N": null,
+        "effective_alpha_range_deg": [
+          -2.714670379564799,
+          4.024555095466184
+        ],
+        "negative_lift_slope_points": 0,
+        "max_dense_cl_residual": 0.016751187359494043,
+        "dense_cl_residual_rms": 0.00023954033060548616,
+        "warnings": [],
+        "note": "Symmetric Fourier lifting-line with small-offset 3D horseshoe correction; CM is about each local quarter-chord, not an aircraft trim moment."
+      },
+      "independent_total_power_W": 249.98492155468242,
+      "wire_drag_N": 6.4668364092393125,
+      "wire_drag_power_W": 65.13679674114351,
+      "wing_drag_power_W": 184.86331164599432,
+      "wire_coefficients": {
+        "Cd": 1.2,
+        "St": 0.2
+      },
+      "wire_coefficient_sensitivity": [
+        {
+          "Cd": 1.0,
+          "speed_m_s": 10.230208610213792,
+          "lift_N": 954.192819131917,
+          "wire_drag_N": 5.559177786240027,
+          "wire_drag_power_W": 56.87154845450197
+        },
+        {
+          "Cd": 1.3,
+          "speed_m_s": 9.99719581052101,
+          "lift_N": 911.0155581570061,
+          "wire_drag_N": 6.9014656876322,
+          "wire_drag_power_W": 68.99530385885113
+        }
+      ],
+      "wire_modes": [
+        {
+          "spine": "front",
+          "station_m": 3.5,
+          "diameter_mm": 2.0,
+          "loaded_length_m": 3.809604624308055,
+          "tension_N": 283.4895598107699,
+          "stress_MPa": 90.2375295176591,
+          "Re_crossflow": 1357.8308429994727,
+          "drag_each_N": 0.5658348773175506,
+          "linear_mass_loaded_kg_m": 0.024650380383542465,
+          "fundamental_string_Hz": 14.074948719751111,
+          "fundamental_with_bending_Hz": 14.077600262675489,
+          "boundary_assumption": "Pinned endpoints, uniform mean tension, nominal solid-steel-wire EI; flexible wing-anchor coupling and damping omitted.",
+          "Strouhal": 0.2,
+          "shedding_Hz": 1007.2433712414121,
+          "shedding_band_Hz": [
+            906.5190341172708,
+            1107.9677083655533
+          ],
+          "shedding_to_fundamental_ratio": 71.54936583275185,
+          "nearest_pinned_beam_mode": 51,
+          "nearest_mode_Hz": 1010.0869353388966,
+          "nearest_mode_detuning_percent": 0.282311522584644
+        },
+        {
+          "spine": "front",
+          "station_m": 7.5,
+          "diameter_mm": 2.0,
+          "loaded_length_m": 7.6538902966731435,
+          "tension_N": 440.40259751929807,
+          "stress_MPa": 140.18450069141355,
+          "Re_crossflow": 1357.830114996108,
+          "drag_each_N": 1.1368190503105875,
+          "linear_mass_loaded_kg_m": 0.024644228636248388,
+          "fundamental_string_Hz": 8.73283173883911,
+          "fundamental_with_bending_Hz": 8.733094114688118,
+          "boundary_assumption": "Pinned endpoints, uniform mean tension, nominal solid-steel-wire EI; flexible wing-anchor coupling and damping omitted.",
+          "Strouhal": 0.2,
+          "shedding_Hz": 1007.2428312061292,
+          "shedding_band_Hz": [
+            906.5185480855164,
+            1107.9671143267421
+          ],
+          "shedding_to_fundamental_ratio": 115.33630783985895,
+          "nearest_pinned_beam_mode": 93,
+          "nearest_mode_Hz": 1001.1983609192465,
+          "nearest_mode_detuning_percent": -0.6001006013261589
+        },
+        {
+          "spine": "rear",
+          "station_m": 4.0,
+          "diameter_mm": 1.5,
+          "loaded_length_m": 4.276503228632676,
+          "tension_N": 224.70581793163336,
+          "stress_MPa": 127.15748147671789,
+          "Re_crossflow": 1016.6510679887635,
+          "drag_each_N": 0.47397435138366634,
+          "linear_mass_loaded_kg_m": 0.013863280961547058,
+          "fundamental_string_Hz": 14.885223026610529,
+          "fundamental_with_bending_Hz": 14.88611137872772,
+          "boundary_assumption": "Pinned endpoints, uniform mean tension, nominal solid-steel-wire EI; flexible wing-anchor coupling and damping omitted.",
+          "Strouhal": 0.2,
+          "shedding_Hz": 1340.7201698066756,
+          "shedding_band_Hz": [
+            1206.6481528260078,
+            1474.792186787343
+          ],
+          "shedding_to_fundamental_ratio": 90.06517119860914,
+          "nearest_pinned_beam_mode": 71,
+          "nearest_mode_Hz": 1337.5377712643156,
+          "nearest_mode_detuning_percent": -0.237364859127831
+        },
+        {
+          "spine": "rear",
+          "station_m": 8.0,
+          "diameter_mm": 1.75,
+          "loaded_length_m": 8.144173928676688,
+          "tension_N": 226.1623718009248,
+          "stress_MPa": 94.0273878556846,
+          "Re_crossflow": 1187.4854861740791,
+          "drag_each_N": 1.056789925607852,
+          "linear_mass_loaded_kg_m": 0.018872590020218422,
+          "fundamental_string_Hz": 6.720744519691355,
+          "fundamental_with_bending_Hz": 6.720948091773238,
+          "boundary_assumption": "Pinned endpoints, uniform mean tension, nominal solid-steel-wire EI; flexible wing-anchor coupling and damping omitted.",
+          "Strouhal": 0.2,
+          "shedding_Hz": 1150.5379618468162,
+          "shedding_band_Hz": [
+            1035.4841656621345,
+            1265.5917580314976
+          ],
+          "shedding_to_fundamental_ratio": 171.18685431526092,
+          "nearest_pinned_beam_mode": 123,
+          "nearest_mode_Hz": 1144.407075564784,
+          "nearest_mode_detuning_percent": -0.5328712728601359
+        }
+      ],
+      "section_tip_torque_stiffness_Nm_per_deg": 0.13642235180246914,
+      "metrics": {
+        "mass_kg": 9.667331210062295,
+        "max_section_twist_deg": 2.3972889316455177,
+        "max_main_vertical_displacement_m": 0.09844361157191589,
+        "tip_rise_m": 0.09844361157191589,
+        "max_wire_stress_MPa": 140.18450069141355,
+        "max_wire_tension_N": 440.40259751929807,
+        "max_spine_displacement_m": 0.1086037200044382,
+        "ideal_global_multiplier": 2.5278434721587026,
+        "maximum_nodal_rotation_deg": 4.786962801387859,
+        "positive_tangent": true,
+        "screen_5deg_pass": true,
+        "screen_2deg_pass": false
+      },
+      "aerodynamic_pitching_moment_about_front_Nm": -93.04039969336661
+    },
+    {
+      "case": "forward_shifted",
+      "cruise": {
+        "speed_m_s": 10.062593522988617,
+        "aircraft_incidence_deg": -1.0897384388557185,
+        "drag_power_W": 185.06086869428947,
+        "lift_N": 922.3985226256024,
+        "rho_kg_m3": 1.22,
+        "mu_Pa_s": 1.81e-05,
+        "wing_drag_power_W": 185.06086869428947,
+        "wire_drag_power_W": 64.93913134182631,
+        "total_drag_power_W": 250.00000003611578,
+        "power_budget_W": 250.0
+      },
+      "aero_refined": {
+        "alpha_deg": -1.0897384388557185,
+        "speed_m_s": 10.062593522988617,
+        "rho_kg_m3": 1.22,
+        "mu_Pa_s": 1.81e-05,
+        "span_m": 20.0,
+        "area_m2": 14.607186749623047,
+        "aspect_ratio": 27.383780796142858,
+        "lift_N": 922.3754884519569,
+        "profile_drag_N": 7.308566105260604,
+        "induced_drag_N": 11.08127760018061,
+        "total_drag_N": 18.389843705441212,
+        "section_moment_Nm": -100.56382107583963,
+        "CL": 1.0223308753789049,
+        "CDi": 0.012282126282781596,
+        "span_efficiency": 0.9891590150253563,
+        "planar_fourier_induced_drag_N": 10.998130593842289,
+        "offsets_included": true,
+        "offset_core_fraction": 0.05,
+        "offset_induced_drag_correction_N": 0.0831470063383204,
+        "nonlinear_residual": 6.661338147750939e-16,
+        "n_modes": 96,
+        "lift_integration_error_N": 1.2950731616001576e-06,
+        "induced_drag_integration_error_N": null,
+        "effective_alpha_range_deg": [
+          -2.722606491417115,
+          4.0232061705575966
+        ],
+        "negative_lift_slope_points": 0,
+        "max_dense_cl_residual": 0.016025827474643844,
+        "dense_cl_residual_rms": 0.00032592382504820525,
+        "warnings": [],
+        "note": "Symmetric Fourier lifting-line with small-offset 3D horseshoe correction; CM is about each local quarter-chord, not an aircraft trim moment."
+      },
+      "independent_total_power_W": 249.98877112627966,
+      "wire_drag_N": 6.453529979003546,
+      "wire_drag_power_W": 64.93924896713395,
+      "wing_drag_power_W": 185.06086869428947,
+      "wire_coefficients": {
+        "Cd": 1.2,
+        "St": 0.2
+      },
+      "wire_coefficient_sensitivity": [
+        {
+          "Cd": 1.0,
+          "speed_m_s": 10.219698162397247,
+          "lift_N": 951.5688640907626,
+          "wire_drag_N": 5.5471813545511175,
+          "wire_drag_power_W": 56.690519095590325
+        },
+        {
+          "Cd": 1.3,
+          "speed_m_s": 9.987659412805815,
+          "lift_N": 908.6451744442275,
+          "wire_drag_N": 6.887585876879955,
+          "wire_drag_power_W": 68.79086191472848
+        }
+      ],
+      "wire_modes": [
+        {
+          "spine": "front",
+          "station_m": 3.5,
+          "diameter_mm": 2.0,
+          "loaded_length_m": 3.8092589475941816,
+          "tension_N": 226.45133612813746,
+          "stress_MPa": 72.08169902911477,
+          "Re_crossflow": 1356.5034967482904,
+          "drag_each_N": 0.5646777059618397,
+          "linear_mass_loaded_kg_m": 0.024652617317970905,
+          "fundamental_string_Hz": 12.580138852463435,
+          "fundamental_with_bending_Hz": 12.583106196929286,
+          "boundary_assumption": "Pinned endpoints, uniform mean tension, nominal solid-steel-wire EI; flexible wing-anchor coupling and damping omitted.",
+          "Strouhal": 0.2,
+          "shedding_Hz": 1006.2587414403301,
+          "shedding_band_Hz": [
+            905.632867296297,
+            1106.8846155843632
+          ],
+          "shedding_to_fundamental_ratio": 79.96902558812482,
+          "nearest_pinned_beam_mode": 53,
+          "nearest_mode_Hz": 1016.7195296923841,
+          "nearest_mode_detuning_percent": 1.0395724102809423
+        },
+        {
+          "spine": "front",
+          "station_m": 7.5,
+          "diameter_mm": 2.0,
+          "loaded_length_m": 7.653138849317699,
+          "tension_N": 378.6719978715171,
+          "stress_MPa": 120.53504054347123,
+          "Re_crossflow": 1356.502629498778,
+          "drag_each_N": 1.1344853840689644,
+          "linear_mass_loaded_kg_m": 0.02464664840685497,
+          "fundamental_string_Hz": 8.098098822496198,
+          "fundamental_with_bending_Hz": 8.09838184615007,
+          "boundary_assumption": "Pinned endpoints, uniform mean tension, nominal solid-steel-wire EI; flexible wing-anchor coupling and damping omitted.",
+          "Strouhal": 0.2,
+          "shedding_Hz": 1006.2580981117985,
+          "shedding_band_Hz": [
+            905.6322883006187,
+            1106.8839079229783
+          ],
+          "shedding_to_fundamental_ratio": 124.25421735209589,
+          "nearest_pinned_beam_mode": 97,
+          "nearest_mode_Hz": 1011.3613701395111,
+          "nearest_mode_detuning_percent": 0.5071533871169542
+        },
+        {
+          "spine": "rear",
+          "station_m": 4.0,
+          "diameter_mm": 1.5,
+          "loaded_length_m": 4.278189164681234,
+          "tension_N": 289.8438865068157,
+          "stress_MPa": 164.01808804453697,
+          "Re_crossflow": 1015.4622937351222,
+          "drag_each_N": 0.4729620061319974,
+          "linear_mass_loaded_kg_m": 0.013860728010471515,
+          "fundamental_string_Hz": 16.900481283829222,
+          "fundamental_with_bending_Hz": 16.901262623009107,
+          "boundary_assumption": "Pinned endpoints, uniform mean tension, nominal solid-steel-wire EI; flexible wing-anchor coupling and damping omitted.",
+          "Strouhal": 0.2,
+          "shedding_Hz": 1339.1524602262814,
+          "shedding_band_Hz": [
+            1205.2372142036531,
+            1473.0677062489094
+          ],
+          "shedding_to_fundamental_ratio": 79.23387087087688,
+          "nearest_pinned_beam_mode": 67,
+          "nearest_mode_Hz": 1346.989254955815,
+          "nearest_mode_detuning_percent": 0.5852055656313748
+        },
+        {
+          "spine": "rear",
+          "station_m": 8.0,
+          "diameter_mm": 1.75,
+          "loaded_length_m": 8.145430966606563,
+          "tension_N": 272.58299975221496,
+          "stress_MPa": 113.32684228801799,
+          "Re_crossflow": 1186.2319407696336,
+          "drag_each_N": 1.0546398933389716,
+          "linear_mass_loaded_kg_m": 0.018870769898106304,
+          "fundamental_string_Hz": 7.3775219576791775,
+          "fundamental_with_bending_Hz": 7.377707310838424,
+          "boundary_assumption": "Pinned endpoints, uniform mean tension, nominal solid-steel-wire EI; flexible wing-anchor coupling and damping omitted.",
+          "Strouhal": 0.2,
+          "shedding_Hz": 1149.3234193606083,
+          "shedding_band_Hz": [
+            1034.3910774245476,
+            1264.2557612966696
+          ],
+          "shedding_to_fundamental_ratio": 155.7832766924981,
+          "nearest_pinned_beam_mode": 119,
+          "nearest_mode_Hz": 1148.563629810258,
+          "nearest_mode_detuning_percent": -0.06610754967241173
+        }
+      ],
+      "section_tip_torque_stiffness_Nm_per_deg": 0.13747863576242025,
+      "metrics": {
+        "mass_kg": 9.668310043666033,
+        "max_section_twist_deg": 5.625781216912501,
+        "max_main_vertical_displacement_m": 0.08505059746431798,
+        "tip_rise_m": 0.08505059746431798,
+        "max_wire_stress_MPa": 164.01808804453697,
+        "max_wire_tension_N": 378.6719978715171,
+        "max_spine_displacement_m": 0.11598782411990585,
+        "ideal_global_multiplier": 2.1583686035465472,
+        "maximum_nodal_rotation_deg": 7.885936065956544,
+        "positive_tangent": true,
+        "screen_5deg_pass": false,
+        "screen_2deg_pass": false
+      },
+      "aerodynamic_pitching_moment_about_front_Nm": -132.13775999846786
+    }
+  ],
+  "same_load_stiffness": [
+    {
+      "case": "original",
+      "section_tip_torque_stiffness_Nm_per_deg": 0.13607510469024534,
+      "main_tip_torque_stiffness_Nm_per_deg": 0.13522052687057717,
+      "vertical_tip_stiffness_N_per_mm": 0.06146534394347447,
+      "aerodynamic_pitching_moment_about_front_Nm": -115.26947525394522,
+      "metrics": {
+        "mass_kg": 9.667331210062295,
+        "max_section_twist_deg": 3.2371932754196395,
+        "max_main_vertical_displacement_m": 0.11802333698692732,
+        "tip_rise_m": 0.11802333698692732,
+        "max_wire_stress_MPa": 181.57925409823542,
+        "max_wire_tension_N": 570.4480507193307,
+        "max_spine_displacement_m": 0.13216085329672095,
+        "ideal_global_multiplier": 2.063918155505709,
+        "maximum_nodal_rotation_deg": 6.065080111709415,
+        "positive_tangent": true,
+        "screen_5deg_pass": true,
+        "screen_2deg_pass": false
+      }
+    },
+    {
+      "case": "forward_shifted",
+      "section_tip_torque_stiffness_Nm_per_deg": 0.13616993927688995,
+      "main_tip_torque_stiffness_Nm_per_deg": 0.13726609213499225,
+      "vertical_tip_stiffness_N_per_mm": 0.06085693299695784,
+      "aerodynamic_pitching_moment_about_front_Nm": -164.08946150424993,
+      "metrics": {
+        "mass_kg": 9.668310043666033,
+        "max_section_twist_deg": 7.464781195524758,
+        "max_main_vertical_displacement_m": 0.10248845824688645,
+        "tip_rise_m": 0.10248845824688645,
+        "max_wire_stress_MPa": 209.83303861900936,
+        "max_wire_tension_N": 498.0772664719283,
+        "max_spine_displacement_m": 0.14523506585681328,
+        "ideal_global_multiplier": 1.7476634210540396,
+        "maximum_nodal_rotation_deg": 10.218565538553149,
+        "positive_tangent": true,
+        "screen_5deg_pass": false,
+        "screen_2deg_pass": false
+      }
+    }
+  ],
+  "effective_section_torque_stiffness_change_percent": 0.06969282651700937,
+  "propeller": {
+    "design": "/Users/ryanblanchard/myApplications/pedalplane/results/propeller_optimizer/smooth_40kmh/design.json",
+    "verification": {
+      "previous_thrust_N": 20.86,
+      "new_thrust_N": 20.81,
+      "method": "Smoothed original seed then bounded multistart mixed airfoil search using cubic chord and quartic pitch laws; not a global optimum guarantee.",
+      "verified_finalists": 5,
+      "settings": {
+        "diameter_m": 3.0,
+        "hub_diameter_m": 1.0,
+        "power_W": 250.0,
+        "velocity_m_s": 11.11111111111111,
+        "n_profiles": 9,
+        "n_blades": 2,
+        "chord_bounds_m": [
+          0.1,
+          0.5
+        ],
+        "twist_bounds_deg": [
+          0.0,
+          80.0
+        ],
+        "rpm_bounds": [
+          60.0,
+          800.0
+        ],
+        "max_evaluations": 3000,
+        "seed": 1,
+        "power_rtol": 0.002,
+        "max_mach": 0.3
+      },
+      "refined_structure": {
+        "tube": {
+          "od_m": 0.022,
+          "id_m": 0.02,
+          "length_m": 3.0,
+          "source_url": "https://www.carbonwebshop.de/carbon-rohre/industrial-performance-rundrohre/industrial-performance-rundrohr-22x20x3000mm/",
+          "availability": "add_to_cart"
+        },
+        "axis_fraction": 0.3,
+        "rib_spacing_m": 0.2,
+        "covering_kg_m2": 0.05,
+        "fits": true,
+        "available_diameter_m": 0.022693018153577108,
+        "fit_margin_mm": 0.6930181535771095,
+        "modeled_mass_kg": 0.40578269757898683,
+        "tube_mass_kg": 0.2968805057642352,
+        "ribs_mass_kg": 0.06370768658067506,
+        "covering_mass_kg": 0.04519450523407657,
+        "ribs_per_blade": 6,
+        "max_deflection_m": 0.04941689025478605,
+        "max_twist_deg": 1.0065316227760048,
+        "peak_axial_plus_bending_stress_MPa": 47.73117772515242,
+        "peak_torsional_shear_MPa": 0.6241813943135986,
+        "root_centrifugal_N": 26.31817284066225,
+        "tip_axial_extension_m": 7.889916726180405e-06,
+        "stiffness_screen_pass": true,
+        "provisional_stress_screen_pass": true,
+        "n_elements": 240,
+        "G_GPa": 3.5
+      },
+      "polynomial_chord_controls_m": [
+        0.19767525600162172,
+        0.2643018725578743,
+        0.231184888539983,
+        0.19441383356783204
+      ],
+      "polynomial_pitch_controls_deg": [
+        62.28573281747921,
+        52.33393629738409,
+        38.39962449916261,
+        38.844177534937025,
+        29.457672208295822
+      ]
+    },
+    "thrust_N": 20.81,
+    "rpm": 120.4502595001135,
+    "shaft_power_W": 249.99999967681595,
+    "profiles": [
+      {
+        "radius_m": 0.5,
+        "chord_m": 0.19767525600162172,
+        "twist_deg": 62.28573281747921,
+        "airfoil": "dae41.dat",
+        "fit_reference_re": 200000.0
+      },
+      {
+        "radius_m": 0.6248125,
+        "chord_m": 0.21817243079584225,
+        "twist_deg": 57.069528647636446,
+        "airfoil": "dae41.dat",
+        "fit_reference_re": 200000.0
+      },
+      {
+        "radius_m": 0.749625,
+        "chord_m": 0.23044469221146985,
+        "twist_deg": 51.821785171545386,
+        "airfoil": "dae41.dat",
+        "fit_reference_re": 200000.0
+      },
+      {
+        "radius_m": 0.8744375,
+        "chord_m": 0.2356180894237375,
+        "twist_deg": 47.02903023647659,
+        "airfoil": "dae41.dat",
+        "fit_reference_re": 200000.0
+      },
+      {
+        "radius_m": 0.99925,
+        "chord_m": 0.23481867160787823,
+        "twist_deg": 42.92835045937719,
+        "airfoil": "dae41.dat",
+        "fit_reference_re": 200000.0
+      },
+      {
+        "radius_m": 1.1240625,
+        "chord_m": 0.229172487939125,
+        "twist_deg": 39.507391226870894,
+        "airfoil": "dae41.dat",
+        "fit_reference_re": 400000.0
+      },
+      {
+        "radius_m": 1.248875,
+        "chord_m": 0.21980558759271088,
+        "twist_deg": 36.504356695257925,
+        "airfoil": "dae41.dat",
+        "fit_reference_re": 400000.0
+      },
+      {
+        "radius_m": 1.3736875,
+        "chord_m": 0.2078440197438689,
+        "twist_deg": 33.408009790515116,
+        "airfoil": "dae41.dat",
+        "fit_reference_re": 400000.0
+      },
+      {
+        "radius_m": 1.4985,
+        "chord_m": 0.19441383356783204,
+        "twist_deg": 29.457672208295822,
+        "airfoil": "dae41.dat",
+        "fit_reference_re": 400000.0
+      }
+    ]
+  },
+  "recommendation": "Retain the unshifted front spine with the current structure and guys: forward move provides no material effective torsional stiffness improvement and increases nose-down aerodynamic moment and twist.",
+  "limits": "One-way structural, rigid-geometry aerodynamic and pinned solid-wire vibration estimates. Not an aeroelastic, flutter or VIV clearance. Wing uses useful aerodynamic drag power; propeller uses shaft power."
+}

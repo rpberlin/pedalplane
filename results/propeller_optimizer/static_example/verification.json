@@ -1,0 +1,8 @@
+{
+  "thrust_N": 86.87,
+  "rpm": 179.4980567827879,
+  "shaft_power_W": 250.00000092495281,
+  "relative_power_error": 3.699811259139096e-09,
+  "convergence_warning": false,
+  "note": "Independent replay of saved best.prop at the reported RPM."
+}

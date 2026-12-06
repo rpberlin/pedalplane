@@ -1,0 +1,195 @@
+{
+  "status": "rejected",
+  "error": "QPROP fit rejected: Re-independent CL model deviates by >0.1 in the lift interval at some Reynolds numbers. CD relative RMSE exceeds 10%; a single QPROP polar may be inadequate. Drag fit reached parameter bounds; fitted parameters may be poorly identified.",
+  "candidate_parameters": {
+    "CD0": 0.04114070987409594,
+    "CLCD0": 0.45166741515392056,
+    "Cd2u": 0.03364079323923696,
+    "Cd2l": 0.4700969189086987,
+    "Re_exp": -1.249623592296933,
+    "Re_ref": 100000.0,
+    "CL0": 0.4991977809069189,
+    "CL_a": 5.100856980998387,
+    "Cl_min": 0.3681162004470356,
+    "Cl_max": 1.1576963917621108
+  },
+  "diagnostics": {
+    "fit_alpha_range": [
+      -1.0,
+      8.0
+    ],
+    "lift_alpha_range": [
+      0.0,
+      6.0
+    ],
+    "total_points": 75,
+    "failed_points": 11,
+    "used_points": 49,
+    "lift_points": 12,
+    "branch_points": {
+      "lower": 2,
+      "upper": 15
+    },
+    "reynolds_numbers": [
+      80000.0,
+      100000.0,
+      120000.0
+    ],
+    "coverage": {
+      "80000.0": {
+        "used_angles": [
+          -0.5,
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0,
+          2.5,
+          3.0,
+          3.5,
+          4.0,
+          4.5,
+          5.0,
+          5.5,
+          6.0,
+          6.5,
+          7.0,
+          7.5,
+          8.0
+        ],
+        "failed_angles": [
+          -1.0
+        ],
+        "max_gap_deg": 0.5,
+        "actual_alpha_range": [
+          -0.5,
+          8.0
+        ]
+      },
+      "100000.0": {
+        "used_angles": [
+          -1.0,
+          -0.5,
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.5,
+          3.0,
+          3.5,
+          4.0,
+          4.5,
+          5.0,
+          5.5,
+          6.0,
+          6.5,
+          7.0,
+          7.5
+        ],
+        "failed_angles": [
+          2.0,
+          8.0
+        ],
+        "max_gap_deg": 1.0,
+        "actual_alpha_range": [
+          -1.0,
+          7.5
+        ]
+      },
+      "120000.0": {
+        "used_angles": [
+          -1.0,
+          0.0,
+          1.0,
+          1.5,
+          2.0,
+          2.5,
+          3.0,
+          4.0,
+          4.5,
+          5.0,
+          6.0,
+          7.0,
+          7.5,
+          8.0
+        ],
+        "failed_angles": [
+          -0.5,
+          0.5,
+          3.5,
+          5.5,
+          6.5
+        ],
+        "max_gap_deg": 1.0,
+        "actual_alpha_range": [
+          -1.0,
+          8.0
+        ]
+      }
+    },
+    "common_cl_range": [
+      0.4612015671213035,
+      1.064788226624794
+    ],
+    "lift_error": {
+      "rmse": 0.012910150684730953,
+      "max_abs": 0.02264249080614933
+    },
+    "lift_error_by_re": {
+      "80000.0": {
+        "rmse": 0.10433676585956965,
+        "max_abs": 0.13289923762753153
+      },
+      "100000.0": {
+        "rmse": 0.012910150684730953,
+        "max_abs": 0.02264249080614933
+      },
+      "120000.0": {
+        "rmse": 0.09180998075345814,
+        "max_abs": 0.1470680960401285
+      }
+    },
+    "cl_error_over_drag_interval": {
+      "rmse": 0.018063933117122087,
+      "max_abs": 0.042054831468123666
+    },
+    "drag_error": {
+      "rmse": 0.009731178297011799,
+      "max_abs": 0.049285204122518106
+    },
+    "drag_relative_rmse": 0.23715470935583158,
+    "warnings": [
+      "Re-independent CL model deviates by >0.1 in the lift interval at some Reynolds numbers.",
+      "CD relative RMSE exceeds 10%; a single QPROP polar may be inadequate.",
+      "Drag fit reached parameter bounds; fitted parameters may be poorly identified."
+    ],
+    "cl_limits": "conservative sampled fit-window bounds, not detected stall",
+    "moment_model": "CM retained in polar only; QPROP does not consume CM"
+  },
+  "airfoil": "dae21.dat",
+  "flexfoil_version": "1.1.4",
+  "Re_ref": 100000,
+  "Re_factors": [
+    0.8,
+    1,
+    1.2
+  ],
+  "fit_alpha_range": [
+    -1,
+    8
+  ],
+  "lift_alpha_range": [
+    0,
+    6
+  ],
+  "n_panels": 160,
+  "Ncrit": 9,
+  "Mach": 0,
+  "max_iter": 200,
+  "alpha_step_deg": 0.5,
+  "sampled_alpha_range": [
+    -2,
+    10
+  ],
+  "initialization": "independent cold starts"
+}

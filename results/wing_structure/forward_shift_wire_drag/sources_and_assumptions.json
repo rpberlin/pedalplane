@@ -1,0 +1,20 @@
+{
+  "sources": {
+    "cylinder_drag": "https://www.govinfo.gov/content/pkg/GOVPUB-TD3-PURL-gpo31579/pdf/GOVPUB-TD3-PURL-gpo31579.pdf",
+    "reynolds": "https://www.grc.nasa.gov/www/k-12/airplane/reynolds.html",
+    "cable_vibration": "https://www.fhwa.dot.gov/publications/research/infrastructure/bridge/05083/appendc.cfm",
+    "low_re_cylinder_experiments": "https://lucris.lub.lu.se/ws/portalfiles/portal/137949583/Norberg_Publikation_87_2.pdf",
+    "cable_mechanics": "https://www.fhwa.dot.gov/publications/research/infrastructure/bridge/05083/appendg.cfm"
+  },
+  "assumptions": [
+    "Isolated solid circular steel guys: Cd=1.2, sensitivity 1.0..1.3; St=0.20 with 0.18..0.22 band.",
+    "Crossflow independence model uses speed normal to the loaded guy and projects force into the flight direction.",
+    "All eight external guys contribute drag. Internal diagonals are enclosed by the covering and omitted from exposed drag.",
+    "Half the distributed guy aerodynamic resultant reacts at the wing attachment, half at the fixed anchor; direct attachment moment is zero.",
+    "Taut pinned-wire frequencies include nominal EI; wing-end compliance, sag, damping and unsteady aeroelastic lock-in are not solved.",
+    "Combined wing+guy drag power is 250W. Wing-only drag_power_W is kept separate in the structural load normalization.",
+    "Front shifts are local ODs at design profiles, interpolated continuously between them; aft straight axis is refitted with 2mm wall clearance.",
+    "Common-load tangent torque and vertical stiffness comparisons are separate from re-trimmed cruise deflections.",
+    "Lower anchor remains 1.5m below the current forward-spine root in both cases. St=0.20 is a first-order estimate; low-Re experiments are consistent with about 0.21 near Re=1000."
+  ]
+}

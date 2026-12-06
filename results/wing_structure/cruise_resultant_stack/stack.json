@@ -1,0 +1,22 @@
+{
+  "profile_count": 9,
+  "halfspan_stations_m": [
+    0.0,
+    1.25,
+    2.5,
+    3.75,
+    5.0,
+    6.25,
+    7.5,
+    8.75,
+    10.0
+  ],
+  "source_wing": "/Users/ryanblanchard/myApplications/pedalplane/results/wing_optimizer/span20m_250W_7profiles_30min/wing.json",
+  "source_loads": "/Users/ryanblanchard/myApplications/pedalplane/results/wing_optimizer/span20m_250W_7profiles_30min/spanwise.csv",
+  "max_moment_residual_Nm_per_m": 1.8041124150158794e-15,
+  "missing_intersections_y_m": [
+    10.0
+  ],
+  "tube_fit_failures_y_m": [],
+  "note": "Nine geometric samples of the existing seven-profile wing, not a new aerodynamic solve. Replaces offsets. Zero local aerodynamic torque only at this cruise point; does not remove bending, gravity torque or off-design moments. Tip fallback is not aligned."
+}

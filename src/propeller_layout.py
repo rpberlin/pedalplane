@@ -1,17 +1,44 @@
 from __future__ import annotations
 
 import math
+import os
 import re
 import shutil
 import subprocess
 import tempfile
 from dataclasses import dataclass, field
-from scipy.optimize import minimize 
+from scipy.optimize import minimize
 from pathlib import Path
 import numpy as np
 from typing import Dict, List, Mapping, Optional, Sequence, Tuple, Union, Any
 
-QPROP_EXE = "/Users/ryanblanchard/myApplications/Qprop/bin/qprop"
+# Resolve lazily so fitting and unit tests do not require a QPROP installation.
+QPROP_EXE = os.environ.get("QPROP_EXE")
+
+
+def resolve_qprop_executable(configured=None):
+    """Use explicit configuration, PATH, then an existing local macOS install."""
+    configured = configured or os.environ.get("QPROP_EXE")
+    if configured:
+        expanded = Path(os.path.expandvars(configured)).expanduser()
+        if expanded.is_file():
+            return str(expanded.resolve())
+        found = shutil.which(configured)
+        if found:
+            return str(Path(found).resolve())
+        raise FileNotFoundError(f"QPROP_EXE does not identify a file or PATH executable: {configured}")
+    found = shutil.which("qprop.exe") or shutil.which("qprop")
+    if found:
+        return str(Path(found).resolve())
+    local = Path.home() / "myApplications" / "Qprop" / "bin" / "qprop"
+    if local.is_file():
+        return str(local.resolve())
+    raise FileNotFoundError(
+        "QPROP not found. Install QPROP 1.22 and set QPROP_EXE to the absolute "
+        "path of qprop.exe (Windows) or qprop, or add its directory to PATH. "
+        "Official downloads: https://web.mit.edu/drela/Public/web/qprop/"
+    )
+
 
 Number = Union[int, float]
 _FLOAT = r"[-+]?(?:\d+\.\d*|\.\d+|\d+)(?:[eE][-+]?\d+)?"
@@ -125,7 +152,7 @@ class Propeller:
         for i, section in enumerate(self.sections):
             section.beta_deg = beta_angle_list[i]
         return
-    
+
     def set_chord_fractions(self,chord_fractions_list):
         if len(chord_fractions_list) != len(self.sections):
             raise ValueError("length of beta angles must equal number of secitons.")
@@ -184,8 +211,8 @@ class Propeller:
         lines.append(f"{default_af.CLmin:.10g}  {default_af.CLmax:.10g}  ! CLmin   CLmax\n\n")
 
         lines.append(
-            f"{default_af.CD0:.10g}  {default_af.CD2u:.10g}  {default_af.CLCD0:.10g}"
-            f"  !  CD0    CD2u    CLCD0\n"
+            f"{default_af.CD0:.10g}  {default_af.CD2u:.10g}  {default_af.CD2l:.10g}  {default_af.CLCD0:.10g}"
+            f"  !  CD0    CD2u    CD2l    CLCD0\n"
         )
         lines.append(f"{default_af.REref:.10g}  {default_af.REexp:.10g}              !  REref  REexp\n\n")
 
@@ -214,6 +241,7 @@ class Propeller:
         default_section_index: Optional[int] = None,
         keep_dir: bool = False,
         timeout_s: int = 60,
+        retain_stdout: bool = False,
     ) -> "QpropPointResult":
         prop_text = self.to_qprop_prop_text(default_section_index=default_section_index)
         return qprop_evaluate_point(
@@ -222,6 +250,7 @@ class Propeller:
             U_axial=float(U_axial),
             keep_dir=keep_dir,
             timeout_s=timeout_s,
+            retain_stdout=retain_stdout,
         )
 
 
@@ -331,6 +360,7 @@ def qprop_evaluate_point(
     U_axial: float,
     keep_dir: bool = False,
     timeout_s: int = 60,
+    retain_stdout: bool = False,
 ) -> QpropPointResult:
     tmp = tempfile.mkdtemp(prefix="qprop_point_")
     workdir = Path(tmp)
@@ -340,7 +370,7 @@ def qprop_evaluate_point(
         _write_motor_type0(workdir / "dummy.mot")
 
         stdout = _run_qprop_cmd(
-            qprop_exe=QPROP_EXE,
+            qprop_exe=resolve_qprop_executable(QPROP_EXE),
             cwd=workdir,
             vel=U_axial,
             rpm=rpm,
@@ -360,7 +390,7 @@ def qprop_evaluate_point(
             T_N=T,
             Q_Nm=Q,
             P_shaft_W=P,
-            stdout=stdout if keep_dir else "",
+            stdout=stdout if (keep_dir or retain_stdout) else "",
             summary=summary,
             radial=radial,
         )
@@ -621,7 +651,7 @@ def _strip_leading_hash(line: str) -> str:
 def reformat_radial(rad_dict):
     if not rad_dict:
         return {}
-    
+
     keys = rad_dict[0].keys()
 
     out: Dict[str, List[Any]] = {k: [] for k in keys}

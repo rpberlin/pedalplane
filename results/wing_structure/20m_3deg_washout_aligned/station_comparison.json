@@ -1,0 +1,83 @@
+[
+  {
+    "y_m": 0,
+    "20m_3deg_washout_bending_deflection_m": 0.0,
+    "20m_3deg_washout_bending_slope_deg": 0.0,
+    "20m_3deg_washout_torsional_twist_deg": 0.0,
+    "20m_3deg_washout_aligned_bending_deflection_m": 0.0,
+    "20m_3deg_washout_aligned_bending_slope_deg": 0.0,
+    "20m_3deg_washout_aligned_torsional_twist_deg": 0.0
+  },
+  {
+    "y_m": 1.5,
+    "20m_3deg_washout_bending_deflection_m": 0.9525022413824162,
+    "20m_3deg_washout_bending_slope_deg": 68.1792126471658,
+    "20m_3deg_washout_torsional_twist_deg": -3.375777233984993,
+    "20m_3deg_washout_aligned_bending_deflection_m": 0.9525022413824162,
+    "20m_3deg_washout_aligned_bending_slope_deg": 68.1792126471658,
+    "20m_3deg_washout_aligned_torsional_twist_deg": 0.0027796266330355588
+  },
+  {
+    "y_m": 3,
+    "20m_3deg_washout_bending_deflection_m": 3.357266418596398,
+    "20m_3deg_washout_bending_slope_deg": 111.99518893795987,
+    "20m_3deg_washout_torsional_twist_deg": -5.8919843297867205,
+    "20m_3deg_washout_aligned_bending_deflection_m": 3.357266418596398,
+    "20m_3deg_washout_aligned_bending_slope_deg": 111.99518893795987,
+    "20m_3deg_washout_aligned_torsional_twist_deg": 0.004838150749990651
+  },
+  {
+    "y_m": 4.5,
+    "20m_3deg_washout_bending_deflection_m": 7.453971791385598,
+    "20m_3deg_washout_bending_slope_deg": 192.92173934789187,
+    "20m_3deg_washout_torsional_twist_deg": -11.303598640798395,
+    "20m_3deg_washout_aligned_bending_deflection_m": 7.453971791385598,
+    "20m_3deg_washout_aligned_bending_slope_deg": 192.92173934789187,
+    "20m_3deg_washout_aligned_torsional_twist_deg": 0.009533820383343545
+  },
+  {
+    "y_m": 6,
+    "20m_3deg_washout_bending_deflection_m": 13.110551121062507,
+    "20m_3deg_washout_bending_slope_deg": 233.88666783902633,
+    "20m_3deg_washout_torsional_twist_deg": -14.77091398376374,
+    "20m_3deg_washout_aligned_bending_deflection_m": 13.110551121062507,
+    "20m_3deg_washout_aligned_bending_slope_deg": 233.88666783902633,
+    "20m_3deg_washout_aligned_torsional_twist_deg": 0.013364962476049083
+  },
+  {
+    "y_m": 8,
+    "20m_3deg_washout_bending_deflection_m": 21.680019630864795,
+    "20m_3deg_washout_bending_slope_deg": 252.42310083777446,
+    "20m_3deg_washout_torsional_twist_deg": -16.865849424459693,
+    "20m_3deg_washout_aligned_bending_deflection_m": 21.680019630864795,
+    "20m_3deg_washout_aligned_bending_slope_deg": 252.42310083777446,
+    "20m_3deg_washout_aligned_torsional_twist_deg": 0.018266044914240886
+  },
+  {
+    "y_m": 9,
+    "20m_3deg_washout_bending_deflection_m": 26.107480059547978,
+    "20m_3deg_washout_bending_slope_deg": 256.22279138752134,
+    "20m_3deg_washout_torsional_twist_deg": -17.841946270807014,
+    "20m_3deg_washout_aligned_bending_deflection_m": 26.107480059547978,
+    "20m_3deg_washout_aligned_bending_slope_deg": 256.22279138752134,
+    "20m_3deg_washout_aligned_torsional_twist_deg": 0.025103661995378414
+  },
+  {
+    "y_m": 9.82,
+    "20m_3deg_washout_bending_deflection_m": 29.820327287048503,
+    "20m_3deg_washout_bending_slope_deg": 260.6218142904633,
+    "20m_3deg_washout_torsional_twist_deg": -20.01896642834841,
+    "20m_3deg_washout_aligned_bending_deflection_m": 29.820327287048503,
+    "20m_3deg_washout_aligned_bending_slope_deg": 260.6218142904633,
+    "20m_3deg_washout_aligned_torsional_twist_deg": 0.05410484126451217
+  },
+  {
+    "y_m": 10,
+    "20m_3deg_washout_bending_deflection_m": 30.639094864188646,
+    "20m_3deg_washout_bending_slope_deg": 260.6218142904633,
+    "20m_3deg_washout_torsional_twist_deg": -20.01896642834841,
+    "20m_3deg_washout_aligned_bending_deflection_m": 30.639094864188646,
+    "20m_3deg_washout_aligned_bending_slope_deg": 260.6218142904633,
+    "20m_3deg_washout_aligned_torsional_twist_deg": 0.05410484126451217
+  }
+]

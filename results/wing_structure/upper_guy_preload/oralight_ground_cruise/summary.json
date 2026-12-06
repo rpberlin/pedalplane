@@ -1,0 +1,46 @@
+{
+  "covering": {
+    "material": "ORALIGHT opaque",
+    "areal_density_kg_m2": 0.048,
+    "selection_basis": "Heaviest published opaque colour, 48 g/m2; includes factory heat-activated adhesive. Colour not yet selected.",
+    "source": "https://www.oracover.de/downloads2/datenblaetter/Foliengewichte_engl.pdf",
+    "area_basis": "Both airfoil contour surfaces integrated along span",
+    "additional_overlap_patch_and_attachment_mass_included": false,
+    "structural_stiffness_included": false
+  },
+  "mass_kg": 11.592386401771263,
+  "source_rigging": "/Users/ryanblanchard/myApplications/pedalplane/results/wing_structure/upper_guy_preload/rigging.json",
+  "same_wire_rest_lengths_verified": true,
+  "cruise_speed_m_s": 10.072436137101153,
+  "cruise_lift_N": 924.8483270699626,
+  "states": {
+    "ground": {
+      "min_up_m": -0.11153212134437963,
+      "max_up_m": 0.04120610695465693,
+      "max_twist_deg": 3.7315106788116212,
+      "max_wire_stress_MPa": 190.20203809934006,
+      "upper_actual_tension_sum_N": 973.622300755482,
+      "covering_area_m2": 30.077889609173543,
+      "external_wire_drag_N": 0.0,
+      "total_drag_power_at_reference_speed_W": 184.86331164599432,
+      "front_tip_vertical_m": -0.11153212134437963,
+      "rear_tip_vertical_m": -0.1088919146770628,
+      "buckling_multiplier": 2.08371338120406,
+      "all_external_guys_taut": true
+    },
+    "cruise": {
+      "min_up_m": -0.007387318235044367,
+      "max_up_m": 0.08270505569553019,
+      "max_twist_deg": 2.407279255871866,
+      "max_wire_stress_MPa": 157.12375010547873,
+      "upper_actual_tension_sum_N": 410.129801979323,
+      "covering_area_m2": 30.077889609173543,
+      "external_wire_drag_N": 9.595412369013742,
+      "total_drag_power_at_reference_speed_W": 281.5124899420357,
+      "front_tip_vertical_m": 0.019468408089892277,
+      "rear_tip_vertical_m": 0.019883404343593116,
+      "buckling_multiplier": 2.0056427100325807,
+      "all_external_guys_taut": true
+    }
+  }
+}

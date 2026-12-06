@@ -1,0 +1,29 @@
+{
+  "phase": "completed",
+  "command": [
+    "/usr/local/bin/python3",
+    "-u",
+    "/Users/ryanblanchard/myApplications/pedalplane/src/optimize_wing.py",
+    "--wing-definition",
+    "/Users/ryanblanchard/myApplications/pedalplane/results/wing_optimizer/main_250W_7profiles_30min/wing.json",
+    "--span",
+    "20",
+    "--power",
+    "250",
+    "--duration-minutes",
+    "30",
+    "--seed",
+    "11",
+    "--output",
+    "/Users/ryanblanchard/myApplications/pedalplane/results/wing_optimizer/span20m_250W_7profiles_30min"
+  ],
+  "cwd": "/Users/ryanblanchard/myApplications/pedalplane",
+  "search_seconds": 1800,
+  "created_utc": "2026-12-01T07:50:29.919123+00:00",
+  "note": "20 m span, original seven profile fractions and metre offsets, 250 W drag power; 30-minute search followed by verification.",
+  "supervisor_pid": 92492,
+  "started_utc": "2026-12-01T07:50:29.942227+00:00",
+  "solver_pid": 92493,
+  "exit_code": 0,
+  "finished_utc": "2026-12-01T08:20:56.191165+00:00"
+}

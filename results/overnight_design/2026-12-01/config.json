@@ -1,0 +1,14 @@
+{
+  "created_utc": "2026-12-01T23:11:04.444413+00:00",
+  "start_epoch": 1796166664.44441,
+  "deadline_epoch": 1796195464.44441,
+  "search_deadline_epoch": 1796191864.44441,
+  "total_budget_seconds": 28800.0,
+  "search_budget_seconds": 25200.0,
+  "shaft_power_W": 250.0,
+  "cruise_speed_m_s": 11.11111111111111,
+  "propeller_diameter_m": 3.0,
+  "hub_cutout_diameter_m": 1.0,
+  "seed_wing": 815,
+  "seed_propeller": 20261202
+}

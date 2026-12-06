@@ -1,0 +1,74 @@
+{
+  "settings": {
+    "E_Pa": 52000000000.0,
+    "density_kg_m3": 1500.0,
+    "poisson_ratio": 0.3,
+    "sheet_areal_density_kg_m2": 1.4833333333333334,
+    "rib_spacing_m": 1.0,
+    "central_od_m": 0.05,
+    "central_id_m": 0.0465,
+    "central_length_m": 6.0,
+    "intermediate_od_m": 0.038,
+    "intermediate_id_m": 0.0345,
+    "intermediate_length_m": 6.0,
+    "outer_od_m": 0.015,
+    "outer_id_m": 0.014,
+    "outer_length_m": 1.0,
+    "overlap_diameters": 4.0,
+    "gravity_m_s2": 9.80665,
+    "cells_per_m": 100
+  },
+  "source_wing": "/Users/ryanblanchard/myApplications/pedalplane/results/wing_design/20m_3deg_washout/wing.json",
+  "source_loads": "/Users/ryanblanchard/myApplications/pedalplane/results/wing_design/20m_3deg_washout/spanwise.csv",
+  "stations_m": [
+    0.0,
+    1.5,
+    3.0,
+    4.5,
+    6.0,
+    8.0,
+    9.0,
+    9.75,
+    10.0
+  ],
+  "tubes": [
+    {
+      "name": "center_half",
+      "start_m": 0.0,
+      "end_m": 3.0,
+      "od_mm": 50.0,
+      "id_mm": 46.5
+    },
+    {
+      "name": "intermediate",
+      "start_m": 2.848,
+      "end_m": 8.847999999999999,
+      "od_mm": 38.0,
+      "id_mm": 34.5
+    },
+    {
+      "name": "outer",
+      "start_m": 8.787999999999998,
+      "end_m": 9.787999999999998,
+      "od_mm": 15.0,
+      "id_mm": 14.0
+    }
+  ],
+  "tip_extension_each_m": 0.21200000000000152,
+  "overlap_lengths_m": [
+    0.152,
+    0.06
+  ],
+  "tube_fit_failures_y_m": [],
+  "missing_intersections_y_m": [
+    10.0
+  ],
+  "placement_rule": "Tube center on camber, ahead of resultant/camber intersection, which lies exactly on rear tube circumference.",
+  "notes": [
+    "Nine panels are the seven original wing stations plus 9 and 9.75 m to show the short outer tube.",
+    "Wall crossing follows the camber line, not necessarily the x extremity of the circle.",
+    "Cruise load direction and pitching moment reused from the saved rigid wing; restacking needs aerodynamic recomputation.",
+    "This placement creates a nose-down aerodynamic moment about the spine at cruise; it does not demonstrate restoring torsional stiffness or aircraft stability.",
+    "Tip has no local resultant/camber crossing under the zero-lift endpoint approximation; no tube is drawn there."
+  ]
+}

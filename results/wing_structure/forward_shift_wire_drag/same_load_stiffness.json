@@ -1,0 +1,44 @@
+[
+  {
+    "case": "original",
+    "section_tip_torque_stiffness_Nm_per_deg": 0.13607510469024534,
+    "main_tip_torque_stiffness_Nm_per_deg": 0.13522052687057717,
+    "vertical_tip_stiffness_N_per_mm": 0.06146534394347447,
+    "aerodynamic_pitching_moment_about_front_Nm": -115.26947525394522,
+    "metrics": {
+      "mass_kg": 9.667331210062295,
+      "max_section_twist_deg": 3.2371932754196395,
+      "max_main_vertical_displacement_m": 0.11802333698692732,
+      "tip_rise_m": 0.11802333698692732,
+      "max_wire_stress_MPa": 181.57925409823542,
+      "max_wire_tension_N": 570.4480507193307,
+      "max_spine_displacement_m": 0.13216085329672095,
+      "ideal_global_multiplier": 2.063918155505709,
+      "maximum_nodal_rotation_deg": 6.065080111709415,
+      "positive_tangent": true,
+      "screen_5deg_pass": true,
+      "screen_2deg_pass": false
+    }
+  },
+  {
+    "case": "forward_shifted",
+    "section_tip_torque_stiffness_Nm_per_deg": 0.13616993927688995,
+    "main_tip_torque_stiffness_Nm_per_deg": 0.13726609213499225,
+    "vertical_tip_stiffness_N_per_mm": 0.06085693299695784,
+    "aerodynamic_pitching_moment_about_front_Nm": -164.08946150424993,
+    "metrics": {
+      "mass_kg": 9.668310043666033,
+      "max_section_twist_deg": 7.464781195524758,
+      "max_main_vertical_displacement_m": 0.10248845824688645,
+      "tip_rise_m": 0.10248845824688645,
+      "max_wire_stress_MPa": 209.83303861900936,
+      "max_wire_tension_N": 498.0772664719283,
+      "max_spine_displacement_m": 0.14523506585681328,
+      "ideal_global_multiplier": 1.7476634210540396,
+      "maximum_nodal_rotation_deg": 10.218565538553149,
+      "positive_tangent": true,
+      "screen_5deg_pass": false,
+      "screen_2deg_pass": false
+    }
+  }
+]

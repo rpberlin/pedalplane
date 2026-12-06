@@ -1,0 +1,6 @@
+{
+  "status": "completed",
+  "primary_result": "taut_result.json",
+  "report": "report.html",
+  "note": "Coarse all-taut finalists failed fine mesh; reduced preload verified on 6/m and 9/m meshes. Search is local, within existing lower attachment brackets."
+}

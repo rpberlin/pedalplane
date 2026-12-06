@@ -1,0 +1,181 @@
+{
+  "upper_stations_m": {
+    "front": 4.061564825202866,
+    "rear": 7.206844834148308
+  },
+  "reference_preloads_N": {
+    "front": 1109.9344557143386,
+    "rear": 759.437891146831
+  },
+  "actual_upper_ground_tension_sum_each_half_N": 973.9274393962928,
+  "actual_upper_cruise_tension_sum_each_half_N": 410.461782201899,
+  "mass_kg": 11.65254218098961,
+  "component_mass": [
+    {
+      "component": "Main center_half",
+      "mass_kg": 2.3874140671873962
+    },
+    {
+      "component": "Main intermediate",
+      "mass_kg": 3.587306111317843
+    },
+    {
+      "component": "Main outer",
+      "mass_kg": 0.06832964021557793
+    },
+    {
+      "component": "Rear 20/19 + 15/14 spine",
+      "mass_kg": 0.9008674013801424
+    },
+    {
+      "component": "Hybrid rib blanks",
+      "mass_kg": 1.4749205823062161
+    },
+    {
+      "component": "Internal 1.5mm diagonals",
+      "mass_kg": 0.2574525137974502
+    },
+    {
+      "component": "front guys at 3.5m",
+      "mass_kg": 0.18781640620019188
+    },
+    {
+      "component": "front guys at 7.5m",
+      "mass_kg": 0.3772484448559519
+    },
+    {
+      "component": "rear guys at 4m",
+      "mass_kg": 0.1185727315829958
+    },
+    {
+      "component": "rear guys at 8m",
+      "mass_kg": 0.3074033112185334
+    },
+    {
+      "component": "50 g/m2 covering, both surfaces",
+      "mass_kg": 1.5038944804586771
+    },
+    {
+      "component": "front upper guys",
+      "mass_kg": 0.20631117050835815
+    },
+    {
+      "component": "rear upper guys",
+      "mass_kg": 0.2750053199602773
+    }
+  ],
+  "ground_comparison": [
+    {
+      "case": "Lower guys only",
+      "min_up_m": -1.682201373340102,
+      "max_up_m": 0.0,
+      "max_twist_deg": 1.1220241381791314,
+      "max_wire_stress_MPa": 0.0,
+      "upper_actual_tension_sum_N": 0,
+      "covering_area_m2": 30.07806672226303,
+      "external_wire_drag_N": 0.0,
+      "total_drag_power_at_reference_speed_W": 184.86331164599432,
+      "front_tip_m": -1.6781783454228878
+    },
+    {
+      "case": "Upper guys, zero reference pretension",
+      "min_up_m": -0.10085597547989085,
+      "max_up_m": 0.0010155712821046062,
+      "max_twist_deg": 3.8240585871878943,
+      "max_wire_stress_MPa": 60.66448505037183,
+      "upper_actual_tension_sum_N": 244.8720364831574,
+      "covering_area_m2": 30.077889609173543,
+      "external_wire_drag_N": 0.0,
+      "total_drag_power_at_reference_speed_W": 184.86331164599432,
+      "front_tip_m": -0.10085597547989085
+    },
+    {
+      "case": "Optimized all-taut preload",
+      "min_up_m": -0.11169562082912397,
+      "max_up_m": 0.041176413115172304,
+      "max_twist_deg": 3.731502335351179,
+      "max_wire_stress_MPa": 190.23365553454502,
+      "upper_actual_tension_sum_N": 973.9274393962928,
+      "covering_area_m2": 30.077889609173543,
+      "external_wire_drag_N": 0.0,
+      "total_drag_power_at_reference_speed_W": 184.86331164599432,
+      "front_tip_m": -0.11169562082912397
+    }
+  ],
+  "ground_buckling_multiplier": 2.083746316377855,
+  "cruise_buckling_multiplier": 2.00608781486584,
+  "ground_max_twist_deg": 3.731502335351179,
+  "cruise_max_twist_deg": 2.404727006477356,
+  "wire_table": [
+    {
+      "kind": "front_guy",
+      "station_m": 3.5,
+      "diameter_mm": 2.0,
+      "ground_tension_N": 300.52298608857524,
+      "cruise_tension_N": 493.5484231727172,
+      "ground_stress_MPa": 95.6594374974673,
+      "cruise_stress_MPa": 157.101342406297,
+      "rest_length_m": 3.8043804732442137
+    },
+    {
+      "kind": "front_guy",
+      "station_m": 7.5,
+      "diameter_mm": 2.0,
+      "ground_tension_N": 37.877689197419286,
+      "cruise_tension_N": 440.5391083730705,
+      "ground_stress_MPa": 12.056842937335531,
+      "cruise_stress_MPa": 140.22795344574072,
+      "rest_length_m": 7.6462176448573915
+    },
+    {
+      "kind": "rear_guy",
+      "station_m": 4.0,
+      "diameter_mm": 1.5,
+      "ground_tension_N": 84.03404055603627,
+      "cruise_tension_N": 254.84808118622107,
+      "ground_stress_MPa": 47.55353935103282,
+      "cruise_stress_MPa": 144.21451327385506,
+      "rest_length_m": 4.273054561961937
+    },
+    {
+      "kind": "rear_guy",
+      "station_m": 8.0,
+      "diameter_mm": 1.75,
+      "ground_tension_N": 120.0173601531014,
+      "cruise_tension_N": 268.5177032085452,
+      "ground_stress_MPa": 49.897420082171706,
+      "cruise_stress_MPa": 111.63668838745456,
+      "rest_length_m": 8.132470528707822
+    },
+    {
+      "kind": "front_upper_guy",
+      "station_m": 4.061564825202866,
+      "diameter_mm": 2.0,
+      "ground_tension_N": 597.636654692858,
+      "cruise_tension_N": 317.7142274884508,
+      "ground_stress_MPa": 190.23365553454502,
+      "cruise_stress_MPa": 101.13157959081975,
+      "rest_length_m": 4.17548287469231
+    },
+    {
+      "kind": "rear_upper_guy",
+      "station_m": 7.206844834148308,
+      "diameter_mm": 1.75,
+      "ground_tension_N": 376.2907847034349,
+      "cruise_tension_N": 92.74755471344822,
+      "ground_stress_MPa": 156.44352894819218,
+      "cruise_stress_MPa": 38.55995243711033,
+      "rest_length_m": 7.270937128361513
+    }
+  ],
+  "extra_drag_power_at_original_speed_W": 31.5124899420357,
+  "cruise_speed_m_s": 10.072436137101153,
+  "cruise_lift_N": 924.8483270699626,
+  "limitations": [
+    "Ideal fixed anchors and roots, perfect joints; no attachment, local shell, bond, fatigue or material allowable verification.",
+    "Baseline large ground sag is outside small-rotation model validity.",
+    "Optimization is a constrained local search, not proof of global maximum.",
+    "No flight-control or unsteady aeroelastic assessment.",
+    "Straight cable segments with endpoint-lumped weight; distributed wire sag/catenary compliance and anchor/mast flexibility are not resolved."
+  ]
+}

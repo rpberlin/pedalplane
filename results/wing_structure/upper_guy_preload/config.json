@@ -1,0 +1,50 @@
+{
+  "objective": "Maximize sum of actual ground upper-guy tensions per half wing",
+  "upper_anchor_xyz_m": [
+    0,
+    0,
+    1
+  ],
+  "upper_diameters_mm": {
+    "front": 2,
+    "rear": 1.75
+  },
+  "upper_station_bounds_m": {
+    "front": [
+      3.5,
+      7.5
+    ],
+    "rear": [
+      4,
+      8
+    ]
+  },
+  "lower_guys": "Existing four per half retained; lower rest lengths adjusted to balance upper reference vertical force and spanwise moment",
+  "nominal_reference_preload_bounds_N": {
+    "front": [
+      0,
+      600
+    ],
+    "rear": [
+      0,
+      450
+    ]
+  },
+  "covering_areal_density_kg_m2": 0.05,
+  "covering": "Both airfoil contours, perimeter-integrated along span; weight only, no skin stiffness",
+  "screens": {
+    "wire_stress_MPa": 200,
+    "ideal_frozen_state_buckling_multiplier_min": 2,
+    "max_elastic_section_twist_deg": 5,
+    "max_vertical_displacement_m": 0.5,
+    "positive_tangent_required": true
+  },
+  "cruise": "Frozen original rigid wing loads at 10.072436 m/s, 924.848327 N lift; wire aerodynamic endpoint forces included. Additional upper-wire drag means this is not a new 250 W cruise solution.",
+  "limitations": [
+    "Ideal fixed anchors and roots, perfect joints; no attachment, local shell, bond, fatigue or material allowable verification.",
+    "Baseline large ground sag is outside small-rotation model validity.",
+    "Optimization is a constrained local search, not proof of global maximum.",
+    "No flight-control or unsteady aeroelastic assessment.",
+    "Straight cable segments with endpoint-lumped weight; distributed wire sag/catenary compliance and anchor/mast flexibility are not resolved."
+  ]
+}

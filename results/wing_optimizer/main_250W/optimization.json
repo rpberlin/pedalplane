@@ -1,0 +1,3257 @@
+{
+  "best": {
+    "alpha_deg": 0.0,
+    "speed_m_s": 11.340991169419205,
+    "rho_kg_m3": 1.22,
+    "mu_Pa_s": 1.81e-05,
+    "span_m": 17.0,
+    "area_m2": 12.749999999999998,
+    "aspect_ratio": 22.66666666666667,
+    "lift_N": 1001.9237454012529,
+    "profile_drag_N": 7.466537903824587,
+    "induced_drag_N": 14.577390519601185,
+    "total_drag_N": 22.043928423425772,
+    "section_moment_Nm": -107.24737919248597,
+    "CL": 1.0015961005986174,
+    "CDi": 0.01457262348392441,
+    "span_efficiency": 0.9667406388325365,
+    "planar_fourier_induced_drag_N": 14.213715929466717,
+    "offsets_included": true,
+    "offset_core_fraction": 0.05,
+    "offset_induced_drag_correction_N": 0.3636745901344671,
+    "nonlinear_residual": 6.661338147750939e-16,
+    "n_modes": 64,
+    "lift_integration_error_N": 1.1063703027502925e-05,
+    "induced_drag_integration_error_N": null,
+    "effective_alpha_range_deg": [
+      -3.921756955651019,
+      4.7542923340346155
+    ],
+    "negative_lift_slope_points": 0,
+    "max_dense_cl_residual": 0.032959898324784416,
+    "dense_cl_residual_rms": 0.0007336987987674151,
+    "warnings": [],
+    "note": "Symmetric Fourier lifting-line with small-offset 3D horseshoe correction; CM is about each local quarter-chord, not an aircraft trim moment.",
+    "drag_power_W": 249.99999758938068,
+    "power_error_W": -2.410619316606244e-06,
+    "aircraft_incidence_deg": 0.0,
+    "wing_definition": {
+      "schema_version": 1,
+      "span_m": 17.0,
+      "alignment_fraction": 0.2,
+      "sections": [
+        {
+          "span_fraction": 0,
+          "chord_m": 0.85,
+          "twist_deg": 6.0,
+          "airfoil": "dae21.dat",
+          "offset_xz_m": [
+            0,
+            0
+          ]
+        },
+        {
+          "span_fraction": 0.3,
+          "chord_m": 0.85,
+          "twist_deg": 4.0,
+          "airfoil": "dae31.dat",
+          "offset_xz_m": [
+            0,
+            0
+          ]
+        },
+        {
+          "span_fraction": 0.6,
+          "chord_m": 0.75,
+          "twist_deg": 3.0,
+          "airfoil": "dae31.dat",
+          "offset_xz_m": [
+            0,
+            0
+          ]
+        },
+        {
+          "span_fraction": 0.8,
+          "chord_m": 0.65,
+          "twist_deg": 4.0,
+          "airfoil": "dae51.dat",
+          "offset_xz_m": [
+            -0.05,
+            0.05
+          ]
+        },
+        {
+          "span_fraction": 1.0,
+          "chord_m": 0.5,
+          "twist_deg": 1.0,
+          "airfoil": "dae51.dat",
+          "offset_xz_m": [
+            -0.1,
+            0.05
+          ]
+        }
+      ]
+    },
+    "search_lift_N": 1001.7216295851504,
+    "search_to_verified_lift_relative_change": 0.00020172774328404362
+  },
+  "initial_seed_best": {
+    "alpha_deg": 0.0,
+    "speed_m_s": 10.663464047698055,
+    "rho_kg_m3": 1.22,
+    "mu_Pa_s": 1.81e-05,
+    "span_m": 17.0,
+    "area_m2": 15.385000000000002,
+    "aspect_ratio": 18.78453038674033,
+    "lift_N": 964.1503192310181,
+    "profile_drag_N": 7.622201471766033,
+    "induced_drag_N": 15.822337645959161,
+    "total_drag_N": 23.444539117725192,
+    "section_moment_Nm": -122.80975927487296,
+    "CL": 0.9034846859999256,
+    "CDi": 0.0148267749070972,
+    "span_efficiency": 0.9329205983846359,
+    "planar_fourier_induced_drag_N": 15.42439761709772,
+    "offsets_included": true,
+    "offset_core_fraction": 0.05,
+    "offset_induced_drag_correction_N": 0.3979400288614414,
+    "nonlinear_residual": 4.440892098500626e-16,
+    "n_modes": 24,
+    "lift_integration_error_N": 0.00015871161144787038,
+    "induced_drag_integration_error_N": null,
+    "effective_alpha_range_deg": [
+      -3.3796919822950007,
+      4.406703218581422
+    ],
+    "negative_lift_slope_points": 0,
+    "max_dense_cl_residual": 0.07274936779899072,
+    "dense_cl_residual_rms": 0.004773376465888948,
+    "warnings": [
+      "Off-grid section CL residual exceeds 0.05; inspect spanwise resolution and the offset approximation."
+    ],
+    "note": "Symmetric Fourier lifting-line with small-offset 3D horseshoe correction; CM is about each local quarter-chord, not an aircraft trim moment.",
+    "drag_power_W": 249.99999999671326,
+    "power_error_W": -3.2867433219507802e-09,
+    "aircraft_incidence_deg": 0.0,
+    "wing_definition": {
+      "schema_version": 1,
+      "span_m": 17.0,
+      "alignment_fraction": 0.2,
+      "sections": [
+        {
+          "span_fraction": 0,
+          "chord_m": 1.0,
+          "twist_deg": 6.0,
+          "airfoil": "dae11.dat",
+          "offset_xz_m": [
+            0,
+            0
+          ]
+        },
+        {
+          "span_fraction": 0.3,
+          "chord_m": 1.0,
+          "twist_deg": 4.0,
+          "airfoil": "dae21.dat",
+          "offset_xz_m": [
+            0,
+            0
+          ]
+        },
+        {
+          "span_fraction": 0.6,
+          "chord_m": 0.9,
+          "twist_deg": 3.0,
+          "airfoil": "dae31.dat",
+          "offset_xz_m": [
+            0,
+            0
+          ]
+        },
+        {
+          "span_fraction": 0.8,
+          "chord_m": 0.8,
+          "twist_deg": 2.0,
+          "airfoil": "dae41.dat",
+          "offset_xz_m": [
+            -0.05,
+            0.05
+          ]
+        },
+        {
+          "span_fraction": 1.0,
+          "chord_m": 0.7,
+          "twist_deg": 1.0,
+          "airfoil": "dae51.dat",
+          "offset_xz_m": [
+            -0.1,
+            0.05
+          ]
+        }
+      ]
+    }
+  },
+  "history": [
+    {
+      "evaluation": 1,
+      "aircraft_incidence_deg": 2.0,
+      "chords_m": [
+        1.0,
+        1.0,
+        0.9,
+        0.8,
+        0.7
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        2.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae11.dat",
+        "dae21.dat",
+        "dae31.dat",
+        "dae41.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 959.2421561387973,
+      "cruise_speed_m_s": 9.651139899744313,
+      "drag_power_W": 249.99999997543622
+    },
+    {
+      "evaluation": 2,
+      "aircraft_incidence_deg": 4.0,
+      "chords_m": [
+        1.0,
+        1.0,
+        0.9,
+        0.8,
+        0.7
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        2.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae11.dat",
+        "dae21.dat",
+        "dae31.dat",
+        "dae41.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 932.6313817361272,
+      "cruise_speed_m_s": 8.812938189505484,
+      "drag_power_W": 249.99999129402497
+    },
+    {
+      "evaluation": 3,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        1.0,
+        1.0,
+        0.9,
+        0.8,
+        0.7
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        2.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae11.dat",
+        "dae21.dat",
+        "dae31.dat",
+        "dae41.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 964.1503192310181,
+      "cruise_speed_m_s": 10.663464047698055,
+      "drag_power_W": 249.99999999671326
+    },
+    {
+      "evaluation": 4,
+      "aircraft_incidence_deg": 6.0,
+      "chords_m": [
+        1.0,
+        1.0,
+        0.9,
+        0.8,
+        0.7
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        2.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae11.dat",
+        "dae21.dat",
+        "dae31.dat",
+        "dae41.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 886.7434803144523,
+      "cruise_speed_m_s": 8.130764576867952,
+      "drag_power_W": 249.99999999584426
+    },
+    {
+      "evaluation": 5,
+      "aircraft_incidence_deg": 2.0,
+      "chords_m": [
+        0.8,
+        0.8,
+        0.7200000000000001,
+        0.6400000000000001,
+        0.5599999999999999
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        2.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae11.dat",
+        "dae11.dat",
+        "dae11.dat",
+        "dae11.dat",
+        "dae11.dat"
+      ],
+      "valid": true,
+      "lift_N": 948.3655536799525,
+      "cruise_speed_m_s": 10.39109373185315,
+      "drag_power_W": 249.99999999882485
+    },
+    {
+      "evaluation": 6,
+      "aircraft_incidence_deg": 2.0,
+      "chords_m": [
+        1.1,
+        1.1,
+        0.9900000000000001,
+        0.8800000000000001,
+        0.77
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        2.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae21.dat",
+        "dae21.dat",
+        "dae21.dat",
+        "dae21.dat",
+        "dae21.dat"
+      ],
+      "valid": true,
+      "lift_N": 939.991088596725,
+      "cruise_speed_m_s": 8.956297888065853,
+      "drag_power_W": 249.99999999900783
+    },
+    {
+      "evaluation": 7,
+      "aircraft_incidence_deg": 2.0,
+      "chords_m": [
+        0.8,
+        0.8,
+        0.7200000000000001,
+        0.6400000000000001,
+        0.5599999999999999
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        2.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae31.dat",
+        "dae31.dat",
+        "dae31.dat",
+        "dae31.dat",
+        "dae31.dat"
+      ],
+      "valid": true,
+      "lift_N": 963.6778502167497,
+      "cruise_speed_m_s": 10.289280514972603,
+      "drag_power_W": 249.99999999920203
+    },
+    {
+      "evaluation": 8,
+      "aircraft_incidence_deg": 2.0,
+      "chords_m": [
+        1.1,
+        1.1,
+        0.9900000000000001,
+        0.8800000000000001,
+        0.77
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        2.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae41.dat",
+        "dae41.dat",
+        "dae41.dat",
+        "dae41.dat",
+        "dae41.dat"
+      ],
+      "valid": true,
+      "lift_N": 938.1126488355693,
+      "cruise_speed_m_s": 10.50498913493359,
+      "drag_power_W": 249.9999999972663
+    },
+    {
+      "evaluation": 9,
+      "aircraft_incidence_deg": 2.0,
+      "chords_m": [
+        0.8,
+        0.8,
+        0.7200000000000001,
+        0.6400000000000001,
+        0.5599999999999999
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        2.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae51.dat",
+        "dae51.dat",
+        "dae51.dat",
+        "dae51.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 963.7124312584052,
+      "cruise_speed_m_s": 11.413603576960647,
+      "drag_power_W": 249.99999803909378
+    },
+    {
+      "evaluation": 10,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        1.0,
+        1.0,
+        0.9,
+        0.8,
+        0.5499999999999999
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        2.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae11.dat",
+        "dae21.dat",
+        "dae31.dat",
+        "dae41.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 965.3221191745137,
+      "cruise_speed_m_s": 10.699037826079167,
+      "drag_power_W": 249.99999999665116
+    },
+    {
+      "evaluation": 11,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        1.0,
+        1.0,
+        0.9,
+        0.8,
+        0.85
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        2.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae11.dat",
+        "dae21.dat",
+        "dae31.dat",
+        "dae41.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 962.0959487713578,
+      "cruise_speed_m_s": 10.62590314546881,
+      "drag_power_W": 249.99999999682709
+    },
+    {
+      "evaluation": 12,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        1.0,
+        1.0,
+        0.9,
+        0.8,
+        0.7
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        2.0,
+        -1.0
+      ],
+      "airfoils": [
+        "dae11.dat",
+        "dae21.dat",
+        "dae31.dat",
+        "dae41.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 957.9823870620145,
+      "cruise_speed_m_s": 10.703346837729267,
+      "drag_power_W": 249.99999999678397
+    },
+    {
+      "evaluation": 13,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        1.0,
+        1.0,
+        0.9,
+        0.8,
+        0.7
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        2.0,
+        3.0
+      ],
+      "airfoils": [
+        "dae11.dat",
+        "dae21.dat",
+        "dae31.dat",
+        "dae41.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 963.7178740033961,
+      "cruise_speed_m_s": 10.588070518549676,
+      "drag_power_W": 249.999999996814
+    },
+    {
+      "evaluation": 14,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        1.0,
+        1.0,
+        0.9,
+        0.8,
+        0.7
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        2.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae11.dat",
+        "dae21.dat",
+        "dae31.dat",
+        "dae41.dat",
+        "dae11.dat"
+      ],
+      "valid": true,
+      "lift_N": 951.4861205612671,
+      "cruise_speed_m_s": 10.536416032118991,
+      "drag_power_W": 249.9999999973056
+    },
+    {
+      "evaluation": 15,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        1.0,
+        1.0,
+        0.9,
+        0.8,
+        0.7
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        2.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae11.dat",
+        "dae21.dat",
+        "dae31.dat",
+        "dae41.dat",
+        "dae21.dat"
+      ],
+      "valid": true,
+      "lift_N": 950.2279547894277,
+      "cruise_speed_m_s": 10.526145835024794,
+      "drag_power_W": 249.99999999728948
+    },
+    {
+      "evaluation": 16,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        1.0,
+        1.0,
+        0.9,
+        0.8,
+        0.7
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        2.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae11.dat",
+        "dae21.dat",
+        "dae31.dat",
+        "dae41.dat",
+        "dae31.dat"
+      ],
+      "valid": true,
+      "lift_N": 947.9065160139362,
+      "cruise_speed_m_s": 10.491638152290362,
+      "drag_power_W": 249.99999999769025
+    },
+    {
+      "evaluation": 17,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        1.0,
+        1.0,
+        0.9,
+        0.8,
+        0.7
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        2.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae11.dat",
+        "dae21.dat",
+        "dae31.dat",
+        "dae41.dat",
+        "dae41.dat"
+      ],
+      "valid": true,
+      "lift_N": 962.2223622868233,
+      "cruise_speed_m_s": 10.70411091071374,
+      "drag_power_W": 249.99999999678607
+    },
+    {
+      "evaluation": 18,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.85,
+        1.0,
+        0.9,
+        0.8,
+        0.5499999999999999
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        2.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae11.dat",
+        "dae21.dat",
+        "dae31.dat",
+        "dae41.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 970.2956778194967,
+      "cruise_speed_m_s": 10.893542090713002,
+      "drag_power_W": 249.99998377510815
+    },
+    {
+      "evaluation": 19,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        1.15,
+        1.0,
+        0.9,
+        0.8,
+        0.5499999999999999
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        2.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae11.dat",
+        "dae21.dat",
+        "dae31.dat",
+        "dae41.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 956.331775731671,
+      "cruise_speed_m_s": 10.499402666727539,
+      "drag_power_W": 249.99999999751802
+    },
+    {
+      "evaluation": 20,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        1.0,
+        1.0,
+        0.9,
+        0.8,
+        0.5499999999999999
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        2.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae21.dat",
+        "dae21.dat",
+        "dae31.dat",
+        "dae41.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 967.3356688861307,
+      "cruise_speed_m_s": 10.710731599549725,
+      "drag_power_W": 249.99999999657516
+    },
+    {
+      "evaluation": 21,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        1.0,
+        1.0,
+        0.9,
+        0.8,
+        0.5499999999999999
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        2.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae31.dat",
+        "dae21.dat",
+        "dae31.dat",
+        "dae41.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 965.828118603173,
+      "cruise_speed_m_s": 10.650657878780505,
+      "drag_power_W": 249.99999999637873
+    },
+    {
+      "evaluation": 22,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        1.0,
+        1.0,
+        0.9,
+        0.8,
+        0.5499999999999999
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        2.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae41.dat",
+        "dae21.dat",
+        "dae31.dat",
+        "dae41.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 964.5098376173928,
+      "cruise_speed_m_s": 11.040964417790796,
+      "drag_power_W": 250.0000072532831
+    },
+    {
+      "evaluation": 23,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        1.0,
+        1.0,
+        0.9,
+        0.8,
+        0.5499999999999999
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        2.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae51.dat",
+        "dae21.dat",
+        "dae31.dat",
+        "dae41.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 969.8203546706292,
+      "cruise_speed_m_s": 10.91549293594331,
+      "drag_power_W": 249.99998661334772
+    },
+    {
+      "evaluation": 24,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.85,
+        0.85,
+        0.9,
+        0.8,
+        0.5499999999999999
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        2.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae11.dat",
+        "dae21.dat",
+        "dae31.dat",
+        "dae41.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 973.4119177839108,
+      "cruise_speed_m_s": 11.227784415256062,
+      "drag_power_W": 250.000001830047
+    },
+    {
+      "evaluation": 25,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.85,
+        1.15,
+        0.9,
+        0.8,
+        0.5499999999999999
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        2.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae11.dat",
+        "dae21.dat",
+        "dae31.dat",
+        "dae41.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 961.7269874328703,
+      "cruise_speed_m_s": 10.568442759913072,
+      "drag_power_W": 249.9999999972098
+    },
+    {
+      "evaluation": 26,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.85,
+        1.0,
+        0.9,
+        0.8,
+        0.5499999999999999
+      ],
+      "twists_deg": [
+        6.0,
+        2.0,
+        3.0,
+        2.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae11.dat",
+        "dae21.dat",
+        "dae31.dat",
+        "dae41.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 964.1888216639627,
+      "cruise_speed_m_s": 11.285254542856839,
+      "drag_power_W": 250.0000032439228
+    },
+    {
+      "evaluation": 27,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.85,
+        1.0,
+        0.9,
+        0.8,
+        0.5499999999999999
+      ],
+      "twists_deg": [
+        6.0,
+        6.0,
+        3.0,
+        2.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae11.dat",
+        "dae21.dat",
+        "dae31.dat",
+        "dae41.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 958.8788481699316,
+      "cruise_speed_m_s": 10.453563220429992,
+      "drag_power_W": 249.9999999973679
+    },
+    {
+      "evaluation": 28,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.85,
+        1.0,
+        0.9,
+        0.8,
+        0.5499999999999999
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        2.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae11.dat",
+        "dae11.dat",
+        "dae31.dat",
+        "dae41.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 964.1629935914796,
+      "cruise_speed_m_s": 10.864452824190977,
+      "drag_power_W": 249.99998796278373
+    },
+    {
+      "evaluation": 29,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.85,
+        1.0,
+        0.9,
+        0.8,
+        0.5499999999999999
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        2.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae11.dat",
+        "dae31.dat",
+        "dae31.dat",
+        "dae41.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 971.9685857489786,
+      "cruise_speed_m_s": 10.792930753761361,
+      "drag_power_W": 249.99999997709438
+    },
+    {
+      "evaluation": 30,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.85,
+        1.0,
+        0.9,
+        0.8,
+        0.5499999999999999
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        2.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae11.dat",
+        "dae41.dat",
+        "dae31.dat",
+        "dae41.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 955.8789014165338,
+      "cruise_speed_m_s": 11.502592417189575,
+      "drag_power_W": 249.99999869588086
+    },
+    {
+      "evaluation": 31,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.85,
+        1.0,
+        0.9,
+        0.8,
+        0.5499999999999999
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        2.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae11.dat",
+        "dae51.dat",
+        "dae31.dat",
+        "dae41.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 971.619223806728,
+      "cruise_speed_m_s": 11.276462847509082,
+      "drag_power_W": 249.9999995135282
+    },
+    {
+      "evaluation": 32,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.85,
+        0.85,
+        0.75,
+        0.8,
+        0.5499999999999999
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        2.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae11.dat",
+        "dae21.dat",
+        "dae31.dat",
+        "dae41.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 978.3490268971871,
+      "cruise_speed_m_s": 11.50387934604888,
+      "drag_power_W": 249.9999987845593
+    },
+    {
+      "evaluation": 33,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.85,
+        0.85,
+        1.05,
+        0.8,
+        0.5499999999999999
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        2.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae11.dat",
+        "dae21.dat",
+        "dae31.dat",
+        "dae41.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 961.4609967588324,
+      "cruise_speed_m_s": 10.942099713688238,
+      "drag_power_W": 250.00000938177124
+    },
+    {
+      "evaluation": 34,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.85,
+        0.85,
+        0.9,
+        0.8,
+        0.5499999999999999
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        1.0,
+        2.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae11.dat",
+        "dae21.dat",
+        "dae31.dat",
+        "dae41.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 962.5578138248878,
+      "cruise_speed_m_s": 11.513473701065577,
+      "drag_power_W": 249.99999839178696
+    },
+    {
+      "evaluation": 35,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.85,
+        0.85,
+        0.9,
+        0.8,
+        0.5499999999999999
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        5.0,
+        2.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae11.dat",
+        "dae21.dat",
+        "dae31.dat",
+        "dae41.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 961.0970359942813,
+      "cruise_speed_m_s": 10.846863700933731,
+      "drag_power_W": 249.9999999929232
+    },
+    {
+      "evaluation": 36,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.85,
+        0.85,
+        0.9,
+        0.8,
+        0.5499999999999999
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        2.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae11.dat",
+        "dae21.dat",
+        "dae11.dat",
+        "dae41.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 965.335812313204,
+      "cruise_speed_m_s": 11.290555503439641,
+      "drag_power_W": 249.9999948785594
+    },
+    {
+      "evaluation": 37,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.85,
+        0.85,
+        0.9,
+        0.8,
+        0.5499999999999999
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        2.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae11.dat",
+        "dae21.dat",
+        "dae21.dat",
+        "dae41.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 971.6259546192828,
+      "cruise_speed_m_s": 11.317340371229314,
+      "drag_power_W": 249.99999544353773
+    },
+    {
+      "evaluation": 38,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.85,
+        0.85,
+        0.9,
+        0.8,
+        0.5499999999999999
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        2.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae11.dat",
+        "dae21.dat",
+        "dae41.dat",
+        "dae41.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 956.6409116664796,
+      "cruise_speed_m_s": 11.792495500636122,
+      "drag_power_W": 249.99999999948193
+    },
+    {
+      "evaluation": 39,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.85,
+        0.85,
+        0.9,
+        0.8,
+        0.5499999999999999
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        2.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae11.dat",
+        "dae21.dat",
+        "dae51.dat",
+        "dae41.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 974.0690329345833,
+      "cruise_speed_m_s": 11.641975754321793,
+      "drag_power_W": 249.9999880751945
+    },
+    {
+      "evaluation": 40,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.85,
+        0.85,
+        0.75,
+        0.65,
+        0.5499999999999999
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        2.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae11.dat",
+        "dae21.dat",
+        "dae31.dat",
+        "dae41.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 971.0238735884337,
+      "cruise_speed_m_s": 11.589666510350295,
+      "drag_power_W": 249.9999928067583
+    },
+    {
+      "evaluation": 41,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.85,
+        0.85,
+        0.75,
+        0.9500000000000001,
+        0.5499999999999999
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        2.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae11.dat",
+        "dae21.dat",
+        "dae31.dat",
+        "dae41.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 980.5371590063801,
+      "cruise_speed_m_s": 11.40527222802403,
+      "drag_power_W": 250.00000661320394
+    },
+    {
+      "evaluation": 42,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.85,
+        0.85,
+        0.75,
+        0.8,
+        0.5499999999999999
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        0.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae11.dat",
+        "dae21.dat",
+        "dae31.dat",
+        "dae41.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 948.7231002188652,
+      "cruise_speed_m_s": 11.578288514735648,
+      "drag_power_W": 249.99999431181772
+    },
+    {
+      "evaluation": 43,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.85,
+        0.85,
+        0.75,
+        0.8,
+        0.5499999999999999
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        4.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae11.dat",
+        "dae21.dat",
+        "dae31.dat",
+        "dae41.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 987.8633230597915,
+      "cruise_speed_m_s": 11.335847644105913,
+      "drag_power_W": 249.9999958128874
+    },
+    {
+      "evaluation": 44,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.85,
+        0.85,
+        0.75,
+        0.8,
+        0.5499999999999999
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        2.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae11.dat",
+        "dae21.dat",
+        "dae31.dat",
+        "dae11.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 976.4577693874987,
+      "cruise_speed_m_s": 11.163789246827525,
+      "drag_power_W": 249.999996573652
+    },
+    {
+      "evaluation": 45,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.85,
+        0.85,
+        0.75,
+        0.8,
+        0.5499999999999999
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        2.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae11.dat",
+        "dae21.dat",
+        "dae31.dat",
+        "dae21.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 979.8871461600562,
+      "cruise_speed_m_s": 11.173688934151334,
+      "drag_power_W": 249.99999630765814
+    },
+    {
+      "evaluation": 46,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.85,
+        0.85,
+        0.75,
+        0.8,
+        0.5499999999999999
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        2.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae11.dat",
+        "dae21.dat",
+        "dae31.dat",
+        "dae31.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 980.1345579229309,
+      "cruise_speed_m_s": 11.1106715889573,
+      "drag_power_W": 250.00000134866124
+    },
+    {
+      "evaluation": 47,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.85,
+        0.85,
+        0.75,
+        0.8,
+        0.5499999999999999
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        2.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae11.dat",
+        "dae21.dat",
+        "dae31.dat",
+        "dae51.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 989.7034796006238,
+      "cruise_speed_m_s": 11.41768732171099,
+      "drag_power_W": 249.9999999909065
+    },
+    {
+      "evaluation": 48,
+      "aircraft_incidence_deg": -1.5,
+      "chords_m": [
+        0.85,
+        0.85,
+        0.75,
+        0.8,
+        0.5499999999999999
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        2.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae11.dat",
+        "dae21.dat",
+        "dae31.dat",
+        "dae51.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 958.1273370485553,
+      "cruise_speed_m_s": 12.265896285035646,
+      "drag_power_W": 249.99999999661145
+    },
+    {
+      "evaluation": 49,
+      "aircraft_incidence_deg": 1.5,
+      "chords_m": [
+        0.85,
+        0.85,
+        0.75,
+        0.8,
+        0.5499999999999999
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        2.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae11.dat",
+        "dae21.dat",
+        "dae31.dat",
+        "dae51.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 985.4524714519547,
+      "cruise_speed_m_s": 10.584972755681347,
+      "drag_power_W": 249.99999999755727
+    },
+    {
+      "evaluation": 50,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.85,
+        0.85,
+        0.75,
+        0.65,
+        0.5499999999999999
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        2.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae11.dat",
+        "dae21.dat",
+        "dae31.dat",
+        "dae51.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 985.8790476501947,
+      "cruise_speed_m_s": 11.537207040760562,
+      "drag_power_W": 249.99999680212125
+    },
+    {
+      "evaluation": 51,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.85,
+        0.85,
+        0.75,
+        0.9500000000000001,
+        0.5499999999999999
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        2.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae11.dat",
+        "dae21.dat",
+        "dae31.dat",
+        "dae51.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 988.5933381385885,
+      "cruise_speed_m_s": 11.284627027952439,
+      "drag_power_W": 249.999996085273
+    },
+    {
+      "evaluation": 52,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.85,
+        0.85,
+        0.75,
+        0.8,
+        0.5499999999999999
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        0.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae11.dat",
+        "dae21.dat",
+        "dae31.dat",
+        "dae51.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 972.4956302514394,
+      "cruise_speed_m_s": 11.546209362802028,
+      "drag_power_W": 249.99999657162263
+    },
+    {
+      "evaluation": 53,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.85,
+        0.85,
+        0.75,
+        0.8,
+        0.5499999999999999
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        4.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae11.dat",
+        "dae21.dat",
+        "dae31.dat",
+        "dae51.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 990.515759565503,
+      "cruise_speed_m_s": 11.206915159135004,
+      "drag_power_W": 249.99999581595466
+    },
+    {
+      "evaluation": 54,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.7,
+        0.85,
+        0.75,
+        0.8,
+        0.5499999999999999
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        4.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae11.dat",
+        "dae21.dat",
+        "dae31.dat",
+        "dae51.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 991.144330103677,
+      "cruise_speed_m_s": 11.404342432047153,
+      "drag_power_W": 250.00000462766292
+    },
+    {
+      "evaluation": 55,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        1.0,
+        0.85,
+        0.75,
+        0.8,
+        0.5499999999999999
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        4.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae11.dat",
+        "dae21.dat",
+        "dae31.dat",
+        "dae51.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 982.7548315245217,
+      "cruise_speed_m_s": 10.990030337424876,
+      "drag_power_W": 249.9999966149937
+    },
+    {
+      "evaluation": 56,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.85,
+        0.85,
+        0.75,
+        0.8,
+        0.5499999999999999
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        4.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae21.dat",
+        "dae21.dat",
+        "dae31.dat",
+        "dae51.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 993.0720666386709,
+      "cruise_speed_m_s": 11.222430089538387,
+      "drag_power_W": 249.99999885204468
+    },
+    {
+      "evaluation": 57,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.85,
+        0.85,
+        0.75,
+        0.8,
+        0.5499999999999999
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        4.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae31.dat",
+        "dae21.dat",
+        "dae31.dat",
+        "dae51.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 992.7024827707866,
+      "cruise_speed_m_s": 11.171844113547344,
+      "drag_power_W": 249.9999979376529
+    },
+    {
+      "evaluation": 58,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.85,
+        0.85,
+        0.75,
+        0.8,
+        0.5499999999999999
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        4.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae41.dat",
+        "dae21.dat",
+        "dae31.dat",
+        "dae51.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 984.1495006707945,
+      "cruise_speed_m_s": 11.502838977598138,
+      "drag_power_W": 249.99999873972544
+    },
+    {
+      "evaluation": 59,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.85,
+        0.85,
+        0.75,
+        0.8,
+        0.5499999999999999
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        4.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae51.dat",
+        "dae21.dat",
+        "dae31.dat",
+        "dae51.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 992.1704409258841,
+      "cruise_speed_m_s": 11.400711852716523,
+      "drag_power_W": 250.00000116919466
+    },
+    {
+      "evaluation": 60,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.85,
+        0.7,
+        0.75,
+        0.8,
+        0.5499999999999999
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        4.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae21.dat",
+        "dae21.dat",
+        "dae31.dat",
+        "dae51.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 984.6840141076242,
+      "cruise_speed_m_s": 11.52882443774163,
+      "drag_power_W": 249.99999787966962
+    },
+    {
+      "evaluation": 61,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.85,
+        1.0,
+        0.75,
+        0.8,
+        0.5499999999999999
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        4.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae21.dat",
+        "dae21.dat",
+        "dae31.dat",
+        "dae51.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 991.4464021504805,
+      "cruise_speed_m_s": 10.903438175226817,
+      "drag_power_W": 250.0000172348334
+    },
+    {
+      "evaluation": 62,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.85,
+        0.85,
+        0.75,
+        0.8,
+        0.5499999999999999
+      ],
+      "twists_deg": [
+        6.0,
+        2.0,
+        3.0,
+        4.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae21.dat",
+        "dae21.dat",
+        "dae31.dat",
+        "dae51.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 980.5173971825743,
+      "cruise_speed_m_s": 11.547870355801619,
+      "drag_power_W": 249.9999964025403
+    },
+    {
+      "evaluation": 63,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.85,
+        0.85,
+        0.75,
+        0.8,
+        0.5499999999999999
+      ],
+      "twists_deg": [
+        6.0,
+        6.0,
+        3.0,
+        4.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae21.dat",
+        "dae21.dat",
+        "dae31.dat",
+        "dae51.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 990.9247645137858,
+      "cruise_speed_m_s": 10.855942352108954,
+      "drag_power_W": 249.99999999331973
+    },
+    {
+      "evaluation": 64,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.85,
+        0.85,
+        0.75,
+        0.8,
+        0.5499999999999999
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        4.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae21.dat",
+        "dae11.dat",
+        "dae31.dat",
+        "dae51.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 985.6995767194668,
+      "cruise_speed_m_s": 11.184821471714502,
+      "drag_power_W": 249.99999606979577
+    },
+    {
+      "evaluation": 65,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.85,
+        0.85,
+        0.75,
+        0.8,
+        0.5499999999999999
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        4.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae21.dat",
+        "dae31.dat",
+        "dae31.dat",
+        "dae51.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 998.1351090809424,
+      "cruise_speed_m_s": 11.148800560171225,
+      "drag_power_W": 249.99999860962032
+    },
+    {
+      "evaluation": 66,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.85,
+        0.85,
+        0.75,
+        0.8,
+        0.5499999999999999
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        4.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae21.dat",
+        "dae41.dat",
+        "dae31.dat",
+        "dae51.dat",
+        "dae51.dat"
+      ],
+      "valid": false,
+      "error": "No supported positive-slope drag-power root within cruise-speed bounds."
+    },
+    {
+      "evaluation": 67,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.85,
+        0.85,
+        0.75,
+        0.8,
+        0.5499999999999999
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        4.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae21.dat",
+        "dae51.dat",
+        "dae31.dat",
+        "dae51.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 984.9985169926033,
+      "cruise_speed_m_s": 11.528377924205527,
+      "drag_power_W": 249.99999745183962
+    },
+    {
+      "evaluation": 68,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.85,
+        0.85,
+        0.75,
+        0.8,
+        0.5
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        4.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae21.dat",
+        "dae31.dat",
+        "dae31.dat",
+        "dae51.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 999.2210095524158,
+      "cruise_speed_m_s": 11.169408912782481,
+      "drag_power_W": 249.9999982565293
+    },
+    {
+      "evaluation": 69,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.85,
+        0.85,
+        0.75,
+        0.8,
+        0.7
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        4.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae21.dat",
+        "dae31.dat",
+        "dae31.dat",
+        "dae51.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 993.6274918750952,
+      "cruise_speed_m_s": 11.083503666547095,
+      "drag_power_W": 250.0000022477615
+    },
+    {
+      "evaluation": 70,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.85,
+        0.85,
+        0.75,
+        0.8,
+        0.5499999999999999
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        4.0,
+        -1.0
+      ],
+      "airfoils": [
+        "dae21.dat",
+        "dae31.dat",
+        "dae31.dat",
+        "dae51.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 997.2024761221145,
+      "cruise_speed_m_s": 11.21689379218363,
+      "drag_power_W": 249.99999743669952
+    },
+    {
+      "evaluation": 71,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.85,
+        0.85,
+        0.75,
+        0.8,
+        0.5499999999999999
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        4.0,
+        3.0
+      ],
+      "airfoils": [
+        "dae21.dat",
+        "dae31.dat",
+        "dae31.dat",
+        "dae51.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 992.8885442381662,
+      "cruise_speed_m_s": 11.047771985519793,
+      "drag_power_W": 250.00000411540657
+    },
+    {
+      "evaluation": 72,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.85,
+        0.85,
+        0.75,
+        0.8,
+        0.5499999999999999
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        4.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae21.dat",
+        "dae31.dat",
+        "dae31.dat",
+        "dae51.dat",
+        "dae11.dat"
+      ],
+      "valid": true,
+      "lift_N": 982.8703539731116,
+      "cruise_speed_m_s": 11.005423454991856,
+      "drag_power_W": 250.0000068789852
+    },
+    {
+      "evaluation": 73,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.85,
+        0.85,
+        0.75,
+        0.8,
+        0.5499999999999999
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        4.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae21.dat",
+        "dae31.dat",
+        "dae31.dat",
+        "dae51.dat",
+        "dae21.dat"
+      ],
+      "valid": true,
+      "lift_N": 983.1453264068126,
+      "cruise_speed_m_s": 11.003769268889883,
+      "drag_power_W": 250.00000761882217
+    },
+    {
+      "evaluation": 74,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.85,
+        0.85,
+        0.75,
+        0.8,
+        0.5499999999999999
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        4.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae21.dat",
+        "dae31.dat",
+        "dae31.dat",
+        "dae51.dat",
+        "dae31.dat"
+      ],
+      "valid": true,
+      "lift_N": 979.9613575108872,
+      "cruise_speed_m_s": 10.964482107399732,
+      "drag_power_W": 249.99998624394965
+    },
+    {
+      "evaluation": 75,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.85,
+        0.85,
+        0.75,
+        0.8,
+        0.5499999999999999
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        4.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae21.dat",
+        "dae31.dat",
+        "dae31.dat",
+        "dae51.dat",
+        "dae41.dat"
+      ],
+      "valid": true,
+      "lift_N": 998.5527573578778,
+      "cruise_speed_m_s": 11.20092024120475,
+      "drag_power_W": 249.9999974676168
+    },
+    {
+      "evaluation": 76,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.85,
+        0.85,
+        0.6,
+        0.8,
+        0.5
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        4.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae21.dat",
+        "dae31.dat",
+        "dae31.dat",
+        "dae51.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 992.7562329411845,
+      "cruise_speed_m_s": 11.402746523794502,
+      "drag_power_W": 250.00000341174646
+    },
+    {
+      "evaluation": 77,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.85,
+        0.85,
+        0.9,
+        0.8,
+        0.5
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        4.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae21.dat",
+        "dae31.dat",
+        "dae31.dat",
+        "dae51.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 996.7247399004524,
+      "cruise_speed_m_s": 10.918132708736515,
+      "drag_power_W": 250.00000985046069
+    },
+    {
+      "evaluation": 78,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.85,
+        0.85,
+        0.75,
+        0.8,
+        0.5
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        1.0,
+        4.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae21.dat",
+        "dae31.dat",
+        "dae31.dat",
+        "dae51.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 987.4821413837494,
+      "cruise_speed_m_s": 11.396603051205348,
+      "drag_power_W": 249.9999993850195
+    },
+    {
+      "evaluation": 79,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.85,
+        0.85,
+        0.75,
+        0.8,
+        0.5
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        5.0,
+        4.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae21.dat",
+        "dae31.dat",
+        "dae31.dat",
+        "dae51.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 994.124823237454,
+      "cruise_speed_m_s": 10.873767571141268,
+      "drag_power_W": 249.99999440924867
+    },
+    {
+      "evaluation": 80,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.85,
+        0.85,
+        0.75,
+        0.8,
+        0.5
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        4.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae21.dat",
+        "dae31.dat",
+        "dae11.dat",
+        "dae51.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 985.7292937672116,
+      "cruise_speed_m_s": 11.184311802155891,
+      "drag_power_W": 249.999997953449
+    },
+    {
+      "evaluation": 81,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.85,
+        0.85,
+        0.75,
+        0.8,
+        0.5
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        4.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae21.dat",
+        "dae31.dat",
+        "dae21.dat",
+        "dae51.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 993.576678290963,
+      "cruise_speed_m_s": 11.221667414574668,
+      "drag_power_W": 249.99999745184982
+    },
+    {
+      "evaluation": 82,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.85,
+        0.85,
+        0.75,
+        0.8,
+        0.5
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        4.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae21.dat",
+        "dae31.dat",
+        "dae41.dat",
+        "dae51.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 966.417512996809,
+      "cruise_speed_m_s": 11.548703497842595,
+      "drag_power_W": 249.99999603820382
+    },
+    {
+      "evaluation": 83,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.85,
+        0.85,
+        0.75,
+        0.8,
+        0.5
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        4.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae21.dat",
+        "dae31.dat",
+        "dae51.dat",
+        "dae51.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 987.8906503678464,
+      "cruise_speed_m_s": 11.455516503203585,
+      "drag_power_W": 249.99999974631552
+    },
+    {
+      "evaluation": 84,
+      "aircraft_incidence_deg": -1.5,
+      "chords_m": [
+        0.85,
+        0.85,
+        0.75,
+        0.8,
+        0.5
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        4.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae21.dat",
+        "dae31.dat",
+        "dae31.dat",
+        "dae51.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 988.4911150628942,
+      "cruise_speed_m_s": 12.044526066202112,
+      "drag_power_W": 249.99999999786647
+    },
+    {
+      "evaluation": 85,
+      "aircraft_incidence_deg": 1.5,
+      "chords_m": [
+        0.85,
+        0.85,
+        0.75,
+        0.8,
+        0.5
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        4.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae21.dat",
+        "dae31.dat",
+        "dae31.dat",
+        "dae51.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 983.4723516592018,
+      "cruise_speed_m_s": 10.35761415599451,
+      "drag_power_W": 249.99999999877573
+    },
+    {
+      "evaluation": 86,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.85,
+        0.85,
+        0.75,
+        0.65,
+        0.5
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        4.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae21.dat",
+        "dae31.dat",
+        "dae31.dat",
+        "dae51.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 1001.7216295851504,
+      "cruise_speed_m_s": 11.336954415312922,
+      "drag_power_W": 249.99999754586096
+    },
+    {
+      "evaluation": 87,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.85,
+        0.85,
+        0.75,
+        0.9500000000000001,
+        0.5
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        4.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae21.dat",
+        "dae31.dat",
+        "dae31.dat",
+        "dae51.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 992.0835226746315,
+      "cruise_speed_m_s": 10.993695853630799,
+      "drag_power_W": 250.0000078202819
+    },
+    {
+      "evaluation": 88,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.85,
+        0.85,
+        0.75,
+        0.8,
+        0.5
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        2.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae21.dat",
+        "dae31.dat",
+        "dae31.dat",
+        "dae51.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 997.2976165015598,
+      "cruise_speed_m_s": 11.367477174333375,
+      "drag_power_W": 250.00000000084032
+    },
+    {
+      "evaluation": 89,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.85,
+        0.85,
+        0.75,
+        0.8,
+        0.5
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        6.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae21.dat",
+        "dae31.dat",
+        "dae31.dat",
+        "dae51.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 988.8809563467372,
+      "cruise_speed_m_s": 10.91686265474119,
+      "drag_power_W": 249.99998408699932
+    },
+    {
+      "evaluation": 90,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.85,
+        0.85,
+        0.75,
+        0.8,
+        0.5
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        4.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae21.dat",
+        "dae31.dat",
+        "dae31.dat",
+        "dae11.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 980.577588927318,
+      "cruise_speed_m_s": 10.900081266324399,
+      "drag_power_W": 250.00001799952307
+    },
+    {
+      "evaluation": 91,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.85,
+        0.85,
+        0.75,
+        0.8,
+        0.5
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        4.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae21.dat",
+        "dae31.dat",
+        "dae31.dat",
+        "dae21.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 986.2847984556707,
+      "cruise_speed_m_s": 10.925222954088978,
+      "drag_power_W": 250.00001662055743
+    },
+    {
+      "evaluation": 92,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.85,
+        0.85,
+        0.75,
+        0.8,
+        0.5
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        4.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae21.dat",
+        "dae31.dat",
+        "dae31.dat",
+        "dae31.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 985.207616011366,
+      "cruise_speed_m_s": 10.86223106590469,
+      "drag_power_W": 249.99999215609498
+    },
+    {
+      "evaluation": 93,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.85,
+        0.85,
+        0.75,
+        0.8,
+        0.5
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        4.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae21.dat",
+        "dae31.dat",
+        "dae31.dat",
+        "dae41.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 995.7427365258143,
+      "cruise_speed_m_s": 11.289348924312181,
+      "drag_power_W": 249.99999738994583
+    },
+    {
+      "evaluation": 94,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.85,
+        0.85,
+        0.75,
+        0.65,
+        0.65
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        4.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae21.dat",
+        "dae31.dat",
+        "dae31.dat",
+        "dae51.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 998.2625546148831,
+      "cruise_speed_m_s": 11.272631744372694,
+      "drag_power_W": 249.999997403689
+    },
+    {
+      "evaluation": 95,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.85,
+        0.85,
+        0.75,
+        0.65,
+        0.5
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        4.0,
+        -1.0
+      ],
+      "airfoils": [
+        "dae21.dat",
+        "dae31.dat",
+        "dae31.dat",
+        "dae51.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 998.9376703137256,
+      "cruise_speed_m_s": 11.389722011933959,
+      "drag_power_W": 250.00000000000395
+    },
+    {
+      "evaluation": 96,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.85,
+        0.85,
+        0.75,
+        0.65,
+        0.5
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        4.0,
+        3.0
+      ],
+      "airfoils": [
+        "dae21.dat",
+        "dae31.dat",
+        "dae31.dat",
+        "dae51.dat",
+        "dae51.dat"
+      ],
+      "valid": true,
+      "lift_N": 998.6848844698266,
+      "cruise_speed_m_s": 11.252641281511737,
+      "drag_power_W": 249.99999706680592
+    },
+    {
+      "evaluation": 97,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.85,
+        0.85,
+        0.75,
+        0.65,
+        0.5
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        4.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae21.dat",
+        "dae31.dat",
+        "dae31.dat",
+        "dae51.dat",
+        "dae11.dat"
+      ],
+      "valid": true,
+      "lift_N": 987.7755985253667,
+      "cruise_speed_m_s": 11.20418373758565,
+      "drag_power_W": 249.99999689979413
+    },
+    {
+      "evaluation": 98,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.85,
+        0.85,
+        0.75,
+        0.65,
+        0.5
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        4.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae21.dat",
+        "dae31.dat",
+        "dae31.dat",
+        "dae51.dat",
+        "dae21.dat"
+      ],
+      "valid": true,
+      "lift_N": 988.88069188709,
+      "cruise_speed_m_s": 11.20725180632112,
+      "drag_power_W": 249.99999712726787
+    },
+    {
+      "evaluation": 99,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.85,
+        0.85,
+        0.75,
+        0.65,
+        0.5
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        4.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae21.dat",
+        "dae31.dat",
+        "dae31.dat",
+        "dae51.dat",
+        "dae31.dat"
+      ],
+      "valid": true,
+      "lift_N": 986.4753538178888,
+      "cruise_speed_m_s": 11.17385466204676,
+      "drag_power_W": 249.99999769722893
+    },
+    {
+      "evaluation": 100,
+      "aircraft_incidence_deg": 0.0,
+      "chords_m": [
+        0.85,
+        0.85,
+        0.75,
+        0.65,
+        0.5
+      ],
+      "twists_deg": [
+        6.0,
+        4.0,
+        3.0,
+        4.0,
+        1.0
+      ],
+      "airfoils": [
+        "dae21.dat",
+        "dae31.dat",
+        "dae31.dat",
+        "dae51.dat",
+        "dae41.dat"
+      ],
+      "valid": true,
+      "lift_N": 1000.8264586501874,
+      "cruise_speed_m_s": 11.378035383817686,
+      "drag_power_W": 249.99999999704627
+    }
+  ],
+  "verification_rejections": [],
+  "verified_finalists": 8,
+  "evaluated_designs": 100,
+  "termination": "evaluation_budget",
+  "method": "multi-seed mixed coordinate search with fixed-power cruise-speed roots; local optimum only",
+  "reference_root_twist_deg": 6,
+  "power_definition": "(wing profile drag + wing induced drag) * true airspeed; no propulsive losses or other aircraft drag",
+  "status": "completed",
+  "settings": {
+    "power_W": 250.0,
+    "speed_bounds_m_s": [
+      5.0,
+      15.0
+    ],
+    "chord_bounds_m": [
+      0.5,
+      1.5
+    ],
+    "twist_bounds_deg": [
+      -5.0,
+      12.0
+    ],
+    "incidence_bounds_deg": [
+      -2.0,
+      8.0
+    ],
+    "max_evaluations": 100,
+    "seed": 1,
+    "search_modes": 24,
+    "verification_modes": 64,
+    "rho": 1.22,
+    "mu": 1.81e-05,
+    "power_rtol": 0.002
+  },
+  "template": {
+    "schema_version": 1,
+    "span_m": 17.0,
+    "alignment_fraction": 0.2,
+    "sections": [
+      {
+        "span_fraction": 0,
+        "chord_m": 1.0,
+        "twist_deg": 6,
+        "airfoil": "dae11.dat",
+        "offset_xz_m": [
+          0,
+          0
+        ]
+      },
+      {
+        "span_fraction": 0.3,
+        "chord_m": 1.0,
+        "twist_deg": 4,
+        "airfoil": "dae21.dat",
+        "offset_xz_m": [
+          0,
+          0
+        ]
+      },
+      {
+        "span_fraction": 0.6,
+        "chord_m": 0.9,
+        "twist_deg": 3,
+        "airfoil": "dae31.dat",
+        "offset_xz_m": [
+          0,
+          0
+        ]
+      },
+      {
+        "span_fraction": 0.8,
+        "chord_m": 0.8,
+        "twist_deg": 2,
+        "airfoil": "dae41.dat",
+        "offset_xz_m": [
+          -0.05,
+          0.05
+        ]
+      },
+      {
+        "span_fraction": 1.0,
+        "chord_m": 0.7,
+        "twist_deg": 1,
+        "airfoil": "dae51.dat",
+        "offset_xz_m": [
+          -0.1,
+          0.05
+        ]
+      }
+    ]
+  },
+  "polar_provenance": {
+    "flexfoil_version": "1.1.4",
+    "n_panels": 160,
+    "Ncrit": 9,
+    "Mach": 0,
+    "max_iter": 200,
+    "reynolds": [
+      150000.0,
+      250000.0,
+      450000.0,
+      650000.0,
+      850000.0,
+      1050000.0,
+      1700000.0
+    ],
+    "alphas": [
+      -10,
+      -9,
+      -8,
+      -7,
+      -6,
+      -5,
+      -4,
+      -3,
+      -2,
+      -1,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+    ],
+    "geometry_sha256": {
+      "dae11.dat": "e58561877ba871a141fbf3b5cbb8022ded64648209114f6322833b70b2ab542f",
+      "dae21.dat": "4bab3039e607fecb92972251225297a001dcefefbbea847e7afe23c7a3c6d27e",
+      "dae31.dat": "db4c14a426d88e284db32c4579f7ce813c9078679c4ece1cbdb652e625ff3cba",
+      "dae41.dat": "257e87fed1650e84c87f7192470d0ae4ca1c0148dafcc5af30f30baca1c10fd4",
+      "dae51.dat": "d773e61b571a62d032cec92dd05d853d1cb2a1f6311ccc8180b3b9169c68b371"
+    }
+  },
+  "verification": {
+    "replayed_drag_power_W": 249.99999758938068,
+    "refined_modes": 96,
+    "refined_drag_power_W": 249.9139649304034,
+    "refined_lift_N": 1001.8859534088807,
+    "lift_relative_change": 3.7719429792547955e-05
+  },
+  "active_bounds": [
+    {
+      "section": 4,
+      "variable": "chord_m",
+      "value": 0.5
+    }
+  ]
+}

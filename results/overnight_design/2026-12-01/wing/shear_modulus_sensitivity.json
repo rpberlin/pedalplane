@@ -1,0 +1,36 @@
+[
+  {
+    "G_GPa": 1.5,
+    "metrics": {
+      "mass_kg": 9.630336471142607,
+      "max_section_twist_deg": 4.681437788743645,
+      "max_main_vertical_displacement_m": 0.09584396751367483,
+      "tip_rise_m": 0.09584396751367483,
+      "max_wire_stress_MPa": 169.51900583500463,
+      "max_wire_tension_N": 532.5596633750957,
+      "max_spine_displacement_m": 0.12095502378522205,
+      "ideal_global_multiplier": 2.2267175445968275,
+      "maximum_nodal_rotation_deg": 7.928883500127673,
+      "positive_tangent": true,
+      "screen_5deg_pass": true,
+      "screen_2deg_pass": false
+    }
+  },
+  {
+    "G_GPa": 6.0,
+    "metrics": {
+      "mass_kg": 9.630336471142607,
+      "max_section_twist_deg": 1.556600383750674,
+      "max_main_vertical_displacement_m": 0.09519422452972376,
+      "tip_rise_m": 0.09519422452972376,
+      "max_wire_stress_MPa": 168.70596431329798,
+      "max_wire_tension_N": 530.0054181034387,
+      "max_spine_displacement_m": 0.09780241237512262,
+      "ideal_global_multiplier": 2.530485527054311,
+      "maximum_nodal_rotation_deg": 3.387890242132782,
+      "positive_tangent": true,
+      "screen_5deg_pass": true,
+      "screen_2deg_pass": true
+    }
+  }
+]

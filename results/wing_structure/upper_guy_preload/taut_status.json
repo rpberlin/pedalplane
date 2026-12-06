@@ -1,0 +1,10 @@
+{
+  "status": "completed",
+  "method": "Coarse search followed by fine-mesh preload bisection and independent 9/m verification",
+  "design": [
+    4.061564825202866,
+    7.206844834148308,
+    1109.9344557143386,
+    759.437891146831
+  ]
+}

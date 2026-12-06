@@ -1,0 +1,27 @@
+{
+  "phase": "completed",
+  "evaluated": 192,
+  "elapsed_seconds": 477.9271554580191,
+  "cruise": {
+    "speed_m_s": 11.211351739786174,
+    "aircraft_incidence_deg": -1.0897384388557185,
+    "drag_power_W": 250.00000478910158,
+    "lift_N": 1146.9653285008496,
+    "rho_kg_m3": 1.22,
+    "mu_Pa_s": 1.81e-05
+  },
+  "structure_refined": {
+    "mass_kg": 9.667331210062295,
+    "max_section_twist_deg": 3.2371932754196395,
+    "max_main_vertical_displacement_m": 0.11802333698692732,
+    "tip_rise_m": 0.11802333698692732,
+    "max_wire_stress_MPa": 181.57925409823542,
+    "max_wire_tension_N": 570.4480507193307,
+    "max_spine_displacement_m": 0.13216085329672095,
+    "ideal_global_multiplier": 2.063918155505709,
+    "maximum_nodal_rotation_deg": 6.065080111709415,
+    "positive_tangent": true,
+    "screen_5deg_pass": true,
+    "screen_2deg_pass": false
+  }
+}

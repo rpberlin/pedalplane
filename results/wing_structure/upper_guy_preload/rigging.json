@@ -1,0 +1,86 @@
+{
+  "source_wing": "/Users/ryanblanchard/myApplications/pedalplane/results/wing_structure/forward_shift_wire_drag/original/wing.json",
+  "mirrored_each_half": true,
+  "covering_areal_density_kg_m2": 0.05,
+  "external_guys": [
+    {
+      "spine": "front",
+      "station_m": 3.5,
+      "diameter_mm": 2.0,
+      "anchor_xyz_m": [
+        0,
+        0,
+        -1.5
+      ],
+      "unstretched_length_m": 3.8043804732442137,
+      "actual_ground_tension_N": 300.52298608857524,
+      "actual_cruise_tension_N": 493.5484231727172
+    },
+    {
+      "spine": "front",
+      "station_m": 7.5,
+      "diameter_mm": 2.0,
+      "anchor_xyz_m": [
+        0,
+        0,
+        -1.5
+      ],
+      "unstretched_length_m": 7.6462176448573915,
+      "actual_ground_tension_N": 37.877689197419286,
+      "actual_cruise_tension_N": 440.5391083730705
+    },
+    {
+      "spine": "rear",
+      "station_m": 4.0,
+      "diameter_mm": 1.5,
+      "anchor_xyz_m": [
+        0,
+        0,
+        -1.5
+      ],
+      "unstretched_length_m": 4.273054561961937,
+      "actual_ground_tension_N": 84.03404055603627,
+      "actual_cruise_tension_N": 254.84808118622107
+    },
+    {
+      "spine": "rear",
+      "station_m": 8.0,
+      "diameter_mm": 1.75,
+      "anchor_xyz_m": [
+        0,
+        0,
+        -1.5
+      ],
+      "unstretched_length_m": 8.132470528707822,
+      "actual_ground_tension_N": 120.0173601531014,
+      "actual_cruise_tension_N": 268.5177032085452
+    },
+    {
+      "spine": "front",
+      "station_m": 4.061564825202866,
+      "diameter_mm": 2.0,
+      "anchor_xyz_m": [
+        0,
+        0,
+        1
+      ],
+      "unstretched_length_m": 4.17548287469231,
+      "actual_ground_tension_N": 597.636654692858,
+      "actual_cruise_tension_N": 317.7142274884508
+    },
+    {
+      "spine": "rear",
+      "station_m": 7.206844834148308,
+      "diameter_mm": 1.75,
+      "anchor_xyz_m": [
+        0,
+        0,
+        1
+      ],
+      "unstretched_length_m": 7.270937128361513,
+      "actual_ground_tension_N": 376.2907847034349,
+      "actual_cruise_tension_N": 92.74755471344822
+    }
+  ],
+  "note": "Model rest lengths, not validated construction/rigging instructions; ideal fixed anchors and straight cable model."
+}

@@ -1,0 +1,33 @@
+{
+  "x": [
+    4.061564825202866,
+    7.206844834148308,
+    1183.9300860952944,
+    810.0670838899531
+  ],
+  "ground": {
+    "min_up_m": -0.11864037214045246,
+    "max_up_m": 0.04427449617169713,
+    "max_twist_deg": 3.8077905596039283,
+    "max_wire_stress_MPa": 199.45114138917035,
+    "upper_actual_tension_sum_N": 1020.4940573041854,
+    "covering_area_m2": 30.061908145328776,
+    "external_wire_drag_N": 0.0,
+    "total_drag_power_at_reference_speed_W": 184.86331164599432
+  },
+  "cruise": {
+    "min_up_m": -0.013855537241201813,
+    "max_up_m": 0.08557302049335051,
+    "max_twist_deg": 2.4795505087325918,
+    "max_wire_stress_MPa": 164.52983221082496,
+    "upper_actual_tension_sum_N": 456.78326767814457,
+    "covering_area_m2": 30.061908145328776,
+    "external_wire_drag_N": 9.595412369013742,
+    "total_drag_power_at_reference_speed_W": 281.5124899420357
+  },
+  "min_external_tension_N": 44.12699489081147,
+  "ground_multiplier": 2.3509736977613493,
+  "cruise_multiplier": 2.042676026451375,
+  "margin": 0.002751844923056801,
+  "score": -5.102470286520927
+}

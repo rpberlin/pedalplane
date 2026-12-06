@@ -1,0 +1,154 @@
+{
+  "rectangular_9m": {
+    "alpha_deg": 10.0,
+    "speed_m_s": 10.0,
+    "rho_kg_m3": 1.22,
+    "mu_Pa_s": 1.81e-05,
+    "span_m": 9.0,
+    "area_m2": 13.5,
+    "aspect_ratio": 6.0,
+    "lift_N": 1062.8068244347915,
+    "profile_drag_N": 6.340104793690244,
+    "induced_drag_N": 76.15430132847422,
+    "total_drag_N": 82.49440612216446,
+    "section_moment_Nm": -167.13025950067794,
+    "CL": 1.2905972367149867,
+    "CDi": 0.092476382912537,
+    "span_efficiency": 0.9555413912605446,
+    "planar_fourier_induced_drag_N": 76.15430132847422,
+    "offsets_included": false,
+    "offset_core_fraction": 0.05,
+    "offset_induced_drag_correction_N": 0.0,
+    "nonlinear_residual": 6.661338147750939e-16,
+    "n_modes": 64,
+    "lift_integration_error_N": 1.3809581787427305e-05,
+    "induced_drag_integration_error_N": 3.7137675406029302e-06,
+    "effective_alpha_range_deg": [
+      -5.381748997132144,
+      7.1462253986618975
+    ],
+    "negative_lift_slope_points": 0,
+    "max_dense_cl_residual": 0.01796377346484952,
+    "dense_cl_residual_rms": 0.0001415916834197867,
+    "warnings": [],
+    "note": "Symmetric Fourier lifting-line with small-offset 3D horseshoe correction; CM is about each local quarter-chord, not an aircraft trim moment.",
+    "quadrature_induced_drag_relative_change": 0.0,
+    "quadrature_profile_drag_relative_change": 1.5654214908980892e-06,
+    "grid_lift_relative_change": 1.928890653970276e-06,
+    "grid_induced_drag_relative_change": 3.346389118937282e-06,
+    "sections": [
+      {
+        "span_fraction": 0.0,
+        "chord_m": 1.5,
+        "twist_deg": 0.0,
+        "airfoil": "dae11.dat",
+        "offset_xz_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "span_fraction": 1.0,
+        "chord_m": 1.5,
+        "twist_deg": 0.0,
+        "airfoil": "dae11.dat",
+        "offset_xz_m": [
+          0.0,
+          0.0
+        ]
+      }
+    ]
+  },
+  "tapered_17m": {
+    "alpha_deg": 10.0,
+    "speed_m_s": 10.0,
+    "rho_kg_m3": 1.22,
+    "mu_Pa_s": 1.81e-05,
+    "span_m": 17.0,
+    "area_m2": 15.385000000000002,
+    "aspect_ratio": 18.78453038674033,
+    "lift_N": 1479.0322069678073,
+    "profile_drag_N": 29.884275193799077,
+    "induced_drag_N": 42.29717781559463,
+    "total_drag_N": 72.1814530093937,
+    "section_moment_Nm": -81.11805283335289,
+    "CL": 1.5759785259943495,
+    "CDi": 0.04506963650521279,
+    "span_efficiency": 0.9338267725187628,
+    "planar_fourier_induced_drag_N": 41.17147570216225,
+    "offsets_included": true,
+    "offset_core_fraction": 0.05,
+    "offset_induced_drag_correction_N": 1.1257021134323821,
+    "nonlinear_residual": 8.881784197001252e-16,
+    "n_modes": 64,
+    "lift_integration_error_N": 2.4454483991576126e-05,
+    "induced_drag_integration_error_N": null,
+    "effective_alpha_range_deg": [
+      -3.7480268758043103,
+      14.975312523931864
+    ],
+    "negative_lift_slope_points": 30,
+    "max_dense_cl_residual": 0.030169934560369177,
+    "dense_cl_residual_rms": 0.0006935162526378152,
+    "warnings": [
+      "Negative local lift slope: partly stalled polar branch; steady lifting-line prediction is provisional."
+    ],
+    "note": "Symmetric Fourier lifting-line with small-offset 3D horseshoe correction; CM is about each local quarter-chord, not an aircraft trim moment.",
+    "quadrature_induced_drag_relative_change": 4.077494495876404e-05,
+    "quadrature_profile_drag_relative_change": 1.2258706149714171e-05,
+    "grid_lift_relative_change": 3.7750664617096176e-05,
+    "grid_induced_drag_relative_change": 0.0006768167809949561,
+    "sections": [
+      {
+        "span_fraction": 0,
+        "chord_m": 1.0,
+        "twist_deg": 6,
+        "airfoil": "dae11.dat",
+        "offset_xz_m": [
+          0,
+          0
+        ]
+      },
+      {
+        "span_fraction": 0.3,
+        "chord_m": 1.0,
+        "twist_deg": 4,
+        "airfoil": "dae21.dat",
+        "offset_xz_m": [
+          0,
+          0
+        ]
+      },
+      {
+        "span_fraction": 0.6,
+        "chord_m": 0.9,
+        "twist_deg": 3,
+        "airfoil": "dae31.dat",
+        "offset_xz_m": [
+          0,
+          0
+        ]
+      },
+      {
+        "span_fraction": 0.8,
+        "chord_m": 0.8,
+        "twist_deg": 2,
+        "airfoil": "dae41.dat",
+        "offset_xz_m": [
+          -0.05,
+          0.05
+        ]
+      },
+      {
+        "span_fraction": 1.0,
+        "chord_m": 0.7,
+        "twist_deg": 1,
+        "airfoil": "dae51.dat",
+        "offset_xz_m": [
+          -0.1,
+          0.05
+        ]
+      }
+    ]
+  }
+}

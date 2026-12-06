@@ -1,0 +1,87 @@
+{
+  "method": "Stepped Euler\u2013Bernoulli beam eigenvalue screen with consistent geometric stiffness.",
+  "elements": 120,
+  "root_boundary": "Fixed displacement and rotation, matching structural solver; free tube end.",
+  "root_compression_N": 1211.3385440382,
+  "cases": {
+    "no_lateral_wire_restraint": {
+      "critical_load_multiplier": 0.2621607743248138,
+      "current_state_below_linear_buckling": false,
+      "eigen_equation_relative_residual": 1.8510157080763555e-09
+    },
+    "fore_aft_with_taut_wire_restraint": {
+      "critical_load_multiplier": 0.6987165924627475,
+      "current_state_below_linear_buckling": false,
+      "eigen_equation_relative_residual": 9.641293843040972e-10
+    },
+    "vertical_with_wire_restraint": {
+      "critical_load_multiplier": 3.18857049987135,
+      "current_state_below_linear_buckling": true,
+      "eigen_equation_relative_residual": 8.818919486067571e-11
+    }
+  },
+  "wire_tangent_stiffness": [
+    {
+      "attach_y_m": 5.0,
+      "compression_N": 646.6889835587754,
+      "vertical_material_stiffness_N_m": 10175.50154919524,
+      "vertical_geometric_stiffness_N_m": 118.40365575934045,
+      "foreaft_geometric_stiffness_N_m": 129.33779671175506
+    },
+    {
+      "attach_y_m": 7.5,
+      "compression_N": 564.6495604794247,
+      "vertical_material_stiffness_N_m": 1921.9245981334523,
+      "vertical_geometric_stiffness_N_m": 72.15527247365137,
+      "foreaft_geometric_stiffness_N_m": 75.2866080639233
+    }
+  ],
+  "ideal_pin_supported_bay_checks": [
+    {
+      "start_m": 0.0,
+      "end_m": 5.0,
+      "assumed_effective_length_factor": 1.0,
+      "minimum_EI_Nm2": 2247.218924224623,
+      "maximum_compression_N": 1211.3385440382,
+      "pin_ended_Euler_load_N": 887.1664713895453,
+      "critical_to_demand_ratio": 0.7323852409022066
+    },
+    {
+      "start_m": 5.0,
+      "end_m": 7.5,
+      "assumed_effective_length_factor": 1.0,
+      "minimum_EI_Nm2": 2247.218924224623,
+      "maximum_compression_N": 564.6495604794247,
+      "pin_ended_Euler_load_N": 3548.6658855581813,
+      "critical_to_demand_ratio": 6.28472265619959
+    }
+  ],
+  "current_state_with_modeled_wire_restraint_stable": false,
+  "limitations": [
+    "Linear ideal-geometry buckling only; critical multiplier is not an allowable load or certified safety factor.",
+    "Uses saved cruise compression and cable tension. Both scale with the multiplier while cable direction and axial material tangent stiffness stay frozen.",
+    "Includes elastic wire axial restraint vertically and tension-induced geometric restraint vertically and fore-aft; zero-wire-restraint case is a conservative comparison.",
+    "Current bending, imperfections, axial shortening, joint compliance, tube ovalization/local shell buckling, composite compression failure and skin stiffness are omitted.",
+    "Ribs alone are not lateral supports: no stabilizing covering or rib-to-ground structure has been specified.",
+    "Ideal pin-ended bay checks do not prove that the real wire restraint is rigid or adequate.",
+    "The uncompressed span beyond the last wire is retained, but the rigid 212 mm tip cap is omitted because it adds no buckling stiffness or compression."
+  ],
+  "status": "fails_global_buckling_screen",
+  "refined_cases": {
+    "no_lateral_wire_restraint": {
+      "critical_load_multiplier": 0.2621607698067122,
+      "current_state_below_linear_buckling": false,
+      "eigen_equation_relative_residual": 2.3895081020937807e-08
+    },
+    "fore_aft_with_taut_wire_restraint": {
+      "critical_load_multiplier": 0.6987165827916151,
+      "current_state_below_linear_buckling": false,
+      "eigen_equation_relative_residual": 9.569702234922904e-09
+    },
+    "vertical_with_wire_restraint": {
+      "critical_load_multiplier": 3.188570173271158,
+      "current_state_below_linear_buckling": true,
+      "eigen_equation_relative_residual": 9.113299587223365e-10
+    }
+  }
+}

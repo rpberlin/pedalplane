@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "span_m": 17.0,
+  "alignment_fraction": 0.2,
+  "sections": [
+    {
+      "span_fraction": 0,
+      "chord_m": 0.6349216428424471,
+      "twist_deg": 6.0,
+      "airfoil": "dae31.dat",
+      "offset_xz_m": [
+        0,
+        0
+      ]
+    },
+    {
+      "span_fraction": 0.15,
+      "chord_m": 0.7650489265980726,
+      "twist_deg": 3.7364884508988627,
+      "airfoil": "dae31.dat",
+      "offset_xz_m": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "span_fraction": 0.3,
+      "chord_m": 0.6965709388512791,
+      "twist_deg": 4.371220307529861,
+      "airfoil": "dae31.dat",
+      "offset_xz_m": [
+        0,
+        0
+      ]
+    },
+    {
+      "span_fraction": 0.45,
+      "chord_m": 0.577056388809511,
+      "twist_deg": 5.40836764792629,
+      "airfoil": "dae31.dat",
+      "offset_xz_m": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "span_fraction": 0.6,
+      "chord_m": 0.5951544251350582,
+      "twist_deg": 3.846374728273559,
+      "airfoil": "dae31.dat",
+      "offset_xz_m": [
+        0,
+        0
+      ]
+    },
+    {
+      "span_fraction": 0.8,
+      "chord_m": 0.5,
+      "twist_deg": 5.617676034214901,
+      "airfoil": "dae51.dat",
+      "offset_xz_m": [
+        -0.05,
+        0.05
+      ]
+    },
+    {
+      "span_fraction": 1.0,
+      "chord_m": 0.5,
+      "twist_deg": 1.568257117843421,
+      "airfoil": "dae41.dat",
+      "offset_xz_m": [
+        -0.1,
+        0.05
+      ]
+    }
+  ],
+  "cruise": {
+    "speed_m_s": 12.694786748726358,
+    "aircraft_incidence_deg": -0.7147384388557186,
+    "drag_power_W": 250.0000150523117,
+    "lift_N": 1013.4174934768417,
+    "rho_kg_m3": 1.22,
+    "mu_Pa_s": 1.81e-05
+  }
+}

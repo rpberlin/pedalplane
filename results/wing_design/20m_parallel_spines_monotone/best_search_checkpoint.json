@@ -1,0 +1,152 @@
+{
+  "alpha_deg": -1.0897384388557185,
+  "speed_m_s": 11.209367221895137,
+  "rho_kg_m3": 1.22,
+  "mu_Pa_s": 1.81e-05,
+  "span_m": 20.0,
+  "area_m2": 14.607186749623047,
+  "aspect_ratio": 27.383780796142858,
+  "lift_N": 1146.7176693264187,
+  "profile_drag_N": 8.599861190961573,
+  "induced_drag_N": 13.702914152053324,
+  "total_drag_N": 22.302775343014897,
+  "section_moment_Nm": -124.81470769912036,
+  "CL": 1.0242309467977635,
+  "CDi": 0.012239236484504656,
+  "span_efficiency": 0.9963184642032744,
+  "planar_fourier_induced_drag_N": 13.699057507597361,
+  "offsets_included": true,
+  "offset_core_fraction": 0.05,
+  "offset_induced_drag_correction_N": 0.0038566444559631208,
+  "nonlinear_residual": 4.440892098500626e-16,
+  "n_modes": 24,
+  "lift_integration_error_N": 0.0001979009221031447,
+  "induced_drag_integration_error_N": null,
+  "effective_alpha_range_deg": [
+    -1.7553123273423075,
+    4.01432112101581
+  ],
+  "negative_lift_slope_points": 0,
+  "max_dense_cl_residual": 0.08573787868672704,
+  "dense_cl_residual_rms": 0.0025451640973036573,
+  "warnings": [
+    "Off-grid section CL residual exceeds 0.05; inspect spanwise resolution and the offset approximation."
+  ],
+  "note": "Symmetric Fourier lifting-line with small-offset 3D horseshoe correction; CM is about each local quarter-chord, not an aircraft trim moment.",
+  "drag_power_W": 249.99999888728226,
+  "power_error_W": -1.1127177401704103e-06,
+  "aircraft_incidence_deg": -1.0897384388557185,
+  "wing_definition": {
+    "schema_version": 1,
+    "span_m": 20.0,
+    "alignment_fraction": 0.2,
+    "sections": [
+      {
+        "span_fraction": 0,
+        "chord_m": 0.8306739265980726,
+        "twist_deg": 6.0,
+        "airfoil": "dae31.dat",
+        "offset_xz_m": [
+          -0.03492956362032915,
+          -0.042582378033057866
+        ]
+      },
+      {
+        "span_fraction": 0.15,
+        "chord_m": 0.8306739265980726,
+        "twist_deg": 5.55,
+        "airfoil": "dae31.dat",
+        "offset_xz_m": [
+          -0.04854305876379576,
+          -0.04301203390763644
+        ]
+      },
+      {
+        "span_fraction": 0.3,
+        "chord_m": 0.8090709388512793,
+        "twist_deg": 5.1,
+        "airfoil": "dae31.dat",
+        "offset_xz_m": [
+          -0.051242675143650177,
+          -0.042344375212527194
+        ]
+      },
+      {
+        "span_fraction": 0.45,
+        "chord_m": 0.7995294251350585,
+        "twist_deg": 4.65,
+        "airfoil": "dae31.dat",
+        "offset_xz_m": [
+          -0.04892150231222928,
+          -0.04220439116938842
+        ]
+      },
+      {
+        "span_fraction": 0.6,
+        "chord_m": 0.7595294251350585,
+        "twist_deg": 4.2,
+        "airfoil": "dae31.dat",
+        "offset_xz_m": [
+          -0.06171759180575433,
+          -0.040827345994884676
+        ]
+      },
+      {
+        "span_fraction": 0.8,
+        "chord_m": 0.5962500000000002,
+        "twist_deg": 3.5999999999999996,
+        "airfoil": "dae31.dat",
+        "offset_xz_m": [
+          -0.03260058671905422,
+          -0.03198857676879779
+        ]
+      },
+      {
+        "span_fraction": 1.0,
+        "chord_m": 0.5,
+        "twist_deg": 3.0,
+        "airfoil": "dae41.dat",
+        "offset_xz_m": [
+          -0.052956836279040125,
+          -0.011672742703524586
+        ]
+      }
+    ],
+    "spine_geometry": {
+      "front_axis_xz_m": [
+        0.0,
+        0.0
+      ],
+      "rear_center_xz_m": [
+        0.2502984355205047,
+        -0.02070783181343471
+      ],
+      "rear_tubes": [
+        {
+          "name": "rear_inner_half",
+          "start_m": 0.0,
+          "length_m": 9.06,
+          "od_m": 0.02,
+          "id_m": 0.019
+        },
+        {
+          "name": "rear_outer",
+          "start_m": 9.0,
+          "length_m": 1.0,
+          "od_m": 0.015,
+          "id_m": 0.014
+        }
+      ],
+      "minimum_skin_clearance_m": 0.0020499134854098846,
+      "required_skin_clearance_m": 0.002,
+      "critical_span_station_m": 10.0,
+      "numerical_clearance_allowance_m": 5e-05,
+      "minimum_front_skin_clearance_m": 0.011942143482710419,
+      "fit_samples": 87,
+      "aft_optimization_success": false,
+      "placement_rule": "Two constant x,z tube axes in the aircraft geometry frame. Aft axis maximizes its x coordinate subject to exact circle-to-polyline clearance. Profiles follow exported C/5 offsets.",
+      "rear_outer_note": "One 1m 15/14 tube per tip at y=9..10m, with 60mm overlap; 20/19 parent ends at 9.06m. Adapter and bond mass excluded."
+    }
+  },
+  "evaluation": 190
+}

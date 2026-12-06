@@ -1,0 +1,14 @@
+{
+  "tip_deflection_rigid_extension_m": {
+    "100_cells_per_m": 30.639094864188646,
+    "200_cells_per_m": 30.638650274239453
+  },
+  "tip_twist_deg": {
+    "100_cells_per_m": 0.05410484126451217,
+    "200_cells_per_m": 0.07369896109233003
+  },
+  "root_torque_Nm": {
+    "100_cells_per_m": 0.05969262157969196,
+    "200_cells_per_m": 0.0663098974743737
+  }
+}

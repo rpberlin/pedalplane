@@ -1,0 +1,147 @@
+{
+  "architecture": "single80",
+  "E_GPa": 52.0,
+  "G_GPa": 3.5,
+  "modeled_mass_kg": 15.037476707251157,
+  "component_mass": [
+    {
+      "component": "Main center_half",
+      "mass_kg": 4.410796085640073
+    },
+    {
+      "component": "Main intermediate",
+      "mass_kg": 8.821592171280146
+    },
+    {
+      "component": "Main outer",
+      "mass_kg": 0.06832964021557793
+    },
+    {
+      "component": "Hybrid rib blanks",
+      "mass_kg": 1.2670829165813766
+    },
+    {
+      "component": "Lift wires at 5m",
+      "mass_kg": 0.2574736433025098
+    },
+    {
+      "component": "Lift wires at 7.5m",
+      "mass_kg": 0.21220225023147293
+    }
+  ],
+  "aerodynamic_lift_N": 1124.0846222253467,
+  "tip_up_m": 0.14698445980261127,
+  "tip_aft_m": 0.06012401458541065,
+  "tip_local_dihedral_deg": 5.013764600733476,
+  "tip_spine_rotation_x_deg": 5.0269316185658806,
+  "tip_twist_deg": -11.96452791448817,
+  "root_to_tip_angle_deg": 0.8423892767846323,
+  "tangent_tip_vertical_compliance_m_N": 0.012815979637415357,
+  "tangent_tip_foreaft_compliance_m_N": 0.03130186961639992,
+  "tangent_tip_torsion_compliance_deg_Nm": 13.035668822521925,
+  "tangent_positive_definite": true,
+  "minimum_tangent_eigenvalue": 2.5796818515794877,
+  "frozen_state_buckling_multiplier": 4.903066468869777,
+  "maximum_nodal_rotation_deg": 12.99427847041412,
+  "wire_states": [
+    {
+      "kind": "lift",
+      "station_m": 5.0,
+      "diameter_mm": 2.0,
+      "tension_N": 757.9828459761293,
+      "stress_MPa": 241.2734334319275,
+      "slack": false,
+      "loaded_length_m": 5.226450675948992
+    },
+    {
+      "kind": "lift",
+      "station_m": 7.5,
+      "diameter_mm": 1.5,
+      "tension_N": 440.4753746002912,
+      "stress_MPa": 249.25807352138892,
+      "slack": false,
+      "loaded_length_m": 7.658061558745223
+    }
+  ],
+  "history": [
+    {
+      "load_factor": 0.08333333333333333,
+      "iterations": 5,
+      "residual_N": 2.5393544905716325e-10
+    },
+    {
+      "load_factor": 0.16666666666666666,
+      "iterations": 3,
+      "residual_N": 3.5216105756854074e-06
+    },
+    {
+      "load_factor": 0.25,
+      "iterations": 3,
+      "residual_N": 3.914824689684102e-06
+    },
+    {
+      "load_factor": 0.3333333333333333,
+      "iterations": 3,
+      "residual_N": 4.363415672344657e-06
+    },
+    {
+      "load_factor": 0.41666666666666663,
+      "iterations": 3,
+      "residual_N": 4.876790954021835e-06
+    },
+    {
+      "load_factor": 0.49999999999999994,
+      "iterations": 3,
+      "residual_N": 5.466111002790793e-06
+    },
+    {
+      "load_factor": 0.5833333333333334,
+      "iterations": 3,
+      "residual_N": 6.144762745294041e-06
+    },
+    {
+      "load_factor": 0.6666666666666666,
+      "iterations": 3,
+      "residual_N": 6.9289136456118145e-06
+    },
+    {
+      "load_factor": 0.75,
+      "iterations": 3,
+      "residual_N": 7.838132072784296e-06
+    },
+    {
+      "load_factor": 0.8333333333333334,
+      "iterations": 3,
+      "residual_N": 8.896236246358941e-06
+    },
+    {
+      "load_factor": 0.9166666666666666,
+      "iterations": 3,
+      "residual_N": 1.0132344404367818e-05
+    },
+    {
+      "load_factor": 1.0,
+      "iterations": 3,
+      "residual_N": 1.1582286024178294e-05
+    }
+  ],
+  "fit_failures_y_m": [
+    0.0,
+    4.0,
+    5.0,
+    6.0,
+    7.0,
+    8.0,
+    9.0
+  ],
+  "limitations": [
+    "Same rigid-wing cruise aerodynamic loads; no aeroelastic load redistribution.",
+    "Small-strain von Karman beams and finite-geometry cables, not a fully co-rotational large-rotation model.",
+    "G=3.5 GPa is an independent sensitivity assumption suggested by the uploaded laminate data, not a measurement of these tubes.",
+    "Hybrid sandwich ribs assume 0.5 mm faces, 4 mm core, face E=52 GPa, shear proxy3.44 GPa, core G=10 MPa; product properties unverified.",
+    "Both spine roots fixed, ideal fully bonded joints and ideal rigid main-spine tip cap; no coupling sleeve/hardware/skin/adhesive mass.",
+    "The internal wire pattern preserves the nine complete bays per half-wing ending at 9 m; the unfinished tip-cap bay has no diagonal.",
+    "The 80/76 main tubes use ideal external butt joints at +/-3 m; no impossible same-diameter nesting. Fits and added joint mass remain unresolved.",
+    "Buckling multiplier is a frozen-state ideal global estimate, not a safety factor. Material, local shell, bond and attachment failure unchecked."
+  ]
+}

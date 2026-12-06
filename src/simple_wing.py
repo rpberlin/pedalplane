@@ -1,4 +1,4 @@
-from xfoil_wrapper import run_xfoil
+from flexfoil_wrapper import run_flexfoil
 from pint import Quantity as Q_
 #airfoil = 'eppler387.dat'
 airfoil = 'dae11.dat'
@@ -15,7 +15,7 @@ A_wing = span*chord
 
 Re = (rho*V_inf*chord/mu).to_base_units()
 
-result = run_xfoil(
+result = run_flexfoil(
     str(airfoil),
     Re=Re.magnitude,
     AoA=aoa.to("degree").magnitude,
@@ -25,10 +25,11 @@ result = run_xfoil(
     debug=False,
 )
 
-Cl = float(result.get('Cl') or 0.0)
-Cd = float(result.get('Cd') or 0.0)
-Cm = float(result.get('Cm') or 0.0)
-Lift = (KE * A_wing * Cl).to('lbf') 
+if not result['converged']:
+    raise RuntimeError(f"FlexFoil analysis failed: {result['error']}")
+Cl, Cd, Cm = result['Cl'], result['Cd'], result['Cm']
+print(f'CL={Cl:.6f}, CD={Cd:.6f}, CM={Cm:.6f}')
+Lift = (KE * A_wing * Cl).to('lbf')
 Drag = (KE * A_wing * Cd).to('lbf')
 Power = (Drag* V_inf).to('W')
 print(Lift,Drag,Power, Re)

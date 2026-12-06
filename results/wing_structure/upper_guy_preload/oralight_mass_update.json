@@ -1,0 +1,8 @@
+{
+  "material": "ORALIGHT opaque",
+  "areal_density_kg_m2": 0.048,
+  "covering_area_m2": 30.077889609173543,
+  "covering_mass_kg": 1.44373870124033,
+  "total_modeled_wing_mass_kg": 11.592386401771263,
+  "note": "Mass-only update from the historical 50 g/m2 structural study; equilibrium and preload optimization have not been rerun."
+}

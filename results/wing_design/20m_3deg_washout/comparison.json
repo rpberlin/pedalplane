@@ -1,0 +1,56 @@
+{
+  "original_cruise": {
+    "speed_m_s": 11.712946449427603,
+    "aircraft_incidence_deg": -1.0897384388557185,
+    "drag_power_W": 250.0000086964551,
+    "lift_N": 1139.8506125346587,
+    "rho_kg_m3": 1.22,
+    "mu_Pa_s": 1.81e-05
+  },
+  "revised_cruise": {
+    "speed_m_s": 11.721719170213746,
+    "aircraft_incidence_deg": -1.0897384388557185,
+    "drag_power_W": 249.9999999643819,
+    "lift_N": 1124.084622225347,
+    "rho_kg_m3": 1.22,
+    "mu_Pa_s": 1.81e-05
+  },
+  "original_net_washout_deg": 3.8067428821565787,
+  "revised_net_washout_deg": 3.0,
+  "lift_change_percent": -1.3831628580041055,
+  "baseline_cruise_min_margin_deg": 9.95420277687541,
+  "revised_cruise_min_margin_deg": 10.515460187974993,
+  "first_peak_crossing": {
+    "incidence_deg": 8.660261561144281,
+    "speed_m_s": 9.191240714975658,
+    "status": "computed",
+    "lift_N": 1124.0909929850206,
+    "min_margin_deg": -0.019962584068931477,
+    "critical_y_m": 0.0,
+    "inboard_min_margin_deg": -0.019962584068931477,
+    "outboard_min_margin_deg": 1.0141277941632811,
+    "all_peaks_bracketed": true,
+    "warnings": [
+      "Negative local lift slope: partly stalled polar branch; steady lifting-line prediction is provisional.",
+      "Off-grid section CL residual exceeds 0.05; inspect spanwise resolution and the offset approximation."
+    ]
+  },
+  "near_onset_verification": {
+    "incidence_deg": 7.9102615611442815,
+    "speed_m_s": 9.24570160028814,
+    "min_margin_deg": 0.5858575509414123,
+    "critical_y_m": 0.0,
+    "outboard_min_margin_deg": 2.7433251004220107,
+    "all_peaks_bracketed": true,
+    "warnings": [
+      "Off-grid section CL residual exceeds 0.05; inspect spanwise resolution and the offset approximation."
+    ]
+  },
+  "preferred_design_metric": "At first inboard polar-peak approach (eta<=0.4), retain >=2 deg local polar-peak angle margin over eta=0.7..0.95, with onset moving outward as incidence rises. 2 deg is a provisional design target, not a certified allowance.",
+  "limitations": [
+    "Rigid wing only: prior structural results show severe unbraced flexibility.",
+    "2D steady polar peaks are uncertain near stall; no separated-flow wing or aileron model.",
+    "Original section offsets retained in aerodynamic analysis; resultant-stack plots are geometric previews only.",
+    "Same aircraft incidence as baseline; chords and airfoils not reoptimized."
+  ]
+}

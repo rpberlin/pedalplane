@@ -1,0 +1,16 @@
+{
+  "pattern": "alternating",
+  "drag_sign": 1.0,
+  "critical_load_multiplier": 5.55226149059604,
+  "below_linear_global_threshold": true,
+  "active_diagonals": 5,
+  "total_diagonals_per_halfspan": 9,
+  "max_diagonal_tension_N": 35.49174765124691,
+  "max_diagonal_stress_MPa": 20.084220720590622,
+  "diagonal_mass_total_kg": 0.261581359060441,
+  "max_foreaft_displacement_m": 0.002152324478853406,
+  "minimum_rib_strip_buckling_ratio": 1.740582212326547,
+  "static_force_residual_N": 1.0523363430658961e-10,
+  "eigen_equation_relative_residual": 4.2344689401305034e-12,
+  "newton_iterations": 2
+}

@@ -1,0 +1,19 @@
+{
+  "E_Pa": 52000000000.0,
+  "density_kg_m3": 1500.0,
+  "poisson_ratio": 0.3,
+  "sheet_areal_density_kg_m2": 1.4833333333333334,
+  "rib_spacing_m": 1.0,
+  "central_od_m": 0.05,
+  "central_id_m": 0.0465,
+  "central_length_m": 6.0,
+  "intermediate_od_m": 0.038,
+  "intermediate_id_m": 0.0345,
+  "intermediate_length_m": 6.0,
+  "outer_od_m": 0.015,
+  "outer_id_m": 0.014,
+  "outer_length_m": 1.0,
+  "overlap_diameters": 4.0,
+  "gravity_m_s2": 9.80665,
+  "cells_per_m": 100
+}

@@ -1,0 +1,8 @@
+Source: Carbonwebshop Industrial Performance round tubes, live German catalogue filtered to length 6000 mm, checked 2026-12-01.
+21 catalogue entries; 22x18 mm marked out of stock, other 20 displayed add-to-cart buttons. This does not confirm warehouse quantities or delivery dates.
+Dimensions are outer diameter x inner diameter. Length 6 m. Prices displayed include VAT; shipping is not included.
+Wall thickness, A, I, and J are calculated from nominal dimensions, not measured properties.
+A=pi/4*(D^2-d^2); I=pi/64*(D^4-d^4); J=2I, with diameters in metres.
+No longitudinal or shear modulus has been assumed. EI requires effective longitudinal bending modulus; torsional rigidity requires laminate-specific torsion/shear data. J alone is geometric, not a measured composite torsional stiffness.
+The product family is carbon/epoxy pullwound, with catalogue core description 80% UD-0deg / 20% UD-29deg. Do not equate this abbreviated description to a complete laminate specification or import properties from the separate High Performance family.
+Supplier datasheet disclaimer: values are approximate and derived from general calculations/material-supplier data, not guaranteed structural design allowables.

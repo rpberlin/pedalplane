@@ -1,0 +1,183 @@
+{
+  "airfoil": "dae21.dat",
+  "Re_ref": 1000000.0,
+  "flexfoil_version": "1.1.4",
+  "n_panels": 160,
+  "Mach": 0,
+  "Ncrit": 9,
+  "max_iter": 200,
+  "alpha_step_deg": 0.5,
+  "fit_alpha_range": [
+    -1,
+    8
+  ],
+  "lift_alpha_range": [
+    0,
+    6
+  ],
+  "Re_factors": [
+    0.5,
+    1,
+    2
+  ],
+  "initialization": "independent cold starts",
+  "status": "accepted",
+  "parameters": {
+    "CD0": 0.006355015666856849,
+    "CLCD0": 0.9662958790075147,
+    "Cd2u": 0.012454334155878247,
+    "Cd2l": 0.015537117678917007,
+    "Re_exp": -0.29733244671224274,
+    "Re_ref": 1000000.0,
+    "CL0": 0.6791267694037132,
+    "CL_a": 6.390204748437145,
+    "Cl_min": 0.5605652795585848,
+    "Cl_max": 1.536064684701178
+  },
+  "diagnostics": {
+    "fit_alpha_range": [
+      -1.0,
+      8.0
+    ],
+    "lift_alpha_range": [
+      0.0,
+      6.0
+    ],
+    "total_points": 57,
+    "failed_points": 0,
+    "used_points": 57,
+    "lift_points": 13,
+    "branch_points": {
+      "lower": 8,
+      "upper": 11
+    },
+    "reynolds_numbers": [
+      500000.0,
+      1000000.0,
+      2000000.0
+    ],
+    "coverage": {
+      "500000.0": {
+        "used_angles": [
+          -1.0,
+          -0.5,
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0,
+          2.5,
+          3.0,
+          3.5,
+          4.0,
+          4.5,
+          5.0,
+          5.5,
+          6.0,
+          6.5,
+          7.0,
+          7.5,
+          8.0
+        ],
+        "failed_angles": [],
+        "max_gap_deg": 0.5,
+        "actual_alpha_range": [
+          -1.0,
+          8.0
+        ]
+      },
+      "1000000.0": {
+        "used_angles": [
+          -1.0,
+          -0.5,
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0,
+          2.5,
+          3.0,
+          3.5,
+          4.0,
+          4.5,
+          5.0,
+          5.5,
+          6.0,
+          6.5,
+          7.0,
+          7.5,
+          8.0
+        ],
+        "failed_angles": [],
+        "max_gap_deg": 0.5,
+        "actual_alpha_range": [
+          -1.0,
+          8.0
+        ]
+      },
+      "2000000.0": {
+        "used_angles": [
+          -1.0,
+          -0.5,
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0,
+          2.5,
+          3.0,
+          3.5,
+          4.0,
+          4.5,
+          5.0,
+          5.5,
+          6.0,
+          6.5,
+          7.0,
+          7.5,
+          8.0
+        ],
+        "failed_angles": [],
+        "max_gap_deg": 0.5,
+        "actual_alpha_range": [
+          -1.0,
+          8.0
+        ]
+      }
+    },
+    "common_cl_range": [
+      0.5638458065604324,
+      1.5260215458755255
+    ],
+    "lift_error": {
+      "rmse": 0.002003114273269385,
+      "max_abs": 0.004609921995018418
+    },
+    "lift_error_by_re": {
+      "500000.0": {
+        "rmse": 0.006806342921801081,
+        "max_abs": 0.013000802795172905
+      },
+      "1000000.0": {
+        "rmse": 0.002003114273269385,
+        "max_abs": 0.004609921995018418
+      },
+      "2000000.0": {
+        "rmse": 0.005621640773312567,
+        "max_abs": 0.007759281612043978
+      }
+    },
+    "cl_error_over_drag_interval": {
+      "rmse": 0.01089481741939919,
+      "max_abs": 0.03530298659696829
+    },
+    "drag_error": {
+      "rmse": 0.0004305453221940008,
+      "max_abs": 0.0013176428573320447
+    },
+    "drag_relative_rmse": 0.0524725872044801,
+    "warnings": [],
+    "cl_limits": "conservative sampled fit-window bounds, not detected stall",
+    "moment_model": "CM retained in polar only; QPROP does not consume CM"
+  }
+}

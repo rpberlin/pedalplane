@@ -1,0 +1,26 @@
+{
+  "tests_passed": 16,
+  "grid_refinement": {
+    "tip_deflection_rigid_extension_m": {
+      "100_cells_per_m": 15.001103713301532,
+      "200_cells_per_m": 15.00089014050217,
+      "absolute_difference": 0.00021357279936218276
+    },
+    "tip_twist_deg": {
+      "100_cells_per_m": -1.2929317298294627,
+      "200_cells_per_m": -1.2756456969054124,
+      "absolute_difference": 0.017286032924050287
+    },
+    "root_bending_moment_Nm": {
+      "100_cells_per_m": 2121.3218780799475,
+      "200_cells_per_m": 2121.3055568834293,
+      "absolute_difference": 0.01632119651821995
+    },
+    "root_torque_Nm": {
+      "100_cells_per_m": -11.608376393359698,
+      "200_cells_per_m": -11.601614439283155,
+      "absolute_difference": 0.00676195407654312
+    }
+  },
+  "note": "Residual torsion includes resolution-sensitive tip fallback; no coupled aerodynamic rerun."
+}

@@ -1,0 +1,7 @@
+# FlexFoil is pinned to the solver used for the migration validation.
+flexfoil==1.1.4
+numpy>=1.24
+scipy>=1.10
+pandas>=2.0
+matplotlib>=3.7
+Pint>=0.24

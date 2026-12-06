@@ -1,0 +1,133 @@
+[
+  {
+    "case": "baseline",
+    "modeled_mass_kg": 8.960668947111058,
+    "tip_up_m": 0.3054629875055672,
+    "tip_twist_deg": -25.59697517108477,
+    "section_tip_rotation_deg": -26.377142321947087,
+    "max_section_rotation_deg": 26.470720487207117,
+    "tangent_positive_definite": true,
+    "rear_wire_stresses_MPa": [],
+    "tip_torsional_stiffness_Nm_per_degree": 0.1656671206432905
+  },
+  {
+    "case": "rear_1mm",
+    "modeled_mass_kg": 9.119392616149128,
+    "tip_up_m": 0.3068650394338079,
+    "tip_twist_deg": -5.969758903598859,
+    "section_tip_rotation_deg": -5.961802914826514,
+    "max_section_rotation_deg": 5.9771418908987055,
+    "tangent_positive_definite": true,
+    "rear_wire_stresses_MPa": [
+      220.4517762841017,
+      216.40264163628157
+    ],
+    "tip_torsional_stiffness_Nm_per_degree": 0.17608597483148627
+  },
+  {
+    "case": "rear_1p5mm",
+    "modeled_mass_kg": 9.317797202446716,
+    "tip_up_m": 0.2975018708127031,
+    "tip_twist_deg": -3.2801546199255274,
+    "section_tip_rotation_deg": -3.262738208753864,
+    "max_section_rotation_deg": 4.413867632429606,
+    "tangent_positive_definite": true,
+    "rear_wire_stresses_MPa": [
+      100.26287487104119,
+      116.25569036625937
+    ],
+    "tip_torsional_stiffness_Nm_per_degree": 0.17825820733408715
+  },
+  {
+    "case": "rear_2mm",
+    "modeled_mass_kg": 9.59556362326334,
+    "tip_up_m": 0.29206850064584544,
+    "tip_twist_deg": -2.114503191490266,
+    "section_tip_rotation_deg": -2.095502566553938,
+    "max_section_rotation_deg": 4.211199632553048,
+    "tangent_positive_definite": true,
+    "rear_wire_stresses_MPa": [
+      55.786513587878844,
+      70.68726770920306
+    ],
+    "tip_torsional_stiffness_Nm_per_degree": 0.1792304110067854
+  },
+  {
+    "case": "rear_1p5mm_outer",
+    "modeled_mass_kg": 9.570963933304707,
+    "tip_up_m": 0.14116535991144402,
+    "tip_twist_deg": 8.148630725797164,
+    "section_tip_rotation_deg": 8.197940130292057,
+    "max_section_rotation_deg": 9.446971790741328,
+    "tangent_positive_definite": true,
+    "rear_wire_stresses_MPa": [
+      102.34376746836564,
+      41.99620588510992,
+      101.58871769660009
+    ],
+    "tip_torsional_stiffness_Nm_per_degree": 0.18947437835244155
+  },
+  {
+    "case": "pair_5m_2mm",
+    "modeled_mass_kg": 9.00603660591069,
+    "tip_up_m": 2.29627522626121,
+    "tip_twist_deg": 7.187460316298518,
+    "section_tip_rotation_deg": 7.2704628896228805,
+    "max_section_rotation_deg": 7.955692963901676,
+    "tangent_positive_definite": true,
+    "rear_wire_stresses_MPa": [
+      159.96271932415146
+    ],
+    "tip_torsional_stiffness_Nm_per_degree": 0.23622369819803554
+  },
+  {
+    "case": "pair_7p5m_2mm",
+    "modeled_mass_kg": 9.245566265554206,
+    "tip_up_m": 0.5101844111761663,
+    "tip_twist_deg": -19.03764196244364,
+    "section_tip_rotation_deg": -19.783233537090954,
+    "max_section_rotation_deg": 25.978878447389516,
+    "tangent_positive_definite": true,
+    "rear_wire_stresses_MPa": [
+      43.24808794195246
+    ],
+    "tip_torsional_stiffness_Nm_per_degree": 0.17603929399097462
+  },
+  {
+    "case": "pair_front5_rear7p5",
+    "modeled_mass_kg": 9.125791464000763,
+    "tip_up_m": 0.38531378441333897,
+    "tip_twist_deg": 3.556743298722482,
+    "section_tip_rotation_deg": 3.5810228862091433,
+    "max_section_rotation_deg": 11.131917172836962,
+    "tangent_positive_definite": true,
+    "rear_wire_stresses_MPa": [
+      161.00384698566043
+    ],
+    "tip_torsional_stiffness_Nm_per_degree": 0.16247450519654855
+  },
+  {
+    "case": "pair_front7p5_rear5",
+    "modeled_mass_kg": 9.125811407464134,
+    "tip_up_m": 0.13418633190190704,
+    "tip_twist_deg": 15.964097261274613,
+    "section_tip_rotation_deg": 16.19114211225877,
+    "max_section_rotation_deg": 26.437438416208106,
+    "tangent_positive_definite": true,
+    "rear_wire_stresses_MPa": [
+      194.4302602257601
+    ],
+    "tip_torsional_stiffness_Nm_per_degree": 0.15750707944160428
+  },
+  {
+    "case": "rigid_rib_sensitivity",
+    "modeled_mass_kg": 8.960668947111058,
+    "tip_up_m": 0.26468219752649935,
+    "tip_twist_deg": -19.668671775175817,
+    "section_tip_rotation_deg": -20.040881596510253,
+    "max_section_rotation_deg": 20.215281742521697,
+    "tangent_positive_definite": true,
+    "rear_wire_stresses_MPa": [],
+    "tip_torsional_stiffness_Nm_per_degree": 0.2025186964114141
+  }
+]
